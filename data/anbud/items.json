@@ -1,10 +1,10 @@
 {
-"updated_at": "2026-11-29T19:23:11Z",
+"updated_at": "2026-11-30T01:59:12Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
 "from": "2026-06-25",
-"to": "2026-11-29",
+"to": "2026-11-30",
 "backfill_complete": true
 },
 "warning": null,
@@ -23,11 +23,11 @@
 "area_base": "https://jorgenscale.github.io/scale-radar/data/feeds/anbud/"
 },
 "counts": {
-"stored": 18,
-"relevant": 5,
+"stored": 16,
+"relevant": 4,
 "active": 0,
-"candidates": 13,
-"fetched_this_run": 186,
+"candidates": 12,
+"fetched_this_run": 102,
 "api_calls": 3
 },
 "items": [
@@ -1055,68 +1055,6 @@
 ]
 },
 {
-"id": "2026-112248",
-"url": "https://www.doffin.no/notices/2026-112248",
-"heading": "Arbeids- og inspeksjonsbåter i aluminium for bruk  på Svalbard - Kvalifikasjonsfase",
-"buyers": [
-"KYSTVERKET"
-],
-"type": "ANNOUNCEMENT_OF_COMPETITION",
-"kind": "competition",
-"type_label": "Konkurranse",
-"all_types": [
-"ANNOUNCEMENT_OF_COMPETITION",
-"COMPETITION"
-],
-"status": "EXPIRED",
-"issue_date": "2026-07-13",
-"publication_date": "2026-07-14",
-"deadline": "2026-08-31T10:00:00Z",
-"value": 6000000.0,
-"currency": "NOK",
-"cpv": [
-"42100000",
-"34000000",
-"34522000",
-"42111100",
-"42110000",
-"42000000",
-"42111000",
-"34522300",
-"34500000",
-"34520000"
-],
-"location": [
-"NO0B2"
-],
-"received_tenders": null,
-"winners": [],
-"lots": [
-{
-"heading": "Arbeids- og inspeksjonsbåter i aluminium for bruk  på Svalbard - Kvalifikasjonsfase",
-"description": "Kystverket skal kjøpe 2 stk. arbeids og inspeksjonsbåter for bruk i oljevernaksjoner og øvelser på Svalbard. Båtene skal bygges i aluminium og leveres godkjent i henhold til Nordisk Båtstandard (NB)."
-}
-],
-"description": "Kystverket skal kjøpe 2 stk. arbeids og inspeksjonsbåter for bruk i oljevernaksjoner og øvelser på Svalbard. Båtene skal bygges i aluminium og leveres godkjent i henhold til Nordisk Båtstandard (NB).",
-"first_seen": "2026-10-23T12:11:41Z",
-"score": 40,
-"areas": [],
-"reasons": [
-{
-"kind": "buyer",
-"term": "Kystverket",
-"where": "oppdragsgiver",
-"pts": 25
-},
-{
-"kind": "cpv",
-"term": "34520000 Båter",
-"where": "CPV",
-"pts": 15
-}
-]
-},
-{
 "id": "2026-112175",
 "url": "https://www.doffin.no/notices/2026-112175",
 "heading": "Potensialstudie for energieffektivisering i norsk fastlandsindustri",
@@ -1168,77 +1106,6 @@
 "term": "oppdrettsnæring",
 "where": "beskrivelse",
 "pts": 20
-}
-]
-},
-{
-"id": "2026-111835",
-"url": "https://www.doffin.no/notices/2026-111835",
-"heading": "2026-045 Stand- og prosjektledelse, havbruksmesse 2027",
-"buyers": [
-"Møre og Romsdal Fylkeskommune"
-],
-"type": "ANNOUNCEMENT_OF_COMPETITION",
-"kind": "competition",
-"type_label": "Konkurranse",
-"all_types": [
-"ANNOUNCEMENT_OF_COMPETITION",
-"COMPETITION",
-"NOTICE_ON_BUYER_PROFILE",
-"PLANNING"
-],
-"status": null,
-"issue_date": "2026-07-03",
-"publication_date": "2026-07-04",
-"deadline": "2026-08-31T10:00:00Z",
-"value": 3450000.0,
-"currency": "NOK",
-"cpv": [
-"72000000",
-"85312300",
-"79400000",
-"85312000",
-"79000000",
-"85312320",
-"85310000",
-"79421000",
-"85000000",
-"79956000",
-"72224000",
-"85300000",
-"79420000",
-"79950000",
-"79900000",
-"72220000",
-"72200000"
-],
-"location": [
-"NO0A3"
-],
-"received_tenders": null,
-"winners": [],
-"lots": [
-{
-"heading": "2026-045 Stand- og prosjektledelse, havbruksmesse 2027",
-"description": "Bakgrunn\n\nMøre og Romsdal fylkeskommune inviterer til en konkurranse om anskaffelse av «prosjektledelse for en fylkespaviljong for Møre og Romsdal på en marin messe i 2027». Formålet er å profilere det varierte og omfattende næringslivet relatert til marine næringer i fylket.\n\nNæringsavdelingen i Møre og Romsdal fylkeskommune har lang erfaring med å legge til rette for en fylkespaviljong på ledend"
-}
-],
-"description": "Bakgrunn\n\nMøre og Romsdal fylkeskommune inviterer til en konkurranse om anskaffelse av «prosjektledelse for en fylkespaviljong for Møre og Romsdal på en marin messe i 2027». Formålet er å profilere det varierte og omfattende næringslivet relatert til marine næringer i fylket.\n\nNæringsavdelingen i Møre og Romsdal fylkeskommune har lang erfaring med å legge til rette for en fylkespaviljong på ledende fiskeri- og havbruksmesser, i hovedsak Nor-Fishing og Aqua Nor. Disse messene er viktig nasjonale og internasjonale møtesteder for fiskeri- og havbruksnæringen, og er en arena der marint næringsliv både får viser seg frem, få kunnskap om nyvinninger, nettverker med mer.\n\nMøre og Romsdal fylkeskommune ønsker å legge til rette for en fylkespaviljong for marine bedrifter, kommuner, organisasjoner med flere på en marin messe i 2027. I forbindelse med dette søkes det etter en ekstern prosjektleder som skal stå for planlegging, koordinering, bygging av paviljongen og praktisk gjennomføring av fylkespaviljongen til Møre og Romsdal i 2027.\n\nDen som får oppdraget vil stå ansvarlig for koordinering av underleverandører, prosjektledelse og gjennomføring av fylkespaviljong for Møre og Romsdal. Dette inkluderer ansvar for alle tekniske løsninger, tidsfrister for skjema, kataloger, tillatelser og andre formalkrav ved gjennomføring av messen. NB! Koordinering av hotellrom og overnattinger under messen er ikke en del av oppdraget.\n\nMøre og Romsdal fylkeskommune er prosjektansvarlig, og fylkeskommu…",
-"first_seen": "2026-10-23T12:11:41Z",
-"score": 75,
-"areas": [],
-"reasons": [
-{
-"kind": "core",
-"term": "havbruk",
-"where": "tittel",
-"pts": 50
-},
-{
-"kind": "buyer",
-"term": "Møre og Romsdal fylkeskommune",
-"where": "oppdragsgiver",
-"pts": 25
 }
 ]
 },
