@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-01T02:24:38Z",
+"updated_at": "2026-12-01T21:22:36Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
@@ -23,14 +23,84 @@
 "area_base": "https://jorgenscale.github.io/scale-radar/data/feeds/anbud/"
 },
 "counts": {
-"stored": 15,
-"relevant": 4,
+"stored": 16,
+"relevant": 5,
 "active": 0,
 "candidates": 11,
-"fetched_this_run": 72,
-"api_calls": 2
+"fetched_this_run": 158,
+"api_calls": 3
 },
 "items": [
+{
+"id": "2026-118590",
+"url": "https://www.doffin.no/notices/2026-118590",
+"heading": "Undervisningskonsesjon Stranda og Ålesund vgs (markedsdialog)",
+"buyers": [
+"Møre og Romsdal Fylkeskommune"
+],
+"type": "ADVISORY_NOTICE",
+"kind": "planning",
+"type_label": "Veiledende",
+"all_types": [
+"PLANNING",
+"ADVISORY_NOTICE"
+],
+"status": null,
+"issue_date": "2026-11-30",
+"publication_date": "2026-12-01",
+"deadline": null,
+"value": null,
+"currency": null,
+"cpv": [
+"77850000",
+"80000000",
+"77800000",
+"77000000",
+"80590000",
+"80500000"
+],
+"location": [
+"NO0A3"
+],
+"received_tenders": null,
+"winners": [],
+"lots": [
+{
+"heading": "Undervisningskonsesjon Stranda og Ålesund vgs (markedsdialog)",
+"description": "1. Bakgrunn\n\nMøre og Romsdal fylkeskommune (MRFK, Oppdragsgiver) som skoleeier har som formål å legge til rette for relevant opplæring og et utdanningstilbud som gir elevene en god og relevant teoretisk og praktisk utdanning som kan gi oppdrettsnæringa kompetente lærlinger og fagarbeidere.\n\nFor å nå dette formålet må MRFK søke Fiskeridirektoratet om en undervisningskonsesjon for oppdrett av laks. "
+}
+],
+"description": "1. Bakgrunn\n\nMøre og Romsdal fylkeskommune (MRFK, Oppdragsgiver) som skoleeier har som formål å legge til rette for relevant opplæring og et utdanningstilbud som gir elevene en god og relevant teoretisk og praktisk utdanning som kan gi oppdrettsnæringa kompetente lærlinger og fagarbeidere.\n\nFor å nå dette formålet må MRFK søke Fiskeridirektoratet om en undervisningskonsesjon for oppdrett av laks. Den eventuelt tildelte undervisningskonsesjonen blir leid ut til et selskap innafor oppdrettsnæringa, som skal sørge for å drifte undervisningskonsesjonen på vegne av oppdragsgiver.\n\nKonsesjonen skal deles mellom Stranda og Ålesund vgs i forbindelse med skolenes undervisning i akvakultur.\n\n1.1 Beskrivelse av ønsket leveranse\n\n1.1.1 Overordnet beskrivelse\n\nSkolene trenger en permanent og forutsigbar praktisk læringsarena som gir elevene erfaring med reell produksjon og arbeidsliv.\n\nSkolenes behov er derfor:\n\n- Tilgang til et reelt oppdrettsanlegg med levende laks.\n\n- En fast læringsarena som kan benyttes gjennom hele skoleåret.\n\n- Mulighet til å følge en produksjon over tid, fra utsett til slakt, og få innsikt i settefiskfasen.\n\n- Forutsigbar tilgang til anlegget for planlagt undervisning.\n\n- Mulighet for praktiske øvelser og deltakelse i ordinære driftsoperasjoner.\n\n- Tilgang til anleggets fasiliteter, utstyr og teknologiske løsninger.\n\n- Lik tilgang for begge skolene, slik at ingen av skolene får mer tilgang til anlegget enn den andre.\n\n1.1.2 Elevgrunnlag og behov\n\nKonsesjonen skal …",
+"first_seen": "2026-12-01T21:22:35Z",
+"score": 85,
+"areas": [],
+"reasons": [
+{
+"kind": "core",
+"term": "akvakultur",
+"where": "beskrivelse",
+"pts": 20
+},
+{
+"kind": "core",
+"term": "oppdrett",
+"where": "beskrivelse",
+"pts": 20
+},
+{
+"kind": "core",
+"term": "oppdrettsanlegg",
+"where": "beskrivelse",
+"pts": 20
+},
+{
+"kind": "buyer",
+"term": "Møre og Romsdal fylkeskommune",
+"where": "oppdragsgiver",
+"pts": 25
+}
+]
+},
 {
 "id": "2026-118283",
 "url": "https://www.doffin.no/notices/2026-118283",
