@@ -1,10 +1,10 @@
 {
-"updated_at": "2026-11-30T11:48:54Z",
+"updated_at": "2026-12-01T02:24:38Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
 "from": "2026-06-25",
-"to": "2026-11-30",
+"to": "2026-12-01",
 "backfill_complete": true
 },
 "warning": null,
@@ -23,12 +23,12 @@
 "area_base": "https://jorgenscale.github.io/scale-radar/data/feeds/anbud/"
 },
 "counts": {
-"stored": 16,
+"stored": 15,
 "relevant": 4,
 "active": 0,
-"candidates": 12,
-"fetched_this_run": 149,
-"api_calls": 3
+"candidates": 11,
+"fetched_this_run": 72,
+"api_calls": 2
 },
 "items": [
 {
@@ -1106,65 +1106,6 @@
 "term": "oppdrettsnæring",
 "where": "beskrivelse",
 "pts": 20
-}
-]
-},
-{
-"id": "2026-111797",
-"url": "https://www.doffin.no/notices/2026-111797",
-"heading": "Anskaffelse av undervisningsfartøy til Nordkapp videregående skole",
-"buyers": [
-"FINNMARK FYLKESKOMMUNE"
-],
-"type": "ANNOUNCEMENT_OF_COMPETITION",
-"kind": "competition",
-"type_label": "Konkurranse",
-"all_types": [
-"ANNOUNCEMENT_OF_COMPETITION",
-"COMPETITION"
-],
-"status": "EXPIRED",
-"issue_date": "2026-07-02",
-"publication_date": "2026-07-03",
-"deadline": "2026-09-01T10:00:00Z",
-"value": 15000000.0,
-"currency": "NOK",
-"cpv": [
-"34513100",
-"34513000",
-"34000000",
-"34510000",
-"34500000",
-"34520000",
-"45000000"
-],
-"location": [
-"NO073"
-],
-"received_tenders": null,
-"winners": [],
-"lots": [
-{
-"heading": "Anskaffelse av undervisningsfartøy til Nordkapp videregående skole",
-"description": "Finnmark fylkeskommune (FFK) har til hensikt å anskaffe et nytt opplæringsfartøy til Nordkapp videregående skole. Båten skal primært benyttes til opplæring av skolens elever på Vg1, Vg2 og Vg3, samt ta opp skolens kvote av torsk og kongekrabbe. Båten skal imidlertid også være anvendelig til andre formål.Behovet er nærmere beskrevet i vedlegg 3 Teknisk kravspesifikasjon.Andregangsutlysning med endr"
-}
-],
-"description": "Finnmark fylkeskommune (FFK) har til hensikt å anskaffe et nytt opplæringsfartøy til Nordkapp videregående skole. Båten skal primært benyttes til opplæring av skolens elever på Vg1, Vg2 og Vg3, samt ta opp skolens kvote av torsk og kongekrabbe. Båten skal imidlertid også være anvendelig til andre formål.Behovet er nærmere beskrevet i vedlegg 3 Teknisk kravspesifikasjon.Andregangsutlysning med endringer i kravspesifikasjonen angående universell utforming.",
-"first_seen": "2026-10-23T12:11:41Z",
-"score": 40,
-"areas": [],
-"reasons": [
-{
-"kind": "buyer",
-"term": "Finnmark fylkeskommune",
-"where": "oppdragsgiver",
-"pts": 25
-},
-{
-"kind": "cpv",
-"term": "34520000 Båter",
-"where": "CPV",
-"pts": 15
 }
 ]
 }
