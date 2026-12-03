@@ -6,6 +6,66 @@
 },
 "events": [
 {
+"at": "2026-12-03T19:37:12Z",
+"kind": "status",
+"text": "Status: Under behandling → Ferdigbehandlet",
+"id": "SP-2026-002802",
+"type_key": "change_site",
+"type": "Endring av lokalitet",
+"applicant": "Lerøy Midt AS",
+"title": "Engdal",
+"municipality": "Heim",
+"county": "Trøndelag",
+"status": "Godkjent",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002802"
+},
+{
+"at": "2026-12-03T19:37:12Z",
+"kind": "utfall",
+"text": "Utfall: Innvilget",
+"id": "SP-2026-002802",
+"type_key": "change_site",
+"type": "Endring av lokalitet",
+"applicant": "Lerøy Midt AS",
+"title": "Engdal",
+"municipality": "Heim",
+"county": "Trøndelag",
+"status": "Godkjent",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002802"
+},
+{
+"at": "2026-12-03T19:37:12Z",
+"kind": "status",
+"text": "Status: Under behandling → Ferdigbehandlet",
+"id": "SP-2026-002526",
+"type_key": "land_based",
+"type": "Landbasert akvakultur",
+"applicant": "Bue Salmon AS",
+"title": "Lutelandet",
+"municipality": "Fjaler",
+"county": "Vestland",
+"status": "Godkjent",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002526"
+},
+{
+"at": "2026-12-03T19:37:12Z",
+"kind": "utfall",
+"text": "Utfall: Innvilget",
+"id": "SP-2026-002526",
+"type_key": "land_based",
+"type": "Landbasert akvakultur",
+"applicant": "Bue Salmon AS",
+"title": "Lutelandet",
+"municipality": "Fjaler",
+"county": "Vestland",
+"status": "Godkjent",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002526"
+},
+{
 "at": "2026-11-28T04:00:38Z",
 "kind": "ny",
 "text": "Ny søknad – Under behandling",
@@ -2016,5 +2076,5 @@
 "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002780"
 }
 ],
-"updated_at": "2026-12-02T17:31:50Z"
+"updated_at": "2026-12-03T19:37:12Z"
 }
