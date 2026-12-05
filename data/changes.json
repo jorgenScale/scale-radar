@@ -6,6 +6,21 @@
 },
 "events": [
 {
+"at": "2026-12-05T01:59:11Z",
+"kind": "ny",
+"text": "Ny søknad – Under behandling",
+"id": "SP-2026-002899",
+"type_key": "new_site",
+"type": "Ny lokalitet",
+"applicant": "Seløy Sjøfarm AS",
+"title": "Gjesvær",
+"municipality": "Herøy",
+"county": "Nordland",
+"status": "Under behandling",
+"mtb_tonn": 2765,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002899"
+},
+{
 "at": "2026-12-03T19:37:12Z",
 "kind": "status",
 "text": "Status: Under behandling → Ferdigbehandlet",
@@ -2076,5 +2091,5 @@
 "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002780"
 }
 ],
-"updated_at": "2026-12-04T19:15:00Z"
+"updated_at": "2026-12-05T01:59:11Z"
 }
