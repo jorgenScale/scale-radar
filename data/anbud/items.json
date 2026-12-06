@@ -1,10 +1,10 @@
 {
-"updated_at": "2026-12-05T19:21:03Z",
+"updated_at": "2026-12-06T01:45:21Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
 "from": "2026-06-25",
-"to": "2026-12-05",
+"to": "2026-12-06",
 "backfill_complete": true
 },
 "warning": null,
@@ -27,8 +27,8 @@
 "relevant": 5,
 "active": 0,
 "candidates": 12,
-"fetched_this_run": 247,
-"api_calls": 4
+"fetched_this_run": 160,
+"api_calls": 3
 },
 "items": [
 {
