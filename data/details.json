@@ -10413,7 +10413,7 @@
 "title": "Høydalsvika"
 },
 "SP-2025-002143": {
-"fetched_at": "2026-12-05T19:20:33Z",
+"fetched_at": "2026-12-09T00:48:16Z",
 "fields": {
 "Aktive tillatelser": "M-AV-0034 , M-AV-0024 , M-AV-0037",
 "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
@@ -14264,5 +14264,21 @@
 },
 "status": "Under behandling",
 "title": "Gjesvær"
+},
+"SP-2026-002900": {
+"fetched_at": "2026-12-09T00:48:16Z",
+"fields": {
+"Ansvarlig saksbehandler": "Vestland fylkeskommune",
+"Art": "Rognkjeks",
+"Fylke": "Vestland",
+"Innsendt": "08.12.2026",
+"Kommune": "Bremanger"
+},
+"norm": {
+"case_handler": "Vestland fylkeskommune",
+"species": "Rognkjeks"
+},
+"status": "Under behandling",
+"title": "Breivika Ø"
 }
 }
