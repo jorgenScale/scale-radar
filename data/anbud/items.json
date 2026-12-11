@@ -1,10 +1,10 @@
 {
-"updated_at": "2026-12-10T19:54:56Z",
+"updated_at": "2026-12-11T10:25:24Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
 "from": "2026-06-25",
-"to": "2026-12-10",
+"to": "2026-12-11",
 "backfill_complete": true
 },
 "warning": null,
@@ -23,14 +23,73 @@
 "area_base": "https://jorgenscale.github.io/scale-radar/data/feeds/anbud/"
 },
 "counts": {
-"stored": 19,
+"stored": 20,
 "relevant": 5,
 "active": 0,
-"candidates": 14,
-"fetched_this_run": 271,
+"candidates": 15,
+"fetched_this_run": 275,
 "api_calls": 4
 },
 "items": [
+{
+"id": "2026-119194",
+"url": "https://www.doffin.no/notices/2026-119194",
+"heading": "Rehabilitering av kaifront i Indre havn, Sandefjord",
+"buyers": [
+"Sandefjord kommune"
+],
+"type": "ANNOUNCEMENT_OF_COMPETITION",
+"kind": "competition",
+"type_label": "Konkurranse",
+"all_types": [
+"COMPETITION",
+"ANNOUNCEMENT_OF_COMPETITION"
+],
+"status": "ACTIVE",
+"issue_date": "2026-12-10",
+"publication_date": "2026-12-11",
+"deadline": "2027-01-14T11:00:00Z",
+"value": null,
+"currency": null,
+"cpv": [
+"45220000",
+"45223200",
+"45241500",
+"45000000",
+"45200000",
+"45223000",
+"45223210",
+"45241100",
+"45240000",
+"45241000"
+],
+"location": [
+"NO093"
+],
+"received_tenders": null,
+"winners": [],
+"lots": [
+{
+"heading": "Rehabilitering av kaifront i Indre havn, Sandefjord",
+"description": "Bakgrunn\n\nSandefjord kommune skal rehabilitere eksisterende kai ved Indre havn. Kaifronten er om lag 450 meter lang, bygget i perioden 1961–1980, og er preget av betydelig slitasje. Eksisterende trespunt og peler er sterkt nedslitt, noe som gir både tekniske og sikkerhetsmessige utfordringer og gjør det nødvendig å etablere en ny permanent løsning.\n\nAnskaffelsen skal sikre en trygg, robust og drif"
+}
+],
+"description": "Bakgrunn\n\nSandefjord kommune skal rehabilitere eksisterende kai ved Indre havn. Kaifronten er om lag 450 meter lang, bygget i perioden 1961–1980, og er preget av betydelig slitasje. Eksisterende trespunt og peler er sterkt nedslitt, noe som gir både tekniske og sikkerhetsmessige utfordringer og gjør det nødvendig å etablere en ny permanent løsning.\n\nAnskaffelsen skal sikre en trygg, robust og driftssikker kaifront med lang levetid og lavt vedlikeholdsbehov. Den nye løsningen skal støtte daglig havnedrift, ivareta sikker fortøyning og legge til rette for enkel forvaltning gjennom utskiftbare slitedeler og god FDV-dokumentasjon.\n\nGjennomføringen må samtidig tilpasses pågående aktivitet i havneområdet. Det er viktig å opprettholde høy HMS i anleggsperioden, sikre at deler av arealene på land holdes åpne for ferdsel, og opprettholde nødvendig tilkomst for fartøy. Arbeidene må derfor planlegges og utføres i etapper. Arbeid på byggeplass starter første uke i mai 2027 ref. funksjonsbeskrivelsen.\n\nBeskrivelse av oppdraget\n\nOppdraget gjelder en totalentreprise for prosjektering og utførelse av ny permanent kaifront i Indre havn i Sandefjord. Leveransen omfatter rehabilitering av eksisterende kaifront langs en tiltaksstrekning på ca. 450 meter, med etablering av ny bærende stålspuntvegg samt løsninger som gir robuste og utskiftbare komponenter mot sjø.\n\nTotalentreprisen omfatter i hovedsak nødvendige rive- og sikringsarbeider, grunnarbeider, ny stålspuntkonstruksjon med tilhørende avst…",
+"first_seen": "2026-12-11T10:25:23Z",
+"score": 30,
+"areas": [
+"merd"
+],
+"reasons": [
+{
+"kind": "area",
+"area": "merd",
+"term": "fortøyning",
+"where": "beskrivelse",
+"pts": 30
+}
+]
+},
 {
 "id": "2026-119100",
 "url": "https://www.doffin.no/notices/2026-119100",
@@ -141,8 +200,8 @@
 "kind": "competition",
 "type_label": "Konkurranse",
 "all_types": [
-"COMPETITION",
-"ANNOUNCEMENT_OF_COMPETITION"
+"ANNOUNCEMENT_OF_COMPETITION",
+"COMPETITION"
 ],
 "status": "ACTIVE",
 "issue_date": "2026-12-10",

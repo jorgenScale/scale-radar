@@ -6,6 +6,36 @@
 },
 "events": [
 {
+"at": "2026-12-11T10:25:00Z",
+"kind": "status",
+"text": "Status: Returnert → Under behandling",
+"id": "SP-2025-002255",
+"type_key": "new_site",
+"type": "Andre fiskearter",
+"applicant": "Sterling White Halibut AS",
+"title": "Toftekalven",
+"municipality": "Kvinnherad",
+"county": "Vestland",
+"status": "Under behandling",
+"mtb_tonn": 3120,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002255"
+},
+{
+"at": "2026-12-11T10:25:00Z",
+"kind": "ny",
+"text": "Ny søknad – Under behandling",
+"id": "SP-2026-002933",
+"type_key": "land_based",
+"type": "Landbasert akvakultur",
+"applicant": "Nordlaks Smolt AS",
+"title": "Rødskjær",
+"municipality": "Harstad",
+"county": "Troms",
+"status": "Under behandling",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002933"
+},
+{
 "at": "2026-12-09T00:48:25Z",
 "kind": "ny",
 "text": "Ny søknad – Under behandling",
@@ -2106,5 +2136,5 @@
 "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002780"
 }
 ],
-"updated_at": "2026-12-10T19:54:39Z"
+"updated_at": "2026-12-11T10:25:00Z"
 }
