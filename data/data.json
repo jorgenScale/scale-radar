@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:17:08Z",
+ "generated_at": "2026-12-12T19:51:56Z",
  "mode": "live",
  "news": [
   {
@@ -213,8 +213,36 @@
    "source": "Kyst.no"
   },
   {
-   "title": "Lakseprisen: – Det er klassisk jul",
-   "url": "https://www.intrafish.no/priser/lakseprisen-det-er-klassisk-jul/2-1-2087683",
+   "title": "Et politisk mageplask til 50 milliarder",
+   "url": "https://www.intrafish.no/kommentarer/norges-dyreste-feilberegning/2-1-2087588",
+   "published": null,
+   "source_key": "intrafish",
+   "source": "Intrafish"
+  },
+  {
+   "title": "Steinar Olaisen-stiftelsen satser på 8–12 investeringer",
+   "url": "https://www.intrafish.no/okonomi/steinar-olaisen-stiftelsen-satser-pa-8-12-investeringer/2-1-2088072",
+   "published": null,
+   "source_key": "intrafish",
+   "source": "Intrafish"
+  },
+  {
+   "title": "Proximar: Har fått alle godkjenninger for restruktureringen",
+   "url": "https://www.intrafish.no/okonomi/proximar-har-fatt-alle-godkjenninger-for-restruktureringen/2-1-2088079",
+   "published": null,
+   "source_key": "intrafish",
+   "source": "Intrafish"
+  },
+  {
+   "title": "Nå kan du stemme fram Årets navn",
+   "url": "https://www.intrafish.no/samfunn/na-kan-du-stemme-fram-rets-navn/2-1-2087075",
+   "published": null,
+   "source_key": "intrafish",
+   "source": "Intrafish"
+  },
+  {
+   "title": "Nofima-striden har glemt et viktig poeng",
+   "url": "https://www.intrafish.no/debatt/nofima-striden-har-glemt-et-viktig-poeng/2-1-2086263",
    "published": null,
    "source_key": "intrafish",
    "source": "Intrafish"
@@ -234,6 +262,13 @@
    "source": "Intrafish"
   },
   {
+   "title": "Lakseprisen: – Det er klassisk jul",
+   "url": "https://www.intrafish.no/priser/lakseprisen-det-er-klassisk-jul/2-1-2087683",
+   "published": null,
+   "source_key": "intrafish",
+   "source": "Intrafish"
+  },
+  {
    "title": "Flere landbaserte selskap satser slik nå",
    "url": "https://www.intrafish.no/landbasert/vil-tjene-penger-tidligere-flere-landbaserte-oppdrettere-satser-slik-na/2-1-2086694",
    "published": null,
@@ -241,43 +276,8 @@
    "source": "Intrafish"
   },
   {
-   "title": "Nå kan du stemme fram Årets navn",
-   "url": "https://www.intrafish.no/samfunn/na-kan-du-stemme-fram-rets-navn/2-1-2087075",
-   "published": null,
-   "source_key": "intrafish",
-   "source": "Intrafish"
-  },
-  {
    "title": "Skretting hadde tre valg. Til slutt valgte de dette",
    "url": "https://www.intrafish.no/teknologi/skretting-dropper-forbrukerfrykten-og-velger-kylling/2-1-2086646",
-   "published": null,
-   "source_key": "intrafish",
-   "source": "Intrafish"
-  },
-  {
-   "title": "Helge Møgster overfører eierskapet til neste generasjon",
-   "url": "https://www.intrafish.no/finans/helge-mogster-overforer-eierskapet-til-neste-generasjon/2-1-2087494",
-   "published": null,
-   "source_key": "intrafish",
-   "source": "Intrafish"
-  },
-  {
-   "title": "Aqua Nor: – Skal snu alle steiner",
-   "url": "https://www.intrafish.no/okonomi/aqua-nor-skal-snu-alle-steiner/2-1-2087587",
-   "published": null,
-   "source_key": "intrafish",
-   "source": "Intrafish"
-  },
-  {
-   "title": "Trondheim Spektrum i brann",
-   "url": "https://www.intrafish.no/hendelser/trondheim-spektrum-i-brann/2-1-2087463",
-   "published": null,
-   "source_key": "intrafish",
-   "source": "Intrafish"
-  },
-  {
-   "title": "Akvafuture fikk ikke vokse – slik forklarer de salget",
-   "url": "https://www.intrafish.no/finans/akvafuture-fikk-ikke-vokse-slik-forklarer-de-salget/2-1-2087220",
    "published": null,
    "source_key": "intrafish",
    "source": "Intrafish"
@@ -387,7 +387,7 @@
  ],
  "stocks": {
   "status": "partial",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "note": "14 av 15 kurser hentet. Manglende tickere er merket med strek – sjekk Yahoo-symbolet i content/config.json.",
   "groups": [
    {
@@ -397,43 +397,43 @@
       "name": "Mowi",
       "ticker": "MOWI",
       "currency": "NOK",
-      "price": 233.2,
-      "change_pct": -1.27
+      "price": 230.0,
+      "change_pct": -1.37
      },
      {
       "name": "SalMar",
       "ticker": "SALM",
       "currency": "NOK",
-      "price": 589.5,
-      "change_pct": -1.26
+      "price": 577.5,
+      "change_pct": -2.04
      },
      {
       "name": "Lerøy Seafood Group",
       "ticker": "LSG",
       "currency": "NOK",
-      "price": 45.1,
-      "change_pct": -0.97
+      "price": 44.6,
+      "change_pct": -1.11
      },
      {
       "name": "Grieg Seafood",
       "ticker": "GSF",
       "currency": "NOK",
-      "price": 22.0,
-      "change_pct": -1.43
+      "price": 21.02,
+      "change_pct": -4.45
      },
      {
       "name": "Austevoll Seafood",
       "ticker": "AUSS",
       "currency": "NOK",
-      "price": 90.9,
-      "change_pct": -0.98
+      "price": 88.8,
+      "change_pct": -2.31
      },
      {
       "name": "Måsøval",
       "ticker": "MAS",
       "currency": "NOK",
-      "price": 39.0,
-      "change_pct": 0.0
+      "price": 38.8,
+      "change_pct": -0.51
      }
     ]
    },
@@ -452,36 +452,36 @@
       "name": "Salmon Evolution",
       "ticker": "SALME",
       "currency": "NOK",
-      "price": 2.23,
-      "change_pct": 2.29
+      "price": 2.19,
+      "change_pct": -1.79
      },
      {
       "name": "Andfjord Salmon",
       "ticker": "ANDF",
       "currency": "NOK",
-      "price": 29.0,
-      "change_pct": -0.68
+      "price": 29.3,
+      "change_pct": 1.03
      },
      {
       "name": "Proximar Seafood",
       "ticker": "PROXI",
       "currency": "NOK",
       "price": 0.03,
-      "change_pct": -2.4
+      "change_pct": -11.04
      },
      {
       "name": "Nordic Aqua Partners",
       "ticker": "NOAP",
       "currency": "NOK",
       "price": 95.6,
-      "change_pct": 1.7
+      "change_pct": 0.0
      },
      {
       "name": "Gigante Salmon",
       "ticker": "GIGA",
       "currency": "NOK",
       "price": 2.7,
-      "change_pct": 0.37
+      "change_pct": 0.0
      }
     ]
    },
@@ -492,15 +492,15 @@
       "name": "Bakkafrost (Færøyene)",
       "ticker": "BAKKA",
       "currency": "NOK",
-      "price": 412.0,
-      "change_pct": -2.74
+      "price": 405.4,
+      "change_pct": -1.6
      },
      {
       "name": "Arctic Fish (Island)",
       "ticker": "AFISH",
       "currency": "NOK",
       "price": 22.0,
-      "change_pct": 2.8
+      "change_pct": 0.0
      },
      {
       "name": "Salmones Camanchaca (Chile)",
@@ -634,7 +634,7 @@
  "applications": {
   "status": "ok",
   "source_url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader",
-  "fetched_at": "2026-12-12T04:17:17Z",
+  "fetched_at": "2026-12-12T19:52:06Z",
   "types": {
    "new_site": {
     "apptype": "NEW_SITE",
@@ -689,7 +689,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Gjesv%C3%A6r%22%20Sel%C3%B8y"
       }
      },
@@ -737,7 +737,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Litlevika%22%20Mowi"
       }
      },
@@ -785,7 +785,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ytre%20Lokkarfjord%22%20Kime"
       }
      },
@@ -833,7 +833,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Indre%20Lokkarfjord%22%20Kime"
       }
      },
@@ -910,7 +910,7 @@
          "last_title": "Mowi Seawater Norway AS Org.nr. 921 668 236 - Søknad om ny lokalitet Skarvflåget i Sørfold kommune for oppdrett av laks, ørret og regnbueørret -"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Skarvfl%C3%A5get%22%20Mowi"
       }
      },
@@ -985,7 +985,7 @@
          "last_title": "Telavåg Fiskeoppdrett AS - Søknad om etablering av ny lokalitet - Skjelevika i Øygarden kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Skjelevika%22%20Telav%C3%A5g"
       }
      },
@@ -1117,7 +1117,7 @@
          "last_title": "KOPI - Vega Sjøfarm Drift AS - Søknad om ny lokalitet Målvika i Vega kommune for produksjon av matfisk av laks, ørret og regnbueørret - Søknad til behandling i Vega kommune og til orientering av sektoretater"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22M%C3%A5lvika%22%20Vega"
       }
      },
@@ -1194,7 +1194,7 @@
          "last_title": "Kopi av uttalelse til søknad om ny akvakulturlokalitet ved Steinholmen i Aure kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Steinholmen%22%20Nordic"
       }
      },
@@ -1278,7 +1278,7 @@
          "last_title": "Lovundlaks Sjø AS - Akvakultursøknad om ny lokalitet Seiongultaren i Lurøy kommune - Oversendelse av søknad til offentlig ettersyn og kommunal behandling"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Seiongultaren%22%20Lovundlaks"
       }
      },
@@ -1355,7 +1355,7 @@
          "last_title": "Norcod AS - Søknad om ny akvakulturlokalitet Tamtodden i Flatanger kommune - Oversendelse for høring av behovet for supplerende opplysninger, samt til orientering - SP-2026-002770"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Tamtodden%22%20Norcod"
       }
      },
@@ -1439,7 +1439,7 @@
          "last_title": "Høringsuttalelse til søknad om ny akvakulturlokalitet Flagskallen i Bø kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Flagskallen%22%20Egil"
       }
      },
@@ -1509,7 +1509,7 @@
          "last_title": "Søknad om ny lokalitet for oppdrett av kveite i sjø – Laupsneset - Oversendelse for høring av behov for supplerende opplysninger samt til orientering"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Laupsneset%22%20Nordic"
       }
      },
@@ -1593,7 +1593,7 @@
          "last_title": "Kobbvåglaks AS - søknad om etablering av ny lokalitet Valløya i Alstahaug kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Vall%C3%B8ya%22%20Kobbv%C3%A5glaks"
       }
      },
@@ -1675,7 +1675,7 @@
          "last_title": "Løyve etter hamne- og farvasslova § 14 - Søknad om arealendring av akvakulturanlegg - Lokalitet 28776 Krekvikbogen - Hustadvika og Gjemnes kommunar - Møre og Romsdal fylke"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Krekvikbogen%22%20Nordic"
       }
      },
@@ -1725,13 +1725,13 @@
        "Produksjonssykluslengde": "30 mnd"
       },
       "einnsyn": {
-       "count": 16,
+       "count": 17,
        "last": "2026-11-12",
        "steps": {
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
          "first": "2026-07-16",
-         "count": 6,
+         "count": 7,
          "last": "2026-11-10",
          "last_title": "Fiskeridirektoratets uttalelse til søknad om arealendring på matfisklokalitet for kveite 45287 Helsøya II Hitra kommune - Amar Seafood AS - SP-2026-002636"
         },
@@ -1764,7 +1764,7 @@
          "last_title": "KOPI - Fiskeridirektoratets uttalelse til søknad om arealendring på matfisklokalitet for kveite 45287 Helsøya II Hitra kommune - Amar Seafood AS - SP-2026-002636"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hels%C3%B8ya%20II%22%20Amar"
       }
      },
@@ -1809,13 +1809,13 @@
        "Produksjonssykluslengde": "24 mnd"
       },
       "einnsyn": {
-       "count": 41,
+       "count": 44,
        "last": "2026-12-03",
        "steps": {
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
          "first": "2026-07-10",
-         "count": 13,
+         "count": 14,
          "last": "2026-11-12",
          "last_title": "Søker har sendt inn supplerende informasjon"
         },
@@ -1836,9 +1836,9 @@
         "kommune": {
          "label": "Kommunen",
          "first": "2026-08-12",
-         "count": 1,
-         "last": "2026-08-12",
-         "last_title": "Ode AS ogr. nr. 925795488 - Søknad om ny \nakvakulturlokalitet Hasvåg i Flatanger kommune - \noversendelse for høring av behovet for \nsupplerende opplysninger, samt offentlig ettersyn \nog kommunal behandling"
+         "count": 3,
+         "last": "2026-11-09",
+         "last_title": "Saksprotokoll Ode AS - Flatanger kommunes uttalelse til etablering av ny akvakulturlokalitet - Hasv錱. - Kommunestyret"
         },
         "klage": {
          "label": "Klage",
@@ -1855,7 +1855,7 @@
          "last_title": "Akvakultursøknad SP-2026-002635 - Ode AS 925795488 - Tilleggsinformasjon fra søker - Lokalitet Hasvåg - Flatanger kommune - Trøndelag fylke -"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hasv%C3%A5g%22%20Ode"
       }
      },
@@ -1988,7 +1988,7 @@
          "last_title": "Nordic Halibut AS - Orientering om status for behandlingen av akvakultursøknad for etablering av ny sjølokalitet for kveite - Skardsteinane - SP-2026-002571"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Skardsteinane%22%20Nordic"
       }
      },
@@ -2072,7 +2072,7 @@
          "last_title": "Kopi av løyve til etablering av akvakulturanlegg for laksefisk - Lokalitet Vardholmen"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Vardholmen%22%20Salmar"
       }
      },
@@ -2155,7 +2155,7 @@
          "last_title": "Kopi - Behov for kartlegging av sårbar natur i forbindelse med akvakultursøknad"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Holmskallen%22%20Ode"
       }
      },
@@ -2200,13 +2200,13 @@
        "Produksjonssykluslengde": "24 mnd"
       },
       "einnsyn": {
-       "count": 41,
+       "count": 42,
        "last": "2026-11-13",
        "steps": {
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
          "first": "2026-06-09",
-         "count": 15,
+         "count": 16,
          "last": "2026-11-12",
          "last_title": "Søker har sendt inn supplerende informasjon"
         },
@@ -2239,7 +2239,7 @@
          "last_title": "Vedrørende 202623039-4 - Ode AS - Søknad om akvakulturtillatelse Fauskan i Flatanger"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Fauskan%22%20Ode"
       }
      },
@@ -2371,7 +2371,7 @@
          "last_title": "Kommunens uttalelse til Søknad om ny akvakulturlokalitet - Sørvær ved Lurøya - torskeoppdrett - Morhua AS"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22S%C3%B8rv%C3%A6r%22%20Morhua"
       }
      },
@@ -2441,7 +2441,7 @@
          "last_title": "NORDIC HALIBUT AS - VEDTAK OM KLARERING AV NY LOKALITET LITLEBØ"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Litleb%C3%B8%22%20Nordic"
       }
      },
@@ -2581,7 +2581,7 @@
          "last_title": "Høringsuttalelse - søknad om ny akvakulturlokalitet Rokneset i Vega kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Rokneset%22%20Sinkaberg"
       }
      },
@@ -2710,13 +2710,13 @@
        "Produksjonssykluslengde": "21 mnd"
       },
       "einnsyn": {
-       "count": 26,
+       "count": 27,
        "last": "2026-11-10",
        "steps": {
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
          "first": "2026-04-20",
-         "count": 13,
+         "count": 14,
          "last": "2026-11-09",
          "last_title": "Fiskeridirektoratets uttalelse til søknad om akvakulturtillatelse - SP-2026-002492 - Bjørøya AS - lokalitet Hestvika - Leka kommune"
         },
@@ -2749,7 +2749,7 @@
          "last_title": "KOPI - Fiskeridirektoratets uttalelse til søknad om akvakulturtillatelse - SP-2026-002492 - Bjørøya AS - lokalitet Hestvika - Leka kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hestvika%22%20Bj%C3%B8r%C3%B8ya"
       }
      },
@@ -3001,7 +3001,7 @@
          "last_title": "Vedtak Ny lokalitet for matfiskoppdrett av torsk i Lurøy kommune ved lokaliteten Flatskjæret ved Sørnesøy- Kime Akva AS"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Flatskj%C3%A6ret%22%20Kime"
       }
      },
@@ -3085,7 +3085,7 @@
          "last_title": "Tillatelse etter havne- og farvannsloven § 14 - søknad om etablering av akvakulturanlegg - SP-2026-002464 - lokalitet Langøy - Øksnes kommune - kopi"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Lang%C3%B8y%22%20Cermaq"
       }
      },
@@ -3148,7 +3148,7 @@
          "last_title": "Kopi av avslag etter havne- og farvannsloven - Ny akvakulturlokalitet Gannflæsa"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Gannflesa%22%20Viewpoint"
       }
      },
@@ -3239,7 +3239,7 @@
          "last_title": "Klage på vedtak - Avslag på søknad ny akvakulturlokalitet Rossvika i Sømna kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Rossvika%22%20Akvafuture"
       }
      },
@@ -3330,7 +3330,7 @@
          "last_title": "Klage - avslag - SP-2026-002451 - akvakultur - Alstahaug - Akvafuture AS - lokalitet Kalvøya"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Kalv%C3%B8ya%22%20Akvafuture"
       }
      },
@@ -3376,7 +3376,7 @@
       },
       "einnsyn": {
        "count": 60,
-       "last": "2026-11-23",
+       "last": "2026-11-24",
        "steps": {
         "kystverket": {
          "label": "Kystverket",
@@ -3392,19 +3392,19 @@
          "last": "2026-11-16",
          "last_title": "KOPI - Vedtak om avvisning - akvakultur - Bodø - Lofoten Sjøprodukter AS - lokalitet Kalvøya Midt"
         },
-        "kommune": {
-         "label": "Kommunen",
-         "first": "2026-03-05",
-         "count": 7,
-         "last": "2026-06-15",
-         "last_title": "Bodø kommunes høringsuttalelse vedr. Lofoten Sjøprodukter AS - Søknad om ny lokalitet"
-        },
         "statsforvalter": {
          "label": "Statsforvalteren",
          "first": "2026-03-23",
          "count": 20,
          "last": "2026-11-23",
          "last_title": "Vedtak om avvisning - akvakultur - Bodø - Lofoten Sjøprodukter AS - lokalitet Kalvøya Midt"
+        },
+        "kommune": {
+         "label": "Kommunen",
+         "first": "2026-04-08",
+         "count": 6,
+         "last": "2026-06-15",
+         "last_title": "Bodø kommunes høringsuttalelse vedr. Lofoten Sjøprodukter AS - Søknad om ny lokalitet"
         },
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
@@ -3421,7 +3421,7 @@
          "last_title": "Klage på avvisning - akvakultur - Bodø - Lofoten Sjøprodukter AS - lokalitet Kalvøya Midt"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Kalv%C3%B8ya%20Midt%22%20Lofoten"
       }
      },
@@ -3505,7 +3505,7 @@
          "last_title": "Oversendelse av Narvik kommunes uttalelse - innkommende uttalelser og kunngjøringer i forbindelse med søknad om akvakulturlokalitet Skjellnes"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Skjellnes%22%20Gratanglaks"
       }
      },
@@ -3582,7 +3582,7 @@
          "last_title": "Tillatelse etter havne- og farvannsloven - Osland Seafood AS - SP-2026-002393 ny akvakulturlokalitet Floteneset i Høyanger kommune - Vestland fylke - Kopi"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Floteneset%22%20Osland"
       }
      },
@@ -3630,7 +3630,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sm%C3%B8rvika%22%20Ler%C3%B8y"
       }
      },
@@ -3815,7 +3815,7 @@
          "last_title": "Avslag - utvidelse - akvakultur - Meløy - Norcod AS - lokalitet Frosvika - 45073"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Frosvika%22%20Norcod"
       }
      },
@@ -3899,7 +3899,7 @@
          "last_title": "Tilbakemelding SP-2025-002298 - Norcod AS 821489962 - Sandholmtaren - Osen kommune - Vedrørende avklaring knyttet til bestemmelser i kommuneplanens arealdel"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sandholmtaren%22%20Norcod"
       }
      },
@@ -4118,26 +4118,26 @@
       "lon": 12.88577,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002150",
       "details": {
-       "mtb_tonn": 3599,
-       "planned_production_tonn": 4200,
+       "case_handler": "Nordland fylkeskommune",
        "cycle_months": 22,
        "feed_per_cycle_tonn": 4650,
        "max_monthly_feed_tonn": 418,
+       "mtb_tonn": 3599,
+       "planned_production_tonn": 4200,
        "species": "Torsk",
-       "case_handler": "Nordland fylkeskommune",
        "fetched_at": "2026-12-12T04:17:18Z"
       },
       "fields": {
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Torsk",
-       "Kommune": "Nesna",
        "Fylke": "Nordland",
-       "Maksimal tillatt biomasse (MTB)": "3 599 tonn",
-       "Planlagt produksjon per produksjonssyklus": "4 200 tonn",
-       "Produksjonssykluslengde": "22 mnd",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 650 tonn",
-       "Maksimal månedlig fôring": "418 tonn",
        "Innsendt": "21.10.2025",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
+       "Kommune": "Nesna",
+       "Maksimal månedlig fôring": "418 tonn",
+       "Maksimal tillatt biomasse (MTB)": "3 599 tonn",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 650 tonn",
+       "Planlagt produksjon per produksjonssyklus": "4 200 tonn",
+       "Produksjonssykluslengde": "22 mnd"
       },
       "einnsyn": {
        "count": 44,
@@ -4202,26 +4202,26 @@
       "lon": 6.73675,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002145",
       "details": {
-       "mtb_tonn": 3120,
-       "planned_production_tonn": 4500,
+       "case_handler": "Møre og Romsdal fylkeskommune",
        "cycle_months": 12,
        "feed_per_cycle_tonn": 5400,
        "max_monthly_feed_tonn": 800,
+       "mtb_tonn": 3120,
+       "planned_production_tonn": 4500,
        "species": "Laks, Ørret, Regnbueørret",
-       "case_handler": "Møre og Romsdal fylkeskommune",
        "fetched_at": "2026-12-12T04:17:18Z"
       },
       "fields": {
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Kommune": "Sykkylven",
        "Fylke": "Møre og Romsdal",
-       "Maksimal tillatt biomasse (MTB)": "3 120 tonn",
-       "Planlagt produksjon per produksjonssyklus": "4 500 tonn",
-       "Produksjonssykluslengde": "12 mnd",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 400 tonn",
-       "Maksimal månedlig fôring": "800 tonn",
        "Innsendt": "15.10.2025",
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
+       "Kommune": "Sykkylven",
+       "Maksimal månedlig fôring": "800 tonn",
+       "Maksimal tillatt biomasse (MTB)": "3 120 tonn",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 400 tonn",
+       "Planlagt produksjon per produksjonssyklus": "4 500 tonn",
+       "Produksjonssykluslengde": "12 mnd"
       },
       "einnsyn": {
        "count": 49,
@@ -4279,31 +4279,31 @@
       "lon": 7.51513,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002143",
       "details": {
-       "mtb_tonn": 150,
-       "planned_production_tonn": 0,
+       "case_handler": "Møre og Romsdal fylkeskommune",
        "cycle_months": 0,
        "feed_per_cycle_tonn": 0,
        "max_monthly_feed_tonn": 0,
+       "mtb_tonn": 150,
+       "planned_production_tonn": 0,
        "species": "Ukjent",
-       "case_handler": "Møre og Romsdal fylkeskommune",
        "fetched_at": "2026-12-12T04:17:18Z"
       },
       "fields": {
-       "Art": "Ukjent",
-       "Kommune": "Averøy",
-       "Fylke": "Møre og Romsdal",
-       "Lokalitetsnummer": "27376",
-       "Lokalitet": "Hendneset",
-       "Plassering": "Sjø",
-       "Kapasitet": "910 tonn",
        "Aktive tillatelser": "M-AV-0034 , M-AV-0024 , M-AV-0037",
-       "Maksimal tillatt biomasse (MTB)": "150 tonn",
-       "Planlagt produksjon per produksjonssyklus": "0 tonn",
-       "Produksjonssykluslengde": "0 mnd",
-       "Planlagt fôrforbruk per produksjonssyklus": "0 tonn",
-       "Maksimal månedlig fôring": "0 tonn",
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
+       "Art": "Ukjent",
+       "Fylke": "Møre og Romsdal",
        "Innsendt": "14.10.2025",
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
+       "Kapasitet": "910 tonn",
+       "Kommune": "Averøy",
+       "Lokalitet": "Hendneset",
+       "Lokalitetsnummer": "27376",
+       "Maksimal månedlig fôring": "0 tonn",
+       "Maksimal tillatt biomasse (MTB)": "150 tonn",
+       "Planlagt fôrforbruk per produksjonssyklus": "0 tonn",
+       "Planlagt produksjon per produksjonssyklus": "0 tonn",
+       "Plassering": "Sjø",
+       "Produksjonssykluslengde": "0 mnd"
       },
       "einnsyn": {
        "count": 46,
@@ -11299,7 +11299,7 @@
          "last_title": "Oversending av søknad fra SalMar Oppdrett AS om endring av lukkede merder på lokalitet 33617 Gjerde i Aure kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Gjerde%22%20Salmar"
       }
      },
@@ -11361,7 +11361,7 @@
          "last_title": "Orientering om telling"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Mollvika%22%20Salmar"
       }
      },
@@ -11437,7 +11437,7 @@
          "last_title": "Salmar Oppdrett AS org.nr.928957489 – Akvakultursøknad for endring av lokalitet 12244 Setevika i Molde kommune - Oversendelse for høring av behov for supplerende opplysninger samt til orientering - SP-2026-002823"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Setevika%22%20Salmar"
       }
      },
@@ -11488,15 +11488,15 @@
        "Produksjonssykluslengde": "18 mnd"
       },
       "einnsyn": {
-       "count": 3,
+       "count": 4,
        "last": "2026-11-13",
        "steps": {
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
          "first": "2026-11-04",
-         "count": 1,
-         "last": "2026-11-04",
-         "last_title": "Akvakultursøknad SP-2026-002819 - Bjørøya AS 932186497 - Søknad om endring av lokalitet 36917 Drevflesa i Åfjord kommune"
+         "count": 2,
+         "last": "2026-11-11",
+         "last_title": "Kvittering på kompletthetsvurdering - Akvakultursøknad SP-2026-002819 - Bjørøya AS 932186497 - Søknad vurdert som komplett"
         },
         "statsforvalter": {
          "label": "Statsforvalteren",
@@ -11513,7 +11513,7 @@
          "last_title": "Bjørøya AS 93218647 - Endring av lokalitet 36917 Drevflesa i Åfjord kommune - Søknad om permanent tillatelse på 6 240 tonn MTB - Oversendelse for behandling"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Drevflesa%22%20Bj%C3%B8r%C3%B8ya"
       }
      },
@@ -11589,7 +11589,7 @@
          "last_title": "Kopi - Akvakultursøknad SP-2026-002813 - Engesund Fiskeoppdrett AS 923070591 - Søknad om endring av lokalitet 39197 Kverhelleskjeret i Solund kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Kverhelleskjeret%22%20Engesund"
       }
      },
@@ -11665,7 +11665,7 @@
          "last_title": "Oversending av søknad SP-2025-00204 fra SalMar Oppdrett AS, Norsk Sjømat Oppdrett og Møre og Romsdal fylkeskommune om tillatelse til sammenslåing av lokalitetene Reiråklakken og Fuglåasen samt endring av anleggsutforming"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Reir%C3%A5klakken%22%20Salmar"
       }
      },
@@ -11746,7 +11746,7 @@
          "last_title": "Salmar Oppdrett AS - Søknad om akvakulturtillatelse for matfisk av laks - Ørret og regnbueørret på lokalitet 36797 Korsnes i Karlsøy kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Korsnes%22%20Salmar"
       }
      },
@@ -11822,7 +11822,7 @@
          "last_title": "Nordlaks Havbruk AS – Søknad om endring av akvakulturtillatelse for matfisk av laks og ørret på lokalitet 30236 Toppsund V i Harstad kommune – Oversendelse av søknad for vurdering etter sektorlover - SP-2026-002805"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Toppsund%20V%22%20Nordlaks"
       }
      },
@@ -12034,7 +12034,7 @@
          "last_title": "Nova Sea Havbruk AS - søknad om arealendring på lokalitet Storvika i Meløy kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Storvika%22%20Nova"
       }
      },
@@ -12115,7 +12115,7 @@
          "last_title": "Mowi Seawater Norway AS, søknad om endret anleggsplassering lokalitet 11856 Salvågvika."
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Salv%C3%A5gvika%22%20Mowi"
       }
      },
@@ -12205,7 +12205,7 @@
          "last_title": "Marinarkeologisk vurdering: Cermaq Norway Salmon AS - Akvakulttursøknad ved lokalitet 13592 Hammer i Steigen kommune - Oversendelse av søknad til offentlig ettersyn og kommunal behandling"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hammer%22%20Cermaq"
       }
      },
@@ -12274,7 +12274,7 @@
          "last_title": "Sørrollnesfisk AS 996385035 – Søknad om endring av akvakulturtillatelse for matfisk av laks og ørret på lokalitet 31817 Svartskjær i Ibestad kommune – Oversendelse av søknad for vurdering etter sektorlover"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Svartskj%C3%A6r%22%20S%C3%B8rrollnesfisk"
       }
      },
@@ -12355,7 +12355,7 @@
          "last_title": "Avklaring - arealendring - akvakultur - lokalitet Vedvika - Bø"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Vedvika%22%20Egil"
       }
      },
@@ -12436,7 +12436,7 @@
          "last_title": "Uttalelse - Hitra kommune - Søknad om arealendring - Lokalitet 12348 Kåholmen"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22K%C3%A5holmen%22%20Mowi"
       }
      },
@@ -12519,7 +12519,7 @@
          "last_title": "Nordlaks Havbruk AS - Søknad om akvakulturtillatelse for matfisk av laks og ørret på lokalitet 17176 Holandselv i Kvæfjord kommune – Oversendelse av søknad for vurdering etter sektorlover"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Holandselv%22%20Nordlaks"
       }
      },
@@ -12600,7 +12600,7 @@
          "last_title": "Tilleggsinformasjon fra søker"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ihlholmen%22%20Nordsj%C3%B8"
       }
      },
@@ -12681,7 +12681,7 @@
          "last_title": "Uttalelse - Akvakultur - Bokn - Grieg Seafood Rogaland AS - lokalitet 17575 Tollaksholmen - mindre anleggsendring"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Tollaksholmen%22%20Grieg"
       }
      },
@@ -12748,7 +12748,7 @@
          "last_title": "Kvittering på kompletthetsvurdering - Akvakultursøknad SP-2026-002719 - Bjørøya AS 932186497 - Søknad vurdert som komplett"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Nordre%20Skokkel%C3%B8y%22%20Bj%C3%B8r%C3%B8ya"
       }
      },
@@ -12831,7 +12831,7 @@
          "last_title": "KOPI - Tilbakemelding på søknad om biomasseendring på lokalitet 35317 Litjevika i Dyrøy kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Litjevika%22%20Nordlaks"
       }
      },
@@ -12914,7 +12914,7 @@
          "last_title": "Mowi Seawater Norway AS - Søknad om endring av akvakulturtillatelse for matfisk av laks, ørret og regnbueørret på lokalitet 10804 Karvika i Kvænangen – Oversendelse av kommunal behandling"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Karvika%22%20Mowi"
       }
      },
@@ -13002,7 +13002,7 @@
          "last_title": "KOPI - Løyve etter hamne- og farvasslova § 14 - Søknad om arealendring av akvakulturanlegg - Lokalitet 35977 Lian - Rødøy kommune - Nordland fylke"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Lian%22%20Mowi"
       }
      },
@@ -13053,15 +13053,15 @@
        "Produksjonssykluslengde": "18 mnd"
       },
       "einnsyn": {
-       "count": 19,
+       "count": 20,
        "last": "2026-12-08",
        "steps": {
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
          "first": "2026-07-21",
-         "count": 6,
-         "last": "2026-11-23",
-         "last_title": "Tilleggsinformasjon fra søker"
+         "count": 7,
+         "last": "2026-11-24",
+         "last_title": "Akvakultursøknad SP-2026-002644 - Mowi Seawater Norway AS 921668236 - Tilleggsinformasjon fra søker"
         },
         "kommune": {
          "label": "Kommunen",
@@ -13092,7 +13092,7 @@
          "last_title": "KOPI - Akvakultursøknad ved lokalitet 19235 Vindvika i Bodø kommune - Oversendelse av søknad til offentlig ettersyn og kommunal behandling"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Vindvika%22%20Mowi"
       }
      },
@@ -13143,7 +13143,7 @@
        "Produksjonssykluslengde": "18 mnd"
       },
       "einnsyn": {
-       "count": 18,
+       "count": 19,
        "last": "2026-11-23",
        "steps": {
         "statsforvalter": {
@@ -13156,7 +13156,7 @@
         "fiskeridir": {
          "label": "Fiskeridirektoratet",
          "first": "2026-08-05",
-         "count": 8,
+         "count": 9,
          "last": "2026-11-19",
          "last_title": "Tilbakebetaling av gebyr"
         },
@@ -13175,7 +13175,7 @@
          "last_title": "Fiskeridirektoratets uttalelse til søknad om utvidelse av biomasse på lokalitet 38997 Ilsøya 2 i Frøya kommune - Måsøval Lisens AS - SP-2026-002629 - Kopi av brev til Trøndelag fylkeskommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ils%C3%B8ya%202%22%20M%C3%A5s%C3%B8val"
       }
      },
@@ -13252,7 +13252,7 @@
          "last_title": "Akvakultursøknad SP-2026-002619 - Prophylaxia AS 994829750 - Forespørsel om supplerende informasjon av Statsforvalteren i Møre og Romsdal 974764067 - Lokalitet Juvika i Molde kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Juvika%22%20Prophylaxia"
       }
      },
@@ -13326,7 +13326,7 @@
          "last_title": "Uttale frå Bjørnafjorden kommune til søknad om auka arealbruk ved lokalitet 10324 Gjerdeviksflua"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Gjerdeviksflua%22%20Bolaks"
       }
      },
@@ -13510,7 +13510,7 @@
          "last_title": "Kopi av uttalelse"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hestvik%22%20Mowi"
       }
      },
@@ -13591,7 +13591,7 @@
          "last_title": "Søknad om tillatelse til utlegging av strøm- og oksygenkabler i Rundreimstranda - Lokalitet 13612 - Stad kommune - Vestland fylke"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Rundreimstranda%22%20Mowi"
       }
      },
@@ -13686,7 +13686,7 @@
          "last_title": "Mowi Seawater Norway AS - Akvakulturtillatelse til endring ved lokalitet 11015 Brattholmen i Herøy kommune og Alstahaug kommune - SP-2026-002528"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Brattholmen%22%20Mowi"
       }
      },
@@ -13852,7 +13852,7 @@
          "last_title": "KOPI - Løyve etter hamne- og farvasslova § 14 - Søknad om arealendring av akvakulturanlegg - Lokalitet 13058 Fusavika - Bjørnafjorden kommune - Vestland fylke"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Fusavika%22%20Bolaks"
       }
      },
@@ -13933,7 +13933,7 @@
          "last_title": "KOPI - Fiskeridirektoratets uttalelse - søknad om arealendring på lokalitet 32617 Ytre Koven - Alta kommune - Cermaq Norway Salmon AS"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ytre%20Koven%22%20Cermaq"
       }
      },
@@ -14021,7 +14021,7 @@
          "last_title": "Cermaq Norway Salmon AS - akvakultursøknad til endring på lokalitet 10822 Rivarbukt"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Rivarbukt%22%20Cermaq"
       }
      },
@@ -14118,7 +14118,7 @@
          "last_title": "Oversendelse av klagesak til klagesaksenheten"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Yst%C3%B8ya%22%20Biomar"
       }
      },
@@ -14199,7 +14199,7 @@
          "last_title": "Høyringssvar - endra arealbruk og anleggstype - lokalitet 14799 Djupestallen"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Djupestallen%22%20Ler%C3%B8y"
       }
      },
@@ -14365,7 +14365,7 @@
          "last_title": "Langøylaks AS, Austevoll Melaks AS og Troland Fiskeoppdrett AS - søknad om permanent løyve for oppdrett av matfisk av laks, aure og regnbogeaure - lokalitet 45072 Bleket - Kinn kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Bleket%22%20Lang%C3%B8ylaks"
       }
      },
@@ -14531,7 +14531,7 @@
          "last_title": "Uttalelse vedrørende lokalitet Juvika B - Bremanger kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Juvika%20B%22%20Mowi"
       }
      },
@@ -14621,7 +14621,7 @@
          "last_title": "Fiskeridirektoratets uttalelse til søknad om akvakulturtillatelse – SP-2026-002465 – Lokalitet 20876 - Børøya – Øksnes kommune - Nordland fylke"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22B%C3%B8r%C3%B8ya%22%20Cermaq"
       }
      },
@@ -14711,7 +14711,7 @@
          "last_title": "Tilleggsinformasjon - kartlegging av sårbare arter og naturtyper - akvakultur - Rødøy - Lovundlaks Sjø AS - lokalitet Selsøyvær - 36517"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sels%C3%B8yv%C3%A6r%22%20Sels%C3%B8yvik"
       }
      },
@@ -14951,7 +14951,7 @@
          "last_title": "Uttalelse: Kvarøy Fiskeoppdrett A/S - Akvakultursøknad ved lokalitet 17235 Ørnes"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22%C3%98rnes%22%20Kvar%C3%B8y"
       }
      },
@@ -15218,7 +15218,7 @@
          "last_title": "Uttalelse til søknad om biomasseendring ved lokalitet 33657 Movikodden N"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Movikodden%20N%22%20Kvar%C3%B8y"
       }
      },
@@ -15315,7 +15315,7 @@
          "last_title": "Supplerende merknader til klage på Statsforvalterens vedtak - Litleøya og Djupvik"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Djupvik%22%20Nordlaks"
       }
      },
@@ -15405,7 +15405,7 @@
          "last_title": "Grieg Seafood Farming AS - Klage på avslag på søknad om utvidelse av biomasse på lokalitet 14136 Hestholmen Ø"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hestholmen%20%C3%98%22%20Grieg"
       }
      },
@@ -15502,7 +15502,7 @@
          "last_title": "Supplerende merknader til klage på Statsforvalterens vedtak - Litleøya og Djupvik"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Litle%C3%B8ya%22%20Nordlaks"
       }
      },
@@ -15583,7 +15583,7 @@
          "last_title": "Uttalelse - arealendring - akvakultur - Flakstadvåg Laks AS - lokalitet 11357 - Skarvberget - Tranøy kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Skarvberget%22%20Flakstadv%C3%A5g"
       }
      },
@@ -15770,7 +15770,7 @@
          "last_title": "KOPI - Løyve til arealendring av akvakulturanlegg for laksefisk - Mowi Seawater Norway AS - Lokalitet 26795 Austvika - Flatanger kommune - Trøndelag fylke"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Austvika%22%20Mowi"
       }
      },
@@ -15850,7 +15850,7 @@
          "last_title": "Svar - Bekymring for sakshandsaming - Lokalitet Floteneset Høyanger kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Floteneset%22%20Austevoll"
       }
      },
@@ -16005,7 +16005,7 @@
          "last_title": "Supplerende undersøkelse ved Elvevika (32797) - 2026"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Elvevika%22%20Cermaq"
       }
      },
@@ -35389,7 +35389,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22R%C3%B8dskj%C3%A6r%22%20Nordlaks"
       }
      },
@@ -35412,22 +35412,22 @@
       "lon": 5.26945,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002900",
       "details": {
-       "species": "Rognkjeks",
        "case_handler": "Vestland fylkeskommune",
+       "species": "Rognkjeks",
        "fetched_at": "2026-12-12T04:17:18Z"
       },
       "fields": {
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Rognkjeks",
-       "Kommune": "Bremanger",
        "Fylke": "Vestland",
        "Innsendt": "08.12.2026",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
+       "Kommune": "Bremanger"
       },
       "einnsyn": {
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Breivika%20%C3%98%22%20Barlindbotn"
       }
      },
@@ -35473,7 +35473,7 @@
          "last_title": "Kvittering på kompletthetsvurdering - Akvakultursøknad SP-2026-002820 - Erko Settefisk AS 990011702 - Søknad vurdert som komplett"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sagv%C3%A5g%22%20Erko"
       }
      },
@@ -35511,7 +35511,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Tovikskj%C3%A6ret%22%20Denvo"
       }
      },
@@ -35571,7 +35571,7 @@
          "last_title": "Sør-Norges Fiskarlags uttalelse til høring av søknad om tillatelse til etablering av ny landbasert akvakulturlokalitet på Ladstein i Stavanger kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ladstein%22%20Norwegian"
       }
      },
@@ -35683,7 +35683,7 @@
          "last_title": "Søknad om produksjonsøkning og nytt utslippspunkt for settefisklokalitet Mølnarodden i Flakstad kommune - søker Silver Seed AS"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22M%C3%B8lnarodden%22%20Silver"
       }
      },
@@ -35922,7 +35922,7 @@
          "last_title": "Sømna kommunes høringsuttalelse til etablering av ny landlokalitet for produksjon av børstemark på Berg - CapiPro AS"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Berg%20N%22%20Capipro"
       }
      },
@@ -35996,7 +35996,7 @@
          "last_title": "Kommunens tilbakemelding på søknad om biomasseutvidelse ved lokalitet Trollbukta, tilhørende Sisomar AS"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Trollbukta%22%20Sisomar"
       }
      },
@@ -36063,7 +36063,7 @@
          "last_title": "Spørsmål Søknad SP-2026-002529 stamfisk kveite Hausvik III - Mt sak 2026-255001"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hausvik%20III%22%20Halinor"
       }
      },
@@ -36137,7 +36137,7 @@
          "last_title": "KOPI - Uttalelse fra Kystverket - SP-2026-002527 - Søknad om hold av stamfisk av flekksteinbit - Lokalitet 37897 - Hausvik II - Lyngdal kommune - Agder fylke"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hausvik%20II%22%20Hausvik"
       }
      },
@@ -36400,7 +36400,7 @@
          "last_title": "KOPI - Sterling White Halibut AS - Oppdatering av tillatelser på lokalitet 13681 Ryumsjøen Reipholmen - SP-2026-002488 - Nærøysund kommune"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ryumsj%C3%B8en%20Reipholmen%22%20Sterling"
       }
      },
@@ -36498,7 +36498,7 @@
          "last_title": "Kopi - Akvakultursøknad SP-2026-002481 - Havlandet Marin Yngel AS - Vedtak fra Kystverket"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Botnaneset%22%20Havlandet"
       }
      },
@@ -36650,7 +36650,7 @@
          "last_title": "Møre og Romsdal fylkeskommune – Søknad om akvakulturtillatelse for settefisk og matfisk av laks, ørret og regnbueørret på lokalitet 45213 Ytre Harøy i Hustadvika kommune – Offentlig ettersyn og kommunal behandling"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ytre%20Har%C3%B8y%22%20M%C3%B8re"
       }
      },
@@ -36710,7 +36710,7 @@
          "last_title": "Kopi - M-SU-0019 Nofima AS - Tillatelse til å dyrke makroalger på land - lokalitet 12917 Sjølseng i Sunndal kommune - Møre og Romsdal fylke - SP-2026-002476"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sj%C3%B8lseng%22%20Nofima"
       }
      },
@@ -36777,7 +36777,7 @@
          "last_title": "Vedtak - endring av akvakulturtillatelse - akvakultur - Vardø - Gamst Shilova AS - Svartnes - lokalitet 18076"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Svartnes%22%20Gamst"
       }
      },
@@ -36858,7 +36858,7 @@
          "last_title": "Kopi av tillatelse etter havne- og farvannsloven - Etablering av sjøledning fra landbasert akvakulturanlegg for varmtvannsreker"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Kr%C3%A5k%C3%B8ysundet%22%20Polar"
       }
      },
@@ -37034,7 +37034,7 @@
          "last_title": "KOPI - Søknad frå Nasjonalt Senter For Utvikling Av Nye Marine Oppdrettsarter Num AS om etablering av anlegg for dyrking av marine artar på ny lokalitet Tjernagel i Sveio kommune - SP-2025-002334"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Tjernagel%22%20Nasjonalt"
       }
      },
@@ -37168,7 +37168,7 @@
          "last_title": "KOPI - Supplerende merknad og krav om innsyn - SP-2025-002293"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sirev%C3%A5g%20Laks%22%20Sirev%C3%A5g"
       }
      },
@@ -37235,7 +37235,7 @@
          "last_title": "Komplett søknad med alle vedlegg"
         }
        },
-       "fetched_at": "2026-12-11T10:22:10Z",
+       "fetched_at": "2026-12-12T19:52:06Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Fjells%C3%A6%20i%22%20Mowi"
       }
      },
@@ -39340,16 +39340,16 @@
   "details_summary": {
    "cached": 513,
    "pending": 0,
-   "fetched_now": 4
+   "fetched_now": 0
   },
   "einnsyn_summary": {
    "cached": 513,
    "pending": 0,
-   "fetched_now": 57
+   "fetched_now": 100
   }
  },
  "changes": {
-  "updated_at": "2026-12-12T04:19:28Z",
+  "updated_at": "2026-12-12T19:54:29Z",
   "baselines": {
    "new_site": "2026-09-21T12:31:20Z",
    "change_site": "2026-09-21T12:31:20Z",
@@ -39841,7 +39841,7 @@
  },
  "biomass": {
   "v": 2,
-  "fetched_at": "2026-12-12T04:19:28Z",
+  "fetched_at": "2026-12-12T19:54:29Z",
   "source_updated": "20.11.2026",
   "source_url": "https://register.fiskeridir.no/biomassestatistikk/BIOSTAT-LAKS-OMR/biostat-total-omr.json",
   "page_url": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-akvakultur/biomassestatistikk-etter-produksjonsomrade",
@@ -39867,7 +39867,7 @@
   "note": "UTSETT_SMOLT_STK og UTSETT_SMOLT_STK_MINDRE_ENN_500G er Fiskeridirektoratets to utsettsmål; det siste (alle fisk satt ut under 500 g) ligger nærmest tallene Havforskningsinstituttet bruker i risikorapporten."
  },
  "auctions": {
-  "updated_at": "2026-12-12T04:19:30Z",
+  "updated_at": "2026-12-12T19:54:31Z",
   "index_url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet",
   "rounds": [
    {
@@ -39934,7 +39934,7 @@
     "page": {
      "title": "Se resultater for auksjon av nye tillatelser til laks, ørret og regnbueørret 2026",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-av-nye-tillatelser-til-laks-orret-og-regnbueorret-2026",
-     "fetched_at": "2026-12-12T04:19:30Z",
+     "fetched_at": "2026-12-12T19:54:31Z",
      "files": []
     },
     "companies": [
@@ -40102,7 +40102,7 @@
     "page": {
      "title": "Auksjon av tillatelser 2024",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-av-nye-tillatelser-til-laks-orret-og-regnbueorret-2024",
-     "fetched_at": "2026-12-12T04:19:30Z",
+     "fetched_at": "2026-12-12T19:54:31Z",
      "files": [
       {
        "title": "Vunnet kapasitet fordelt på klokke og exitbud (xlsx, 16.4 kB) (åpnes i ny fane)",
@@ -40142,7 +40142,7 @@
     "page": {
      "title": "Restauksjon tillatelser 2023",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/restauksjon-tillatelser-2023",
-     "fetched_at": "2026-12-12T04:19:30Z",
+     "fetched_at": "2026-12-12T19:54:31Z",
      "files": []
     },
     "companies": [
@@ -40467,7 +40467,7 @@
     "page": {
      "title": "Auksjon av tillatelser 2022",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-2022",
-     "fetched_at": "2026-12-12T04:19:30Z",
+     "fetched_at": "2026-12-12T19:54:31Z",
      "files": [
       {
        "title": "Detaljert auksjonsregelverk (pdf, 151.7 kB)",
@@ -40771,7 +40771,7 @@
     "page": {
      "title": "Auksjon august 2020",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-august-2020",
-     "fetched_at": "2026-12-12T04:19:30Z",
+     "fetched_at": "2026-12-12T19:54:31Z",
      "files": [
       {
        "title": "Flere detaljer (pdf, 92.1 kB)",
@@ -40815,7 +40815,7 @@
     "page": {
      "title": "Auksjon, lukket budrunde 2018",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-Lukket-budrunde-september-2018",
-     "fetched_at": "2026-12-12T04:19:30Z",
+     "fetched_at": "2026-12-12T19:54:31Z",
      "files": [
       {
        "title": "Forskrift om tildeling av nye tillatelser til akvakultur med matfisk i sjø av laks, ørret og regnbueørret i 2018 – auksj",
@@ -40907,7 +40907,7 @@
     "page": {
      "title": "Auksjon juni 2018",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-juni-2018",
-     "fetched_at": "2026-12-12T04:19:30Z",
+     "fetched_at": "2026-12-12T19:54:31Z",
      "files": [
       {
        "title": "Fastsettelse av tillatelseskapasitet til auksjonstildeling (brev fra NFD 11.06.2018) (pdf, 803.8 kB)",
