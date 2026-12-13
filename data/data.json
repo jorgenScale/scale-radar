@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:51:56Z",
+ "generated_at": "2026-12-13T08:40:40Z",
  "mode": "live",
  "news": [
   {
@@ -213,6 +213,13 @@
    "source": "Kyst.no"
   },
   {
+   "title": "Omsettelige lusekvoter – godt begrunnet i teorien, krevende i praksis",
+   "url": "https://www.intrafish.no/debatt/omsettelige-lusekvoter-godt-begrunnet-i-teorien-krevende-i-praksis/2-1-2087665",
+   "published": null,
+   "source_key": "intrafish",
+   "source": "Intrafish"
+  },
+  {
    "title": "Et politisk mageplask til 50 milliarder",
    "url": "https://www.intrafish.no/kommentarer/norges-dyreste-feilberegning/2-1-2087588",
    "published": null,
@@ -271,13 +278,6 @@
   {
    "title": "Flere landbaserte selskap satser slik nå",
    "url": "https://www.intrafish.no/landbasert/vil-tjene-penger-tidligere-flere-landbaserte-oppdrettere-satser-slik-na/2-1-2086694",
-   "published": null,
-   "source_key": "intrafish",
-   "source": "Intrafish"
-  },
-  {
-   "title": "Skretting hadde tre valg. Til slutt valgte de dette",
-   "url": "https://www.intrafish.no/teknologi/skretting-dropper-forbrukerfrykten-og-velger-kylling/2-1-2086646",
    "published": null,
    "source_key": "intrafish",
    "source": "Intrafish"
@@ -539,7 +539,7 @@
  "salmon_price": {
   "status": "ok",
   "unit": "kr/kg",
-  "published": "2026-12-12",
+  "published": "2026-12-13",
   "source": "SSB tabell 03024",
   "source_url": "https://www.ssb.no/statbank/table/03024",
   "note": "Ukentlig gjennomsnittlig eksportpris for fersk laks (alle vektklasser, inkl. kontrakt). Publiseres av SSB onsdag for foregående uke.",
@@ -634,7 +634,7 @@
  "applications": {
   "status": "ok",
   "source_url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader",
-  "fetched_at": "2026-12-12T19:52:06Z",
+  "fetched_at": "2026-12-13T08:40:48Z",
   "types": {
    "new_site": {
     "apptype": "NEW_SITE",
@@ -760,26 +760,26 @@
       "lon": 22.54155,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002861",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
+       "mtb_tonn": 3600,
+       "planned_production_tonn": 4000,
        "cycle_months": 22,
        "feed_per_cycle_tonn": 4400,
        "max_monthly_feed_tonn": 400,
-       "mtb_tonn": 3600,
-       "planned_production_tonn": 4000,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Finnmark",
-       "Innsendt": "23.11.2026",
        "Kommune": "Alta",
-       "Maksimal månedlig fôring": "400 tonn",
+       "Fylke": "Finnmark",
        "Maksimal tillatt biomasse (MTB)": "3 600 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 400 tonn",
        "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
-       "Produksjonssykluslengde": "22 mnd"
+       "Produksjonssykluslengde": "22 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 400 tonn",
+       "Maksimal månedlig fôring": "400 tonn",
+       "Innsendt": "23.11.2026",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 0,
@@ -808,26 +808,26 @@
       "lon": 22.62886,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002860",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
+       "mtb_tonn": 3600,
+       "planned_production_tonn": 4000,
        "cycle_months": 22,
        "feed_per_cycle_tonn": 4400,
        "max_monthly_feed_tonn": 400,
-       "mtb_tonn": 3600,
-       "planned_production_tonn": 4000,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Finnmark",
-       "Innsendt": "23.11.2026",
        "Kommune": "Alta",
-       "Maksimal månedlig fôring": "400 tonn",
+       "Fylke": "Finnmark",
        "Maksimal tillatt biomasse (MTB)": "3 600 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 400 tonn",
        "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
-       "Produksjonssykluslengde": "22 mnd"
+       "Produksjonssykluslengde": "22 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 400 tonn",
+       "Maksimal månedlig fôring": "400 tonn",
+       "Innsendt": "23.11.2026",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 0,
@@ -1056,26 +1056,26 @@
       "lon": 12.19001,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002791",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3120,
+       "planned_production_tonn": 4000,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 4600,
        "max_monthly_feed_tonn": 350,
-       "mtb_tonn": 3120,
-       "planned_production_tonn": 4000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "02.10.2026",
        "Kommune": "Vega",
-       "Maksimal månedlig fôring": "350 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "3 120 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 600 tonn",
        "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 600 tonn",
+       "Maksimal månedlig fôring": "350 tonn",
+       "Innsendt": "02.10.2026",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 16,
@@ -1217,26 +1217,26 @@
       "lon": 12.47566,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002780",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 4200,
+       "planned_production_tonn": 7000,
        "cycle_months": 12,
        "feed_per_cycle_tonn": 8400,
        "max_monthly_feed_tonn": 1800,
-       "mtb_tonn": 4200,
-       "planned_production_tonn": 7000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "22.09.2026",
        "Kommune": "Lurøy",
-       "Maksimal månedlig fôring": "1 800 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "4 200 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "8 400 tonn",
        "Planlagt produksjon per produksjonssyklus": "7 000 tonn",
-       "Produksjonssykluslengde": "12 mnd"
+       "Produksjonssykluslengde": "12 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "8 400 tonn",
+       "Maksimal månedlig fôring": "1 800 tonn",
+       "Innsendt": "22.09.2026",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 27,
@@ -4047,7 +4047,7 @@
          "last_title": "Svar - Akvakultursøknad SP-2025-002255 - Sterling White Halibut AS 983356494 - Søknad for andre fiskearter ved lokalitet Toftekalven i Kvinnherad kommune"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Toftekalven%22%20Sterling"
       }
      },
@@ -4179,7 +4179,7 @@
          "last_title": "ORIENTERING OM OVERSENDELSE AV KLAGESAK TIL HOVEDKONTORET"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22B%C3%A5thella%22%20Norcod"
       }
      },
@@ -4256,7 +4256,7 @@
          "last_title": "Merknader til klagesak – klage over avslag på søknad om endring av art fra torsk til laks ved lokalitet 45128 Røneset"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%2245128%20R%C3%B8neset%22%20Hofseth"
       }
      },
@@ -4338,7 +4338,7 @@
          "last_title": "Oppstart av klagebehandling - søknad om hold av kveite i ventemerd - lokalitet 27376 Hendneset"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hendneset%22%20Pure"
       }
      },
@@ -4530,26 +4530,26 @@
       "lon": 22.67121,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002080",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
+       "mtb_tonn": 5400,
+       "planned_production_tonn": 7000,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 8000,
        "max_monthly_feed_tonn": 600,
-       "mtb_tonn": 5400,
-       "planned_production_tonn": 7000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Finnmark",
-       "Innsendt": "18.09.2025",
        "Kommune": "Hasvik",
-       "Maksimal månedlig fôring": "600 tonn",
+       "Fylke": "Finnmark",
        "Maksimal tillatt biomasse (MTB)": "5 400 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "8 000 tonn",
        "Planlagt produksjon per produksjonssyklus": "7 000 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "8 000 tonn",
+       "Maksimal månedlig fôring": "600 tonn",
+       "Innsendt": "18.09.2025",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -4591,7 +4591,7 @@
          "last_title": "Orientering om oversendelse av klagesak til klagesaksenheten"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22%C3%98yfjorden%22%20Mowi"
       }
      },
@@ -4614,26 +4614,26 @@
       "lon": 12.04247,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002074",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3599,
+       "planned_production_tonn": 4407,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 5003,
        "max_monthly_feed_tonn": 464,
-       "mtb_tonn": 3599,
-       "planned_production_tonn": 4407,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "05.09.2025",
        "Kommune": "Brønnøy",
-       "Maksimal månedlig fôring": "464 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "3 599 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 003 tonn",
        "Planlagt produksjon per produksjonssyklus": "4 407 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 003 tonn",
+       "Maksimal månedlig fôring": "464 tonn",
+       "Innsendt": "05.09.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 43,
@@ -4675,7 +4675,7 @@
          "last_title": "Ettersending til settestatsforvalter - klage på Kystverket sitt avslag - akvakultur - Brønnøy - Torghatten Farming AS - lokalitet Bolværet"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Bolv%C3%A6ret%22%20Torghatten"
       }
      },
@@ -4698,26 +4698,26 @@
       "lon": 5.82816,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002071",
       "details": {
-       "case_handler": "Møre og Romsdal fylkeskommune",
+       "mtb_tonn": 1560,
+       "planned_production_tonn": 1600,
        "cycle_months": 60,
        "feed_per_cycle_tonn": 2000,
        "max_monthly_feed_tonn": 126,
-       "mtb_tonn": 1560,
-       "planned_production_tonn": 1600,
        "species": "Kveite",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Møre og Romsdal fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
        "Art": "Kveite",
-       "Fylke": "Møre og Romsdal",
-       "Innsendt": "03.09.2025",
        "Kommune": "Vanylven",
-       "Maksimal månedlig fôring": "126 tonn",
+       "Fylke": "Møre og Romsdal",
        "Maksimal tillatt biomasse (MTB)": "1 560 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 000 tonn",
        "Planlagt produksjon per produksjonssyklus": "1 600 tonn",
-       "Produksjonssykluslengde": "60 mnd"
+       "Produksjonssykluslengde": "60 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 000 tonn",
+       "Maksimal månedlig fôring": "126 tonn",
+       "Innsendt": "03.09.2025",
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
       },
       "einnsyn": {
        "count": 43,
@@ -4752,7 +4752,7 @@
          "last_title": "Klage - bilag 3 - akvakultur - Vanylven - Nordic Halibut AS - lokalitet Korsfura - oppdrett av matfisk av kveite - SP-2025-002071"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Korsfura%22%20Nordic"
       }
      },
@@ -4954,26 +4954,26 @@
       "lon": 13.10104,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002023",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 8000,
+       "planned_production_tonn": 14000,
        "cycle_months": 12,
        "feed_per_cycle_tonn": 14000,
        "max_monthly_feed_tonn": 1500,
-       "mtb_tonn": 8000,
-       "planned_production_tonn": 14000,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Nordland",
-       "Innsendt": "27.06.2025",
        "Kommune": "Moskenes",
-       "Maksimal månedlig fôring": "1 500 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "8 000 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "14 000 tonn",
        "Planlagt produksjon per produksjonssyklus": "14 000 tonn",
-       "Produksjonssykluslengde": "12 mnd"
+       "Produksjonssykluslengde": "12 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "14 000 tonn",
+       "Maksimal månedlig fôring": "1 500 tonn",
+       "Innsendt": "27.06.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 28,
@@ -5008,7 +5008,7 @@
          "last_title": "Oversendelse av søknad - akvakultur - Moskenes - Multigen Gadus AS - lokalitet Vorfjorden"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Vorfjorden%22%20Multigen"
       }
      },
@@ -5108,32 +5108,32 @@
       "lon": 5.18985,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001984",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 2340,
+       "planned_production_tonn": 2150,
        "cycle_months": 11,
        "feed_per_cycle_tonn": 1230,
        "max_monthly_feed_tonn": 507,
-       "mtb_tonn": 2340,
-       "planned_production_tonn": 2150,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "20.06.2025",
        "Kommune": "Bømlo",
-       "Maksimal månedlig fôring": "507 tonn",
+       "Fylke": "Vestland",
        "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "1 230 tonn",
        "Planlagt produksjon per produksjonssyklus": "2 150 tonn",
-       "Produksjonssykluslengde": "11 mnd"
+       "Produksjonssykluslengde": "11 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "1 230 tonn",
+       "Maksimal månedlig fôring": "507 tonn",
+       "Innsendt": "20.06.2025",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 1,
        "last": "2026-11-09",
        "steps": {},
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Selv%C3%A5gneset%22%20Hardingsmolt"
       }
      },
@@ -5156,26 +5156,26 @@
       "lon": 12.0936,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001981",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3120,
+       "planned_production_tonn": 4500,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 5000,
        "max_monthly_feed_tonn": 500,
-       "mtb_tonn": 3120,
-       "planned_production_tonn": 4500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "18.06.2025",
        "Kommune": "Brønnøy",
-       "Maksimal månedlig fôring": "500 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "3 120 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 000 tonn",
        "Planlagt produksjon per produksjonssyklus": "4 500 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 000 tonn",
+       "Maksimal månedlig fôring": "500 tonn",
+       "Innsendt": "18.06.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 41,
@@ -5217,7 +5217,7 @@
          "last_title": "Uttalelse til klage - akvakultur - Brønnøy - Mowi Seawater Norway AS - lokalitet Stortorgnes"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Stortorgnes%22%20Mowi"
       }
      },
@@ -5240,26 +5240,26 @@
       "lon": 12.6813,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001973",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 2340,
+       "planned_production_tonn": 2340,
        "cycle_months": 12,
        "feed_per_cycle_tonn": 2808,
        "max_monthly_feed_tonn": 500,
-       "mtb_tonn": 2340,
-       "planned_production_tonn": 2340,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Nordland",
-       "Innsendt": "16.06.2025",
        "Kommune": "Brønnøy",
-       "Maksimal månedlig fôring": "500 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 808 tonn",
        "Planlagt produksjon per produksjonssyklus": "2 340 tonn",
-       "Produksjonssykluslengde": "12 mnd"
+       "Produksjonssykluslengde": "12 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 808 tonn",
+       "Maksimal månedlig fôring": "500 tonn",
+       "Innsendt": "16.06.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 54,
@@ -5301,7 +5301,7 @@
          "last_title": "Klage på vedtak om avslag på søknad ny lokalitet Ramnbergvika i Brønnøy kommune - Codfarm AS - Underinstans"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ramnbergvika%22%20Codfarm"
       }
      },
@@ -5463,30 +5463,30 @@
       "lon": 23.7558,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001924",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
-       "cycle_months": 22,
-       "decided": "2026-09-21",
-       "feed_per_cycle_tonn": 4400,
-       "max_monthly_feed_tonn": 75,
        "mtb_tonn": 3600,
        "planned_production_tonn": 4000,
-       "result": "Avslått",
+       "cycle_months": 22,
+       "feed_per_cycle_tonn": 4400,
+       "max_monthly_feed_tonn": 75,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "decided": "2026-09-21",
+       "result": "Avslått",
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Torsk",
-       "Ferdigbehandlet": "21.09.2026",
-       "Fylke": "Finnmark",
-       "Innsendt": "19.05.2025",
        "Kommune": "Hammerfest",
-       "Maksimal månedlig fôring": "75 tonn",
+       "Fylke": "Finnmark",
        "Maksimal tillatt biomasse (MTB)": "3 600 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 400 tonn",
        "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
        "Produksjonssykluslengde": "22 mnd",
-       "Resultat": "Avslått"
+       "Planlagt fôrforbruk per produksjonssyklus": "4 400 tonn",
+       "Maksimal månedlig fôring": "75 tonn",
+       "Innsendt": "19.05.2025",
+       "Ferdigbehandlet": "21.09.2026",
+       "Resultat": "Avslått",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -5528,7 +5528,7 @@
          "last_title": "Begrunnelse til klage på akvakulturtillatelse"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Segelnes%22%20Kime"
       }
      },
@@ -5705,26 +5705,26 @@
       "lon": 15.06147,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001899",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3599,
+       "planned_production_tonn": 5000,
        "cycle_months": 26,
        "feed_per_cycle_tonn": 7181,
        "max_monthly_feed_tonn": 500,
-       "mtb_tonn": 3599,
-       "planned_production_tonn": 5000,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Nordland",
-       "Innsendt": "25.04.2025",
        "Kommune": "Øksnes",
-       "Maksimal månedlig fôring": "500 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "3 599 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 181 tonn",
        "Planlagt produksjon per produksjonssyklus": "5 000 tonn",
-       "Produksjonssykluslengde": "26 mnd"
+       "Produksjonssykluslengde": "26 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 181 tonn",
+       "Maksimal månedlig fôring": "500 tonn",
+       "Innsendt": "25.04.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 39,
@@ -5766,7 +5766,7 @@
          "last_title": "Oversendelse av klage - begjæring om utsatt iverksettelse - akvakultur - Øksnes - Multigen AS - lokalitet Oppmyrbogen - 45291"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Oppmyrbogen%22%20Vester%C3%A5len"
       }
      },
@@ -5845,26 +5845,26 @@
       "lon": 5.28832,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001897",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 3600,
+       "planned_production_tonn": 4000,
        "cycle_months": 20,
        "feed_per_cycle_tonn": 4800,
        "max_monthly_feed_tonn": 800,
-       "mtb_tonn": 3600,
-       "planned_production_tonn": 4000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "24.04.2025",
        "Kommune": "Austevoll",
-       "Maksimal månedlig fôring": "800 tonn",
+       "Fylke": "Vestland",
        "Maksimal tillatt biomasse (MTB)": "3 600 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 800 tonn",
        "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
-       "Produksjonssykluslengde": "20 mnd"
+       "Produksjonssykluslengde": "20 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 800 tonn",
+       "Maksimal månedlig fôring": "800 tonn",
+       "Innsendt": "24.04.2025",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 23,
@@ -5906,7 +5906,7 @@
          "last_title": "Kopi - Løyve - etablering av akvakulturanlegg for laksefisk - lokalitet Apalvik - Austevoll kommune"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Apalvik%22%20Sj%C3%B8troll"
       }
      },
@@ -6013,32 +6013,32 @@
       "lon": 28.23349,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001890",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
+       "mtb_tonn": 5670,
+       "planned_production_tonn": 6500,
        "cycle_months": 22,
        "feed_per_cycle_tonn": 7800,
        "max_monthly_feed_tonn": 1100,
-       "mtb_tonn": 5670,
-       "planned_production_tonn": 6500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Finnmark",
-       "Innsendt": "15.04.2025",
        "Kommune": "Gamvik",
-       "Maksimal månedlig fôring": "1 100 tonn",
+       "Fylke": "Finnmark",
        "Maksimal tillatt biomasse (MTB)": "5 670 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 800 tonn",
        "Planlagt produksjon per produksjonssyklus": "6 500 tonn",
-       "Produksjonssykluslengde": "22 mnd"
+       "Produksjonssykluslengde": "22 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 800 tonn",
+       "Maksimal månedlig fôring": "1 100 tonn",
+       "Innsendt": "15.04.2025",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Koi%C3%B8ya%22%20Cermaq"
       }
      },
@@ -6159,26 +6159,26 @@
       "lon": 10.30142,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001865",
       "details": {
-       "case_handler": "Trøndelag fylkeskommune",
+       "mtb_tonn": 3599,
+       "planned_production_tonn": 5400,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 6000,
        "max_monthly_feed_tonn": 450,
-       "mtb_tonn": 3599,
-       "planned_production_tonn": 5400,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Trøndelag fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Trøndelag",
-       "Innsendt": "01.04.2025",
        "Kommune": "Osen",
-       "Maksimal månedlig fôring": "450 tonn",
+       "Fylke": "Trøndelag",
        "Maksimal tillatt biomasse (MTB)": "3 599 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "6 000 tonn",
        "Planlagt produksjon per produksjonssyklus": "5 400 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "6 000 tonn",
+       "Maksimal månedlig fôring": "450 tonn",
+       "Innsendt": "01.04.2025",
+       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune"
       },
       "einnsyn": {
        "count": 38,
@@ -6220,7 +6220,7 @@
          "last_title": "Svar på oversendelse ifm. søknad akvakulturlokalitet Buarøya - Ode AS - Høring av supplerende opplysninger, offentlig ettersyn og kommunal behandling"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Buar%C3%B8ya%22%20Ode"
       }
      },
@@ -6474,26 +6474,26 @@
       "lon": 5.28628,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001849",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 780,
+       "planned_production_tonn": 780,
        "cycle_months": 24,
        "feed_per_cycle_tonn": 0,
        "max_monthly_feed_tonn": 0,
-       "mtb_tonn": 780,
-       "planned_production_tonn": 780,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Vestland",
-       "Innsendt": "11.03.2025",
        "Kommune": "Austevoll",
-       "Maksimal månedlig fôring": "0 tonn",
+       "Fylke": "Vestland",
        "Maksimal tillatt biomasse (MTB)": "780 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "0 tonn",
        "Planlagt produksjon per produksjonssyklus": "780 tonn",
-       "Produksjonssykluslengde": "24 mnd"
+       "Produksjonssykluslengde": "24 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "0 tonn",
+       "Maksimal månedlig fôring": "0 tonn",
+       "Innsendt": "11.03.2025",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 51,
@@ -6542,7 +6542,7 @@
          "last_title": "Kopi - orientering om oversendelse av klagesak - lokalitet Apalvika-Vinnes - Austevoll kommune"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Apalvika-Vinnes%22%20Elska"
       }
      },
@@ -6918,26 +6918,26 @@
       "lon": 8.56557,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001787",
       "details": {
-       "case_handler": "Møre og Romsdal fylkeskommune",
+       "mtb_tonn": 2340,
+       "planned_production_tonn": 2400,
        "cycle_months": 60,
        "feed_per_cycle_tonn": 3000,
        "max_monthly_feed_tonn": 190,
-       "mtb_tonn": 2340,
-       "planned_production_tonn": 2400,
        "species": "Kveite",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Møre og Romsdal fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
        "Art": "Kveite",
-       "Fylke": "Møre og Romsdal",
-       "Innsendt": "04.02.2025",
        "Kommune": "Aure",
-       "Maksimal månedlig fôring": "190 tonn",
+       "Fylke": "Møre og Romsdal",
        "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "3 000 tonn",
        "Planlagt produksjon per produksjonssyklus": "2 400 tonn",
-       "Produksjonssykluslengde": "60 mnd"
+       "Produksjonssykluslengde": "60 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "3 000 tonn",
+       "Maksimal månedlig fôring": "190 tonn",
+       "Innsendt": "04.02.2025",
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -6972,7 +6972,7 @@
          "last_title": "Møteforespørsel vedr. klage på vedtak om avslag på søknad om kveiteoppdrett på lokalitet Storvika"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Storvika%22%20Nordic"
       }
      },
@@ -6995,31 +6995,31 @@
       "lon": 17.02471,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001718",
       "details": {
-       "case_handler": "Troms fylkeskommune",
+       "mtb_tonn": 5460,
+       "planned_production_tonn": 6000,
        "cycle_months": 24,
        "feed_per_cycle_tonn": 6600,
        "max_monthly_feed_tonn": 1100,
-       "mtb_tonn": 5460,
-       "planned_production_tonn": 6000,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "TF-I-0005 , TF-I-0007 , TF-I-0004 , TF-I-0008 , TF-I-0006",
-       "Ansvarlig saksbehandler": "Troms fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Troms",
-       "Innsendt": "16.01.2025",
-       "Kapasitet": "3 600 tonn",
        "Kommune": "Ibestad",
-       "Lokalitet": "Forså",
+       "Fylke": "Troms",
        "Lokalitetsnummer": "45098",
-       "Maksimal månedlig fôring": "1 100 tonn",
-       "Maksimal tillatt biomasse (MTB)": "5 460 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "6 600 tonn",
-       "Planlagt produksjon per produksjonssyklus": "6 000 tonn",
+       "Lokalitet": "Forså",
        "Plassering": "Sjø",
-       "Produksjonssykluslengde": "24 mnd"
+       "Kapasitet": "3 600 tonn",
+       "Aktive tillatelser": "TF-I-0005 , TF-I-0007 , TF-I-0004 , TF-I-0008 , TF-I-0006",
+       "Maksimal tillatt biomasse (MTB)": "5 460 tonn",
+       "Planlagt produksjon per produksjonssyklus": "6 000 tonn",
+       "Produksjonssykluslengde": "24 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "6 600 tonn",
+       "Maksimal månedlig fôring": "1 100 tonn",
+       "Innsendt": "16.01.2025",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
       },
       "einnsyn": {
        "count": 15,
@@ -7047,7 +7047,7 @@
          "last_title": "Fiskeridirektoratets uttalelse til søknad om akvakulturtillatelse - SP-2025-001718 - 45098 Forså - Kime Akva AS - Ibestad kommune"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Fors%C3%A5%22%20Kime"
       }
      },
@@ -7210,26 +7210,26 @@
       "lon": 5.1882,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001701",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 2340,
+       "planned_production_tonn": 6800,
        "cycle_months": 48,
        "feed_per_cycle_tonn": 8840,
        "max_monthly_feed_tonn": 250,
-       "mtb_tonn": 2340,
-       "planned_production_tonn": 6800,
        "species": "Kveite",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Kveite",
-       "Fylke": "Vestland",
-       "Innsendt": "19.12.2024",
        "Kommune": "Fitjar",
-       "Maksimal månedlig fôring": "250 tonn",
+       "Fylke": "Vestland",
        "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "8 840 tonn",
        "Planlagt produksjon per produksjonssyklus": "6 800 tonn",
-       "Produksjonssykluslengde": "48 mnd"
+       "Produksjonssykluslengde": "48 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "8 840 tonn",
+       "Maksimal månedlig fôring": "250 tonn",
+       "Innsendt": "19.12.2024",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -7278,7 +7278,7 @@
          "last_title": "TUBILAH AS - MATTILSYNET OMGJØR VEDTAK ETTER KLAGE OG GIR KLARERING AV NY LOKALITET - NATTERØY"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Natter%C3%B8y%22%20Tubilah"
       }
      },
@@ -7881,26 +7881,26 @@
       "lon": 29.46686,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001549",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
+       "mtb_tonn": 5400,
+       "planned_production_tonn": 5400,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 5940,
        "max_monthly_feed_tonn": 990,
-       "mtb_tonn": 5400,
-       "planned_production_tonn": 5400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Finnmark",
-       "Innsendt": "20.09.2024",
        "Kommune": "Vadsø",
-       "Maksimal månedlig fôring": "990 tonn",
+       "Fylke": "Finnmark",
        "Maksimal tillatt biomasse (MTB)": "5 400 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 940 tonn",
        "Planlagt produksjon per produksjonssyklus": "5 400 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 940 tonn",
+       "Maksimal månedlig fôring": "990 tonn",
+       "Innsendt": "20.09.2024",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 24,
@@ -7942,7 +7942,7 @@
          "last_title": "Orientering om mottatt klage på avslag - akvakultur - Vadsø - Lerøy Aurora AS - Sandskjæret"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sandskj%C3%A6ret%22%20Ler%C3%B8y"
       }
      },
@@ -8315,26 +8315,26 @@
       "lon": 13.18065,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001425",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3599,
+       "planned_production_tonn": 3599,
        "cycle_months": 22,
        "feed_per_cycle_tonn": 4318,
        "max_monthly_feed_tonn": 300,
-       "mtb_tonn": 3599,
-       "planned_production_tonn": 3599,
        "species": "Torsk",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Torsk",
-       "Fylke": "Nordland",
-       "Innsendt": "07.08.2024",
        "Kommune": "Flakstad",
-       "Maksimal månedlig fôring": "300 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "3 599 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 318 tonn",
        "Planlagt produksjon per produksjonssyklus": "3 599 tonn",
-       "Produksjonssykluslengde": "22 mnd"
+       "Produksjonssykluslengde": "22 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 318 tonn",
+       "Maksimal månedlig fôring": "300 tonn",
+       "Innsendt": "07.08.2024",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 18,
@@ -8362,7 +8362,7 @@
          "last_title": "North Cod Production AS - Søknad om lokalitet Veggen i Flakstad kommune - Søknad klar til behandling"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Veggen%22%20North"
       }
      },
@@ -8592,32 +8592,32 @@
       "lon": 17.30966,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001281",
       "details": {
-       "case_handler": "Troms fylkeskommune",
+       "mtb_tonn": 2340,
+       "planned_production_tonn": 2331,
        "cycle_months": 15,
        "feed_per_cycle_tonn": 2564,
        "max_monthly_feed_tonn": 253,
-       "mtb_tonn": 2340,
-       "planned_production_tonn": 2331,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Troms fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Troms",
-       "Innsendt": "31.05.2024",
        "Kommune": "Gratangen",
-       "Maksimal månedlig fôring": "253 tonn",
+       "Fylke": "Troms",
        "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 564 tonn",
        "Planlagt produksjon per produksjonssyklus": "2 331 tonn",
-       "Produksjonssykluslengde": "15 mnd"
+       "Produksjonssykluslengde": "15 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 564 tonn",
+       "Maksimal månedlig fôring": "253 tonn",
+       "Innsendt": "31.05.2024",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
       },
       "einnsyn": {
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ikke%20Relevant%20DA%20det%20S%C3%B8kes%20om%20Forlengelse%20av%20Fou%20Tillatelser%22%20Seacalx"
       }
      },
@@ -9401,26 +9401,26 @@
       "lon": 12.13,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-000739",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3900,
+       "planned_production_tonn": 5000,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 5750,
        "max_monthly_feed_tonn": 500,
-       "mtb_tonn": 3900,
-       "planned_production_tonn": 5000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "05.02.2024",
        "Kommune": "Sømna",
-       "Maksimal månedlig fôring": "500 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "3 900 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 750 tonn",
        "Planlagt produksjon per produksjonssyklus": "5 000 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 750 tonn",
+       "Maksimal månedlig fôring": "500 tonn",
+       "Innsendt": "05.02.2024",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 54,
@@ -9462,7 +9462,7 @@
          "last_title": "Akvakultursøknad SP-2024-000739 - Mowi Seawater Norway AS 921668236 - Uttalelse fra Fiskeridirektoratet 971203420"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22S%C3%B8mnes%C3%B8ya%22%20Mowi"
       }
      },
@@ -9485,26 +9485,26 @@
       "lon": 12.46122,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-000697",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3120,
+       "planned_production_tonn": 3450,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 3800,
        "max_monthly_feed_tonn": 550,
-       "mtb_tonn": 3120,
-       "planned_production_tonn": 3450,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "16.01.2024",
        "Kommune": "Alstahaug",
-       "Maksimal månedlig fôring": "550 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "3 120 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "3 800 tonn",
        "Planlagt produksjon per produksjonssyklus": "3 450 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "3 800 tonn",
+       "Maksimal månedlig fôring": "550 tonn",
+       "Innsendt": "16.01.2024",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -9553,7 +9553,7 @@
          "last_title": "Svar på møteforespørsel - Klagesak om avslag på søknad om tillatelse for akvakultur på ny lokalitet Mindland"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Mindland%22%20Akvafuture"
       }
      },
@@ -9898,26 +9898,26 @@
       "lon": 5.84856,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2023-000647",
       "details": {
-       "case_handler": "Rogaland fylkeskommune",
+       "mtb_tonn": 2340,
+       "planned_production_tonn": 2340,
        "cycle_months": 12,
        "feed_per_cycle_tonn": 2800,
        "max_monthly_feed_tonn": 400,
-       "mtb_tonn": 2340,
-       "planned_production_tonn": 2340,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Rogaland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Rogaland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Rogaland",
-       "Innsendt": "17.11.2023",
        "Kommune": "Stavanger",
-       "Maksimal månedlig fôring": "400 tonn",
+       "Fylke": "Rogaland",
        "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 800 tonn",
        "Planlagt produksjon per produksjonssyklus": "2 340 tonn",
-       "Produksjonssykluslengde": "12 mnd"
+       "Produksjonssykluslengde": "12 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 800 tonn",
+       "Maksimal månedlig fôring": "400 tonn",
+       "Innsendt": "17.11.2023",
+       "Ansvarlig saksbehandler": "Rogaland fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -9966,7 +9966,7 @@
          "last_title": "Tilbakemelding - Akvakultur - Stavanger - Seashore Sjø AS - lokalitet 24715 Langholmen - ny lokalitet"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Langholmen%22%20Seashore"
       }
      },
@@ -10347,26 +10347,26 @@
       "lon": 20.69277,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2023-000323",
       "details": {
-       "case_handler": "Troms fylkeskommune",
+       "mtb_tonn": 7200,
+       "planned_production_tonn": 8000,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 8800,
        "max_monthly_feed_tonn": 1320,
-       "mtb_tonn": 7200,
-       "planned_production_tonn": 8000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Troms fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Troms",
-       "Innsendt": "25.08.2023",
        "Kommune": "Skjervøy",
-       "Maksimal månedlig fôring": "1 320 tonn",
+       "Fylke": "Troms",
        "Maksimal tillatt biomasse (MTB)": "7 200 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "8 800 tonn",
        "Planlagt produksjon per produksjonssyklus": "8 000 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "8 800 tonn",
+       "Maksimal månedlig fôring": "1 320 tonn",
+       "Innsendt": "25.08.2023",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
       },
       "einnsyn": {
        "count": 56,
@@ -10408,7 +10408,7 @@
          "last_title": "Kopi - Mattilsynet endrer vedtak etter klage"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Bj%C3%B8rnvika%22%20Ler%C3%B8y"
       }
      },
@@ -11264,28 +11264,28 @@
       "lon": 8.41765,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002863",
       "details": {
-       "case_handler": "Møre og Romsdal fylkeskommune",
+       "planned_production_tonn": 4400,
        "feed_per_cycle_tonn": 5000,
        "max_monthly_feed_tonn": 1450,
-       "planned_production_tonn": 4400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Møre og Romsdal fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "ST-AA-0027 , M-SM-0034 , M-SM-0036 , ST-AA-0029 , M-AV-0001 , M-SM-0035 , ST-AA-0028",
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Møre og Romsdal",
-       "Innsendt": "26.11.2026",
-       "Kapasitet": "6 240 tonn",
        "Kommune": "Aure",
-       "Lokalitet": "Gjerde",
+       "Fylke": "Møre og Romsdal",
        "Lokalitetsnummer": "33617",
-       "Maksimal månedlig fôring": "1 450 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 000 tonn",
-       "Planlagt produksjon per produksjonssyklus": "4 400 tonn",
+       "Lokalitet": "Gjerde",
        "Plassering": "Sjø",
-       "Produksjonsområde": "Nordmøre og Sør-Trøndelag (Gul)"
+       "Kapasitet": "6 240 tonn",
+       "Produksjonsområde": "Nordmøre og Sør-Trøndelag (Gul)",
+       "Aktive tillatelser": "ST-AA-0027 , M-SM-0034 , M-SM-0036 , ST-AA-0029 , M-AV-0001 , M-SM-0035 , ST-AA-0028",
+       "Planlagt produksjon per produksjonssyklus": "4 400 tonn",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 000 tonn",
+       "Maksimal månedlig fôring": "1 450 tonn",
+       "Innsendt": "26.11.2026",
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
       },
       "einnsyn": {
        "count": 2,
@@ -11322,32 +11322,32 @@
       "lon": 16.72338,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002825",
       "details": {
-       "case_handler": "Troms fylkeskommune",
+       "mtb_tonn": 8500,
+       "planned_production_tonn": 9500,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 11500,
        "max_monthly_feed_tonn": 1450,
-       "mtb_tonn": 8500,
-       "planned_production_tonn": 9500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "T-D-0010 , T-D-0009 , T-D-0011 , T-D-0013 , T-D-0012 , T-TN-0005 , T-TN-0001 , T-G-0008",
-       "Ansvarlig saksbehandler": "Troms fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Troms",
-       "Innsendt": "16.11.2026",
-       "Kapasitet": "5 780 tonn",
        "Kommune": "Harstad",
-       "Lokalitet": "Mollvika",
+       "Fylke": "Troms",
        "Lokalitetsnummer": "36077",
-       "Maksimal månedlig fôring": "1 450 tonn",
-       "Maksimal tillatt biomasse (MTB)": "8 500 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "11 500 tonn",
-       "Planlagt produksjon per produksjonssyklus": "9 500 tonn",
+       "Lokalitet": "Mollvika",
        "Plassering": "Sjø",
+       "Kapasitet": "5 780 tonn",
        "Produksjonsområde": "Andøya til Senja (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "T-D-0010 , T-D-0009 , T-D-0011 , T-D-0013 , T-D-0012 , T-TN-0005 , T-TN-0001 , T-G-0008",
+       "Maksimal tillatt biomasse (MTB)": "8 500 tonn",
+       "Planlagt produksjon per produksjonssyklus": "9 500 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "11 500 tonn",
+       "Maksimal månedlig fôring": "1 450 tonn",
+       "Innsendt": "16.11.2026",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
       },
       "einnsyn": {
        "count": 13,
@@ -11384,32 +11384,32 @@
       "lon": 6.93815,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002823",
       "details": {
-       "case_handler": "Møre og Romsdal fylkeskommune",
+       "mtb_tonn": 6240,
+       "planned_production_tonn": 8800,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 10800,
        "max_monthly_feed_tonn": 900,
-       "mtb_tonn": 6240,
-       "planned_production_tonn": 8800,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Møre og Romsdal fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "M-H-0006 , M-M-0008 , M-RA-0016 , M-MD-0019 , M-VS-0017 , M-VS-0018 , M-MD-0005",
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Møre og Romsdal",
-       "Innsendt": "10.11.2026",
-       "Kapasitet": "3 120 tonn",
        "Kommune": "Molde",
-       "Lokalitet": "Setevika",
+       "Fylke": "Møre og Romsdal",
        "Lokalitetsnummer": "12244",
-       "Maksimal månedlig fôring": "900 tonn",
-       "Maksimal tillatt biomasse (MTB)": "6 240 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "10 800 tonn",
-       "Planlagt produksjon per produksjonssyklus": "8 800 tonn",
+       "Lokalitet": "Setevika",
        "Plassering": "Sjø",
+       "Kapasitet": "3 120 tonn",
        "Produksjonsområde": "Stadt til Hustadvika (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "M-H-0006 , M-M-0008 , M-RA-0016 , M-MD-0019 , M-VS-0017 , M-VS-0018 , M-MD-0005",
+       "Maksimal tillatt biomasse (MTB)": "6 240 tonn",
+       "Planlagt produksjon per produksjonssyklus": "8 800 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "10 800 tonn",
+       "Maksimal månedlig fôring": "900 tonn",
+       "Innsendt": "10.11.2026",
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
       },
       "einnsyn": {
        "count": 10,
@@ -11460,32 +11460,32 @@
       "lon": 10.11542,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002819",
       "details": {
-       "case_handler": "Trøndelag fylkeskommune",
+       "mtb_tonn": 6240,
+       "planned_production_tonn": 6400,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 7300,
        "max_monthly_feed_tonn": 1500,
-       "mtb_tonn": 6240,
-       "planned_production_tonn": 6400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Trøndelag fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "NT-F-0006 , NT-F-0026 , TR-F-0011 , ST-HE-0014 , TR-O-0002 , NT-F-0009 , TR-O-0001 , TR-O-0003 , M-FI-0002 , TR-AA-0007",
-       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Trøndelag",
-       "Innsendt": "03.11.2026",
-       "Kapasitet": "3 120 tonn",
        "Kommune": "Åfjord",
-       "Lokalitet": "Drevflesa",
+       "Fylke": "Trøndelag",
        "Lokalitetsnummer": "36917",
-       "Maksimal månedlig fôring": "1 500 tonn",
-       "Maksimal tillatt biomasse (MTB)": "6 240 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 300 tonn",
-       "Planlagt produksjon per produksjonssyklus": "6 400 tonn",
+       "Lokalitet": "Drevflesa",
        "Plassering": "Sjø",
+       "Kapasitet": "3 120 tonn",
        "Produksjonsområde": "Nordmøre og Sør-Trøndelag (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "NT-F-0006 , NT-F-0026 , TR-F-0011 , ST-HE-0014 , TR-O-0002 , NT-F-0009 , TR-O-0001 , TR-O-0003 , M-FI-0002 , TR-AA-0007",
+       "Maksimal tillatt biomasse (MTB)": "6 240 tonn",
+       "Planlagt produksjon per produksjonssyklus": "6 400 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 300 tonn",
+       "Maksimal månedlig fôring": "1 500 tonn",
+       "Innsendt": "03.11.2026",
+       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune"
       },
       "einnsyn": {
        "count": 4,
@@ -11536,32 +11536,32 @@
       "lon": 4.69375,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002813",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 2340,
+       "planned_production_tonn": 2500,
        "cycle_months": 22,
        "feed_per_cycle_tonn": 2700,
        "max_monthly_feed_tonn": 200,
-       "mtb_tonn": 2340,
-       "planned_production_tonn": 2500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-FJ-0010 , SF-SU-0008 , SF-SU-0001 , SF-SU-0023 , SF-FL-0008 , H-AV-0093 , SF-SU-0009 , SF-SU-0030",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "28.10.2026",
-       "Kapasitet": "1 560 tonn",
        "Kommune": "Solund",
-       "Lokalitet": "Kverhelleskjeret",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "39197",
-       "Maksimal månedlig fôring": "200 tonn",
-       "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
-       "Planlagt produksjon per produksjonssyklus": "2 500 tonn",
+       "Lokalitet": "Kverhelleskjeret",
        "Plassering": "Sjø",
+       "Kapasitet": "1 560 tonn",
        "Produksjonsområde": "Nordhordland til Stadt (Gul)",
-       "Produksjonssykluslengde": "22 mnd"
+       "Aktive tillatelser": "H-FJ-0010 , SF-SU-0008 , SF-SU-0001 , SF-SU-0023 , SF-FL-0008 , H-AV-0093 , SF-SU-0009 , SF-SU-0030",
+       "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
+       "Planlagt produksjon per produksjonssyklus": "2 500 tonn",
+       "Produksjonssykluslengde": "22 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
+       "Maksimal månedlig fôring": "200 tonn",
+       "Innsendt": "28.10.2026",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 13,
@@ -11688,30 +11688,30 @@
       "lon": 19.93163,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002806",
       "details": {
-       "case_handler": "Troms fylkeskommune",
+       "mtb_tonn": 10500,
+       "planned_production_tonn": 11500,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 12000,
        "max_monthly_feed_tonn": 1800,
-       "mtb_tonn": 10500,
-       "planned_production_tonn": 11500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "T-K-0036 , T-T-0079 , T-T-0082 , T-T-0083 , F-A-0067 , F-HV-0015 , T-T-0084 , T-T-0078 , T-K-0037 , T-K-0033 , T-T-0080 , T-T-0085 , T-K-0038 , F-KD-0034 , F-M-0043 , T-T-0081 , F-HV-0014",
-       "Ansvarlig saksbehandler": "Troms fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Innsendt": "23.10.2026",
-       "Kapasitet": "7 200 tonn",
-       "Lokalitet": "Korsnes",
        "Lokalitetsnummer": "36797",
-       "Maksimal månedlig fôring": "1 800 tonn",
-       "Maksimal tillatt biomasse (MTB)": "10 500 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "12 000 tonn",
-       "Planlagt produksjon per produksjonssyklus": "11 500 tonn",
+       "Lokalitet": "Korsnes",
        "Plassering": "Sjø",
+       "Kapasitet": "7 200 tonn",
        "Produksjonsområde": "Kvaløya til Loppa (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "T-K-0036 , T-T-0079 , T-T-0082 , T-T-0083 , F-A-0067 , F-HV-0015 , T-T-0084 , T-T-0078 , T-K-0037 , T-K-0033 , T-T-0080 , T-T-0085 , T-K-0038 , F-KD-0034 , F-M-0043 , T-T-0081 , F-HV-0014",
+       "Maksimal tillatt biomasse (MTB)": "10 500 tonn",
+       "Planlagt produksjon per produksjonssyklus": "11 500 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "12 000 tonn",
+       "Maksimal månedlig fôring": "1 800 tonn",
+       "Innsendt": "23.10.2026",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
       },
       "einnsyn": {
        "count": 4,
@@ -12057,30 +12057,30 @@
       "lon": 6.63258,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002796",
       "details": {
-       "case_handler": "Agder fylkeskommune",
+       "planned_production_tonn": 3500,
        "cycle_months": 10,
        "feed_per_cycle_tonn": 4200,
        "max_monthly_feed_tonn": 760,
-       "planned_production_tonn": 3500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Agder fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "VA-F-0013 , VA-F-0014 , R-V-0016 , VA-F-0010 , R-V-0018 , R-HM-0005 , R-V-0017 , AG-F-0006 , R-HM-0007 , VA-F-0015",
-       "Ansvarlig saksbehandler": "Agder fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Agder",
-       "Innsendt": "13.10.2026",
-       "Kapasitet": "7 020 tonn",
        "Kommune": "Flekkefjord",
-       "Lokalitet": "Salvågvika",
+       "Fylke": "Agder",
        "Lokalitetsnummer": "11856",
-       "Maksimal månedlig fôring": "760 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 200 tonn",
-       "Planlagt produksjon per produksjonssyklus": "3 500 tonn",
+       "Lokalitet": "Salvågvika",
        "Plassering": "Sjø",
+       "Kapasitet": "7 020 tonn",
        "Produksjonsområde": "Svenskegrensen til Jæren (Grønn)",
-       "Produksjonssykluslengde": "10 mnd"
+       "Aktive tillatelser": "VA-F-0013 , VA-F-0014 , R-V-0016 , VA-F-0010 , R-V-0018 , R-HM-0005 , R-V-0017 , AG-F-0006 , R-HM-0007 , VA-F-0015",
+       "Planlagt produksjon per produksjonssyklus": "3 500 tonn",
+       "Produksjonssykluslengde": "10 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 200 tonn",
+       "Maksimal månedlig fôring": "760 tonn",
+       "Innsendt": "13.10.2026",
+       "Ansvarlig saksbehandler": "Agder fylkeskommune"
       },
       "einnsyn": {
        "count": 6,
@@ -13025,32 +13025,32 @@
       "lon": 15.16172,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002644",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 3120,
+       "planned_production_tonn": 4000,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 4500,
        "max_monthly_feed_tonn": 500,
-       "mtb_tonn": 3120,
-       "planned_production_tonn": 4000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "N-SF-0009 , N-SF-0012 , N-SF-0011 , N-SF-0008 , N-SF-0013",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "15.07.2026",
-       "Kapasitet": "1 560 tonn",
        "Kommune": "Bodø",
-       "Lokalitet": "Vindvika",
+       "Fylke": "Nordland",
        "Lokalitetsnummer": "19235",
-       "Maksimal månedlig fôring": "500 tonn",
-       "Maksimal tillatt biomasse (MTB)": "3 120 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 500 tonn",
-       "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
+       "Lokalitet": "Vindvika",
        "Plassering": "Sjø",
+       "Kapasitet": "1 560 tonn",
        "Produksjonsområde": "Vestfjorden og Vesterålen (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "N-SF-0009 , N-SF-0012 , N-SF-0011 , N-SF-0008 , N-SF-0013",
+       "Maksimal tillatt biomasse (MTB)": "3 120 tonn",
+       "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 500 tonn",
+       "Maksimal månedlig fôring": "500 tonn",
+       "Innsendt": "15.07.2026",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 20,
@@ -16269,7 +16269,7 @@
          "last_title": "Vedtak om omgjøring av avslag etter klage - Settestatsforvalter - endring biomasse MTB på lokalitet 13782 Helgeneshamn"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Helgeneshamn%22%20Nordlaks"
       }
      },
@@ -16462,30 +16462,30 @@
       "lon": 15.01972,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002108",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "planned_production_tonn": 4500,
        "cycle_months": 21,
        "feed_per_cycle_tonn": 5400,
        "max_monthly_feed_tonn": 750,
-       "planned_production_tonn": 4500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "N-Ø-0001 , N-Ø-0042 , N-Ø-0046 , N-Ø-0009 , N-Ø-0040 , N-Ø-0049 , N-Ø-0047",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "09.10.2025",
-       "Kapasitet": "3 120 tonn",
        "Kommune": "Øksnes",
-       "Lokalitet": "Høydalsvika",
+       "Fylke": "Nordland",
        "Lokalitetsnummer": "13784",
-       "Maksimal månedlig fôring": "750 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 400 tonn",
-       "Planlagt produksjon per produksjonssyklus": "4 500 tonn",
+       "Lokalitet": "Høydalsvika",
        "Plassering": "Sjø",
+       "Kapasitet": "3 120 tonn",
        "Produksjonsområde": "Vestfjorden og Vesterålen (Gul)",
-       "Produksjonssykluslengde": "21 mnd"
+       "Aktive tillatelser": "N-Ø-0001 , N-Ø-0042 , N-Ø-0046 , N-Ø-0009 , N-Ø-0040 , N-Ø-0049 , N-Ø-0047",
+       "Planlagt produksjon per produksjonssyklus": "4 500 tonn",
+       "Produksjonssykluslengde": "21 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 400 tonn",
+       "Maksimal månedlig fôring": "750 tonn",
+       "Innsendt": "09.10.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 18,
@@ -16520,7 +16520,7 @@
          "last_title": "KOPI - Øyfisk AS - Fiskeridirektoratets uttalelse til søknad til behandling om arealendring ved lokalitet Høydalsvika"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22H%C3%B8ydalsvika%22%20%C3%98yfisk"
       }
      },
@@ -17133,30 +17133,30 @@
       "lon": 15.31076,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002079",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "planned_production_tonn": 5200,
        "cycle_months": 12,
        "feed_per_cycle_tonn": 6300,
        "max_monthly_feed_tonn": 950,
-       "planned_production_tonn": 5200,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "N-HM-0018 , N-SG-0044 , N-HM-0020 , N-HM-0019 , N-HM-0009 , N-SG-0003 , N-SG-0043 , N-SG-0014 , N-SG-0042 , N-SG-0041 , N-SG-0005 , N-SG-0045",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "17.09.2025",
-       "Kapasitet": "5 400 tonn",
        "Kommune": "Steigen",
-       "Lokalitet": "Oksøy",
+       "Fylke": "Nordland",
        "Lokalitetsnummer": "11320",
-       "Maksimal månedlig fôring": "950 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "6 300 tonn",
-       "Planlagt produksjon per produksjonssyklus": "5 200 tonn",
+       "Lokalitet": "Oksøy",
        "Plassering": "Sjø",
+       "Kapasitet": "5 400 tonn",
        "Produksjonsområde": "Vestfjorden og Vesterålen (Gul)",
-       "Produksjonssykluslengde": "12 mnd"
+       "Aktive tillatelser": "N-HM-0018 , N-SG-0044 , N-HM-0020 , N-HM-0019 , N-HM-0009 , N-SG-0003 , N-SG-0043 , N-SG-0014 , N-SG-0042 , N-SG-0041 , N-SG-0005 , N-SG-0045",
+       "Planlagt produksjon per produksjonssyklus": "5 200 tonn",
+       "Produksjonssykluslengde": "12 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "6 300 tonn",
+       "Maksimal månedlig fôring": "950 tonn",
+       "Innsendt": "17.09.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -17198,7 +17198,7 @@
          "last_title": "Status lokalitetssøknader - lokalitetene Mulen og Oksøy - akvakultur - Cermaq Norway AS"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Oks%C3%B8y%22%20Cermaq"
       }
      },
@@ -17221,36 +17221,36 @@
       "lon": 5.72338,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002073",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
-       "cycle_months": 15,
-       "decided": "2026-02-26",
-       "feed_per_cycle_tonn": 2970,
-       "max_monthly_feed_tonn": 475,
        "mtb_tonn": 2340,
        "planned_production_tonn": 2750,
-       "result": "Avslått",
+       "cycle_months": 15,
+       "feed_per_cycle_tonn": 2970,
+       "max_monthly_feed_tonn": 475,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "decided": "2026-02-26",
+       "result": "Avslått",
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-L-0003",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Ferdigbehandlet": "26.02.2026",
-       "Fylke": "Vestland",
-       "Innsendt": "04.09.2025",
-       "Kapasitet": "780 tonn",
        "Kommune": "Bremanger",
-       "Lokalitet": "Isane",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "12224",
-       "Maksimal månedlig fôring": "475 tonn",
-       "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 970 tonn",
-       "Planlagt produksjon per produksjonssyklus": "2 750 tonn",
+       "Lokalitet": "Isane",
        "Plassering": "Sjø",
+       "Kapasitet": "780 tonn",
        "Produksjonsområde": "Nordhordland til Stadt (Gul)",
+       "Aktive tillatelser": "H-L-0003",
+       "Maksimal tillatt biomasse (MTB)": "2 340 tonn",
+       "Planlagt produksjon per produksjonssyklus": "2 750 tonn",
        "Produksjonssykluslengde": "15 mnd",
-       "Resultat": "Avslått"
+       "Planlagt fôrforbruk per produksjonssyklus": "2 970 tonn",
+       "Maksimal månedlig fôring": "475 tonn",
+       "Innsendt": "04.09.2025",
+       "Ferdigbehandlet": "26.02.2026",
+       "Resultat": "Avslått",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -17292,7 +17292,7 @@
          "last_title": "Høyringsuttale - SP-2025-002073 - endring av akvakulturlokalitet 1224 Isane - Eide Fjordbruk - Bremanger kommune"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Isane%22%20Eide"
       }
      },
@@ -17315,30 +17315,30 @@
       "lon": 5.86154,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002063",
       "details": {
-       "case_handler": "Rogaland fylkeskommune",
+       "planned_production_tonn": 6800,
        "cycle_months": 12,
        "feed_per_cycle_tonn": 8100,
        "max_monthly_feed_tonn": 810,
-       "planned_production_tonn": 6800,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Rogaland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "R-F-0003 , R-F-0005 , R-HM-0001 , R-F-0001 , R-F-0030 , R-V-0011",
-       "Ansvarlig saksbehandler": "Rogaland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Rogaland",
-       "Innsendt": "22.08.2025",
-       "Kapasitet": "5 460 tonn",
        "Kommune": "Stavanger",
-       "Lokalitet": "Djupevik",
+       "Fylke": "Rogaland",
        "Lokalitetsnummer": "10110",
-       "Maksimal månedlig fôring": "810 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "8 100 tonn",
-       "Planlagt produksjon per produksjonssyklus": "6 800 tonn",
+       "Lokalitet": "Djupevik",
        "Plassering": "Sjø",
+       "Kapasitet": "5 460 tonn",
        "Produksjonsområde": "Ryfylket (Gul)",
-       "Produksjonssykluslengde": "12 mnd"
+       "Aktive tillatelser": "R-F-0003 , R-F-0005 , R-HM-0001 , R-F-0001 , R-F-0030 , R-V-0011",
+       "Planlagt produksjon per produksjonssyklus": "6 800 tonn",
+       "Produksjonssykluslengde": "12 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "8 100 tonn",
+       "Maksimal månedlig fôring": "810 tonn",
+       "Innsendt": "22.08.2025",
+       "Ansvarlig saksbehandler": "Rogaland fylkeskommune"
       },
       "einnsyn": {
        "count": 3,
@@ -17352,7 +17352,7 @@
          "last_title": "10110 Djupevik - Vedtak om tilsynsgebyr"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Djupevik%22%20Mowi"
       }
      },
@@ -17808,38 +17808,38 @@
       "lon": 12.32147,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001983",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 5500,
+       "planned_production_tonn": 6400,
        "cycle_months": 12,
        "feed_per_cycle_tonn": 7500,
        "max_monthly_feed_tonn": 850,
-       "mtb_tonn": 5500,
-       "planned_production_tonn": 6400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "NT-V-0009 , TR-NR-0009 , NT-V-0008 , N-BR-0050 , NT-NR-0005 , TR-NR-0006 , NT-NR-0012 , NT-NR-0047",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "19.06.2025",
-       "Kapasitet": "2 860 tonn",
        "Kommune": "Bindal",
-       "Lokalitet": "Båsen",
+       "Fylke": "Nordland",
        "Lokalitetsnummer": "10862",
-       "Maksimal månedlig fôring": "850 tonn",
-       "Maksimal tillatt biomasse (MTB)": "5 500 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 500 tonn",
-       "Planlagt produksjon per produksjonssyklus": "6 400 tonn",
+       "Lokalitet": "Båsen",
        "Plassering": "Sjø",
+       "Kapasitet": "2 860 tonn",
        "Produksjonsområde": "Nord-Trøndelag med Bindal (Gul)",
-       "Produksjonssykluslengde": "12 mnd"
+       "Aktive tillatelser": "NT-V-0009 , TR-NR-0009 , NT-V-0008 , N-BR-0050 , NT-NR-0005 , TR-NR-0006 , NT-NR-0012 , NT-NR-0047",
+       "Maksimal tillatt biomasse (MTB)": "5 500 tonn",
+       "Planlagt produksjon per produksjonssyklus": "6 400 tonn",
+       "Produksjonssykluslengde": "12 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 500 tonn",
+       "Maksimal månedlig fôring": "850 tonn",
+       "Innsendt": "19.06.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22B%C3%A5sen%22%20Sinkaberg"
       }
      },
@@ -18488,32 +18488,32 @@
       "lon": 15.2751,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001922",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 5999,
+       "planned_production_tonn": 8400,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 9500,
        "max_monthly_feed_tonn": 1200,
-       "mtb_tonn": 5999,
-       "planned_production_tonn": 8400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "N-B-0049 , N-FE-0005 , N-B-0029 , N-SL-0006 , N-SL-0007 , N-B-0048 , N-SL-0005 , N-FE-0002 , N-SL-0003",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "15.05.2025",
-       "Kapasitet": "4 836 tonn",
        "Kommune": "Bodø",
-       "Lokalitet": "Storvika i Skjerstadfjorden",
+       "Fylke": "Nordland",
        "Lokalitetsnummer": "32397",
-       "Maksimal månedlig fôring": "1 200 tonn",
-       "Maksimal tillatt biomasse (MTB)": "5 999 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "9 500 tonn",
-       "Planlagt produksjon per produksjonssyklus": "8 400 tonn",
+       "Lokalitet": "Storvika i Skjerstadfjorden",
        "Plassering": "Sjø",
+       "Kapasitet": "4 836 tonn",
        "Produksjonsområde": "Helgeland til Bodø (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "N-B-0049 , N-FE-0005 , N-B-0029 , N-SL-0006 , N-SL-0007 , N-B-0048 , N-SL-0005 , N-FE-0002 , N-SL-0003",
+       "Maksimal tillatt biomasse (MTB)": "5 999 tonn",
+       "Planlagt produksjon per produksjonssyklus": "8 400 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "9 500 tonn",
+       "Maksimal månedlig fôring": "1 200 tonn",
+       "Innsendt": "15.05.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 27,
@@ -18562,7 +18562,7 @@
          "last_title": "Innvilget utsatt klagefrist – akvakultur - Bodø - Wenberg Fiskeoppdrett AS - lokalitet Storvika i Skjerstadfjorden - 32397"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Storvika%20i%20Skjerstadfjorden%22%20Wenberg"
       }
      },
@@ -19261,32 +19261,32 @@
       "lon": 19.43503,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001893",
       "details": {
-       "case_handler": "Troms fylkeskommune",
+       "mtb_tonn": 5400,
+       "planned_production_tonn": 5400,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 5940,
        "max_monthly_feed_tonn": 990,
-       "mtb_tonn": 5400,
-       "planned_production_tonn": 5400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "T-TN-0017 , T-K-0001 , T-K-0028 , T-K-0004 , T-K-0020 , T-K-0022",
-       "Ansvarlig saksbehandler": "Troms fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Troms",
-       "Innsendt": "22.04.2025",
-       "Kapasitet": "3 600 tonn",
        "Kommune": "Karlsøy",
-       "Lokalitet": "Strandmo",
+       "Fylke": "Troms",
        "Lokalitetsnummer": "10753",
-       "Maksimal månedlig fôring": "990 tonn",
-       "Maksimal tillatt biomasse (MTB)": "5 400 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "5 940 tonn",
-       "Planlagt produksjon per produksjonssyklus": "5 400 tonn",
+       "Lokalitet": "Strandmo",
        "Plassering": "Sjø",
+       "Kapasitet": "3 600 tonn",
        "Produksjonsområde": "Kvaløya til Loppa (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "T-TN-0017 , T-K-0001 , T-K-0028 , T-K-0004 , T-K-0020 , T-K-0022",
+       "Maksimal tillatt biomasse (MTB)": "5 400 tonn",
+       "Planlagt produksjon per produksjonssyklus": "5 400 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "5 940 tonn",
+       "Maksimal månedlig fôring": "990 tonn",
+       "Innsendt": "22.04.2025",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
       },
       "einnsyn": {
        "count": 33,
@@ -19321,7 +19321,7 @@
          "last_title": "Akvakultursøknad SP-2025-001893 - Lerøy Aurora Sjø AS - Vurdering av behov for tilleggsutredning av Statsforvalteren i Troms og Finnmark - Lokalitet 10753 - Strandmo - Karlsøy kommune - Troms fylke"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Strandmo%22%20Ler%C3%B8y"
       }
      },
@@ -19781,32 +19781,32 @@
       "lon": 5.47862,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001873",
       "details": {
-       "case_handler": "Rogaland fylkeskommune",
+       "mtb_tonn": 4750,
+       "planned_production_tonn": 5800,
        "cycle_months": 14,
        "feed_per_cycle_tonn": 7100,
        "max_monthly_feed_tonn": 1000,
-       "mtb_tonn": 4750,
-       "planned_production_tonn": 5800,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Rogaland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "R-F-0004 , R-B-0005 , R-B-0013 , R-S-0001 , R-B-0003 , R-SS-0010 , R-B-0001 , R-R-0002 , R-S-0002 , R-SS-0005 , R-K-0001",
-       "Ansvarlig saksbehandler": "Rogaland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Rogaland",
-       "Innsendt": "04.04.2025",
-       "Kapasitet": "3 600 tonn",
        "Kommune": "Bokn",
-       "Lokalitet": "Låderskjera",
+       "Fylke": "Rogaland",
        "Lokalitetsnummer": "38957",
-       "Maksimal månedlig fôring": "1 000 tonn",
-       "Maksimal tillatt biomasse (MTB)": "4 750 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 100 tonn",
-       "Planlagt produksjon per produksjonssyklus": "5 800 tonn",
+       "Lokalitet": "Låderskjera",
        "Plassering": "Sjø",
+       "Kapasitet": "3 600 tonn",
        "Produksjonsområde": "Ryfylket (Gul)",
-       "Produksjonssykluslengde": "14 mnd"
+       "Aktive tillatelser": "R-F-0004 , R-B-0005 , R-B-0013 , R-S-0001 , R-B-0003 , R-SS-0010 , R-B-0001 , R-R-0002 , R-S-0002 , R-SS-0005 , R-K-0001",
+       "Maksimal tillatt biomasse (MTB)": "4 750 tonn",
+       "Planlagt produksjon per produksjonssyklus": "5 800 tonn",
+       "Produksjonssykluslengde": "14 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 100 tonn",
+       "Maksimal månedlig fôring": "1 000 tonn",
+       "Innsendt": "04.04.2025",
+       "Ansvarlig saksbehandler": "Rogaland fylkeskommune"
       },
       "einnsyn": {
        "count": 40,
@@ -19848,7 +19848,7 @@
          "last_title": "Oversendelse av klagesak til klagesaksenheten"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22L%C3%A5derskjera%22%20Grieg"
       }
      },
@@ -21216,30 +21216,30 @@
       "lon": 15.39791,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001711",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "planned_production_tonn": 1752,
        "cycle_months": 14,
        "feed_per_cycle_tonn": 2291,
        "max_monthly_feed_tonn": 15,
-       "planned_production_tonn": 1752,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "N-B-0048 , N-B-0029 , N-FE-0005 , N-B-0049 , N-SL-0005 , N-FE-0002 , N-SL-0003",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "03.01.2025",
-       "Kapasitet": "2 200 tonn",
        "Kommune": "Fauske",
-       "Lokalitet": "Skysselvika V",
+       "Fylke": "Nordland",
        "Lokalitetsnummer": "11273",
-       "Maksimal månedlig fôring": "15 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 291 tonn",
-       "Planlagt produksjon per produksjonssyklus": "1 752 tonn",
+       "Lokalitet": "Skysselvika V",
        "Plassering": "Sjø",
+       "Kapasitet": "2 200 tonn",
        "Produksjonsområde": "Helgeland til Bodø (Gul)",
-       "Produksjonssykluslengde": "14 mnd"
+       "Aktive tillatelser": "N-B-0048 , N-B-0029 , N-FE-0005 , N-B-0049 , N-SL-0005 , N-FE-0002 , N-SL-0003",
+       "Planlagt produksjon per produksjonssyklus": "1 752 tonn",
+       "Produksjonssykluslengde": "14 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 291 tonn",
+       "Maksimal månedlig fôring": "15 tonn",
+       "Innsendt": "03.01.2025",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 46,
@@ -21274,7 +21274,7 @@
          "last_title": "Kopi - Wenberg Fiskeoppdrett AS - Vedtak om tildeling av økt produksjonskapasitet på eksisterende tillatelser til akvakultur med matfisk i sjø av laks, ørret og regnbueørret i produksjonsområde 8"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Skysselvika%20V%22%20Wenberg"
       }
      },
@@ -22099,32 +22099,32 @@
       "lon": 5.63215,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001672",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 4680,
+       "planned_production_tonn": 5800,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 7000,
        "max_monthly_feed_tonn": 1200,
-       "mtb_tonn": 4680,
-       "planned_production_tonn": 5800,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-OR-0005 , H-OR-0007 , H-OR-0006 , H-OR-0003",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "21.11.2024",
-       "Kapasitet": "3 120 tonn",
        "Kommune": "Osterøy",
-       "Lokalitet": "Skaftå",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "18898",
-       "Maksimal månedlig fôring": "1 200 tonn",
-       "Maksimal tillatt biomasse (MTB)": "4 680 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 000 tonn",
-       "Planlagt produksjon per produksjonssyklus": "5 800 tonn",
+       "Lokalitet": "Skaftå",
        "Plassering": "Sjø",
+       "Kapasitet": "3 120 tonn",
        "Produksjonsområde": "Nordhordland til Stadt (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "H-OR-0005 , H-OR-0007 , H-OR-0006 , H-OR-0003",
+       "Maksimal tillatt biomasse (MTB)": "4 680 tonn",
+       "Planlagt produksjon per produksjonssyklus": "5 800 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 000 tonn",
+       "Maksimal månedlig fôring": "1 200 tonn",
+       "Innsendt": "21.11.2024",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 17,
@@ -22145,7 +22145,7 @@
          "last_title": "KOPI - Avslag - Søknad om utviding og produksjonsauke - Akvakultur - lok 18898 Skaftå - Osterøy"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Skaft%C3%A5%22%20Sj%C3%B8troll"
       }
      },
@@ -22168,32 +22168,32 @@
       "lon": 5.56598,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001671",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 3900,
+       "planned_production_tonn": 4000,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 4500,
        "max_monthly_feed_tonn": 900,
-       "mtb_tonn": 3900,
-       "planned_production_tonn": 4000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-OR-0006 , H-OR-0003 , H-OR-0005 , H-OR-0007",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "21.11.2024",
-       "Kapasitet": "3 120 tonn",
        "Kommune": "Osterøy",
-       "Lokalitet": "Blom",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "12156",
-       "Maksimal månedlig fôring": "900 tonn",
-       "Maksimal tillatt biomasse (MTB)": "3 900 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 500 tonn",
-       "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
+       "Lokalitet": "Blom",
        "Plassering": "Sjø",
+       "Kapasitet": "3 120 tonn",
        "Produksjonsområde": "Nordhordland til Stadt (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "H-OR-0006 , H-OR-0003 , H-OR-0005 , H-OR-0007",
+       "Maksimal tillatt biomasse (MTB)": "3 900 tonn",
+       "Planlagt produksjon per produksjonssyklus": "4 000 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 500 tonn",
+       "Maksimal månedlig fôring": "900 tonn",
+       "Innsendt": "21.11.2024",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 34,
@@ -22235,7 +22235,7 @@
          "last_title": "Sjøtroll Havbruk Sjø AS - Vedtak om redusert nedtrekk av produksjonskapasitet i løyve til oppdrett av matfisk av laks og aure i PO 3"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Blom%22%20Sj%C3%B8troll"
       }
      },
@@ -22476,32 +22476,32 @@
       "lon": 5.4514,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001658",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 5460,
+       "planned_production_tonn": 6000,
        "cycle_months": 20,
        "feed_per_cycle_tonn": 7000,
        "max_monthly_feed_tonn": 1300,
-       "mtb_tonn": 5460,
-       "planned_production_tonn": 6000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-AV-0021 , H-T-0007 , H-T-0010 , H-AV-0011 , H-K-0036 , H-AV-0003 , H-AV-0014 , H-T-0015 , H-AV-0004 , H-T-0005 , H-AV-0040 , H-L-0016",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "06.11.2024",
-       "Kapasitet": "3 120 tonn",
        "Kommune": "Tysnes",
-       "Lokalitet": "Hestabyneset",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "18015",
-       "Maksimal månedlig fôring": "1 300 tonn",
-       "Maksimal tillatt biomasse (MTB)": "5 460 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 000 tonn",
-       "Planlagt produksjon per produksjonssyklus": "6 000 tonn",
+       "Lokalitet": "Hestabyneset",
        "Plassering": "Sjø",
+       "Kapasitet": "3 120 tonn",
        "Produksjonsområde": "Karmøy til Sotra (Rød)",
-       "Produksjonssykluslengde": "20 mnd"
+       "Aktive tillatelser": "H-AV-0021 , H-T-0007 , H-T-0010 , H-AV-0011 , H-K-0036 , H-AV-0003 , H-AV-0014 , H-T-0015 , H-AV-0004 , H-T-0005 , H-AV-0040 , H-L-0016",
+       "Maksimal tillatt biomasse (MTB)": "5 460 tonn",
+       "Planlagt produksjon per produksjonssyklus": "6 000 tonn",
+       "Produksjonssykluslengde": "20 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 000 tonn",
+       "Maksimal månedlig fôring": "1 300 tonn",
+       "Innsendt": "06.11.2024",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 8,
@@ -22522,7 +22522,7 @@
          "last_title": "Kopibrev - Hovudkontoret opprettheld vedtak om avslag på søknad om maksimal tillaten biomasse"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hestabyneset%22%20Sj%C3%B8troll"
       }
      },
@@ -24418,32 +24418,32 @@
       "lon": 23.40019,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001419",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
+       "mtb_tonn": 4425,
+       "planned_production_tonn": 6638,
        "cycle_months": 22,
        "feed_per_cycle_tonn": 7744,
        "max_monthly_feed_tonn": 885,
-       "mtb_tonn": 4425,
-       "planned_production_tonn": 6638,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "F-M-0022 , F-M-0021 , F-L-0035 , F-A-0034",
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Finnmark",
-       "Innsendt": "30.07.2024",
-       "Kapasitet": "3 480 tonn",
        "Kommune": "Alta",
-       "Lokalitet": "Nordnes",
+       "Fylke": "Finnmark",
        "Lokalitetsnummer": "10791",
-       "Maksimal månedlig fôring": "885 tonn",
-       "Maksimal tillatt biomasse (MTB)": "4 425 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "7 744 tonn",
-       "Planlagt produksjon per produksjonssyklus": "6 638 tonn",
+       "Lokalitet": "Nordnes",
        "Plassering": "Sjø",
+       "Kapasitet": "3 480 tonn",
        "Produksjonsområde": "Vest-Finnmark (Grønn)",
-       "Produksjonssykluslengde": "22 mnd"
+       "Aktive tillatelser": "F-M-0022 , F-M-0021 , F-L-0035 , F-A-0034",
+       "Maksimal tillatt biomasse (MTB)": "4 425 tonn",
+       "Planlagt produksjon per produksjonssyklus": "6 638 tonn",
+       "Produksjonssykluslengde": "22 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 744 tonn",
+       "Maksimal månedlig fôring": "885 tonn",
+       "Innsendt": "30.07.2024",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 21,
@@ -24464,7 +24464,7 @@
          "last_title": "Analysebevis 2026-1031"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Nordnes%22%20Cermaq"
       }
      },
@@ -25018,32 +25018,32 @@
       "lon": 5.98294,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001293",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 3900,
+       "planned_production_tonn": 2500,
        "cycle_months": 5,
        "feed_per_cycle_tonn": 3000,
        "max_monthly_feed_tonn": 600,
-       "mtb_tonn": 3900,
-       "planned_production_tonn": 2500,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-K-0039 , H-F-0008 , H-F-0007 , H-K-0028 , H-E-0029 , H-F-0010 , H-J-0004 , H-F-0009 , H-J-0005 , H-K-0037 , H-F-0011",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "14.06.2024",
-       "Kapasitet": "1 560 tonn",
        "Kommune": "Kvinnherad",
-       "Lokalitet": "Slåttenes",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "28096",
-       "Maksimal månedlig fôring": "600 tonn",
-       "Maksimal tillatt biomasse (MTB)": "3 900 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "3 000 tonn",
-       "Planlagt produksjon per produksjonssyklus": "2 500 tonn",
+       "Lokalitet": "Slåttenes",
        "Plassering": "Sjø",
+       "Kapasitet": "1 560 tonn",
        "Produksjonsområde": "Karmøy til Sotra (Rød)",
-       "Produksjonssykluslengde": "5 mnd"
+       "Aktive tillatelser": "H-K-0039 , H-F-0008 , H-F-0007 , H-K-0028 , H-E-0029 , H-F-0010 , H-J-0004 , H-F-0009 , H-J-0005 , H-K-0037 , H-F-0011",
+       "Maksimal tillatt biomasse (MTB)": "3 900 tonn",
+       "Planlagt produksjon per produksjonssyklus": "2 500 tonn",
+       "Produksjonssykluslengde": "5 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "3 000 tonn",
+       "Maksimal månedlig fôring": "600 tonn",
+       "Innsendt": "14.06.2024",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 40,
@@ -25071,7 +25071,7 @@
          "last_title": "Klagesak - lokalitet Slåttenes i Kvinnherad kommune - spørsmål ifm. innsending av merknader"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sl%C3%A5ttenes%22%20Mowi"
       }
      },
@@ -25339,32 +25339,32 @@
       "lon": 15.12187,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001280",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 7000,
+       "planned_production_tonn": 9000,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 10500,
        "max_monthly_feed_tonn": 1200,
-       "mtb_tonn": 7000,
-       "planned_production_tonn": 9000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "N-HM-0009 , N-SG-0066 , N-SG-0041 , N-SG-0003 , N-SG-0049 , N-SG-0014 , N-SG-0064 , N-SG-0044 , N-SG-0039 , N-SG-0065 , N-SG-0037 , N-SG-0042 , N-SG-0043 , N-SG-0005 , N-SG-0063 , N-SG-0038 , N-SG-0045 , N-SG-0050",
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "31.05.2024",
-       "Kapasitet": "5 460 tonn",
        "Kommune": "Steigen",
-       "Lokalitet": "Hjartøy Ø",
+       "Fylke": "Nordland",
        "Lokalitetsnummer": "13931",
-       "Maksimal månedlig fôring": "1 200 tonn",
-       "Maksimal tillatt biomasse (MTB)": "7 000 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "10 500 tonn",
-       "Planlagt produksjon per produksjonssyklus": "9 000 tonn",
+       "Lokalitet": "Hjartøy Ø",
        "Plassering": "Sjø",
+       "Kapasitet": "5 460 tonn",
        "Produksjonsområde": "Vestfjorden og Vesterålen (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "N-HM-0009 , N-SG-0066 , N-SG-0041 , N-SG-0003 , N-SG-0049 , N-SG-0014 , N-SG-0064 , N-SG-0044 , N-SG-0039 , N-SG-0065 , N-SG-0037 , N-SG-0042 , N-SG-0043 , N-SG-0005 , N-SG-0063 , N-SG-0038 , N-SG-0045 , N-SG-0050",
+       "Maksimal tillatt biomasse (MTB)": "7 000 tonn",
+       "Planlagt produksjon per produksjonssyklus": "9 000 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "10 500 tonn",
+       "Maksimal månedlig fôring": "1 200 tonn",
+       "Innsendt": "31.05.2024",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 32,
@@ -25406,7 +25406,7 @@
          "last_title": "Foreløpig svar - klagesak - akvakultur - Steigen - Cermaq Norway AS - lokalitet Hjartøy Ø - 13931"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Hjart%C3%B8y%20%C3%98%22%20Cermaq"
       }
      },
@@ -26590,30 +26590,30 @@
       "lon": 20.50829,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-000954",
       "details": {
-       "case_handler": "Finnmark fylkeskommune",
+       "planned_production_tonn": 3600,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 4000,
        "max_monthly_feed_tonn": 660,
-       "planned_production_tonn": 3600,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Finnmark fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "T-L-0005 , T-S-0004 , T-KD-0003 , T-KN-0016 , T-L-0002 , T-S-0002 , T-KD-0001",
-       "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Troms",
-       "Innsendt": "11.03.2024",
-       "Kapasitet": "3 600 tonn",
        "Kommune": "Gáivuotna",
-       "Lokalitet": "Gourtesjouka",
+       "Fylke": "Troms",
        "Lokalitetsnummer": "10734",
-       "Maksimal månedlig fôring": "660 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "4 000 tonn",
-       "Planlagt produksjon per produksjonssyklus": "3 600 tonn",
+       "Lokalitet": "Gourtesjouka",
        "Plassering": "Sjø",
+       "Kapasitet": "3 600 tonn",
        "Produksjonsområde": "Kvaløya til Loppa (Gul)",
-       "Produksjonssykluslengde": "18 mnd"
+       "Aktive tillatelser": "T-L-0005 , T-S-0004 , T-KD-0003 , T-KN-0016 , T-L-0002 , T-S-0002 , T-KD-0001",
+       "Planlagt produksjon per produksjonssyklus": "3 600 tonn",
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 000 tonn",
+       "Maksimal månedlig fôring": "660 tonn",
+       "Innsendt": "11.03.2024",
+       "Ansvarlig saksbehandler": "Finnmark fylkeskommune"
       },
       "einnsyn": {
        "count": 48,
@@ -26655,7 +26655,7 @@
          "last_title": "Klage på kommunalt vedtak for økning av lokalitet - akvakulturlokalitet - Lerøy Aurora AS - lokalitet 10734 Gourtesjouka - Kåfjord kommune"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Gourtesjouka%22%20Ler%C3%B8y"
       }
      },
@@ -28757,30 +28757,30 @@
       "lon": 5.57261,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2023-000649",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "planned_production_tonn": 1560,
        "cycle_months": 10,
        "feed_per_cycle_tonn": 1650,
        "max_monthly_feed_tonn": 220,
-       "planned_production_tonn": 1560,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-R-0003 , H-FS-0006 , H-O-0012 , H-FS-0001 , H-FS-0017 , H-FS-0037 , H-FS-0004 , H-O-0013 , H-FS-0010 , H-FS-0014",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "23.11.2023",
-       "Kapasitet": "1 560 tonn",
        "Kommune": "Bjørnafjorden",
-       "Lokalitet": "Aldalen",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "12067",
-       "Maksimal månedlig fôring": "220 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "1 650 tonn",
-       "Planlagt produksjon per produksjonssyklus": "1 560 tonn",
+       "Lokalitet": "Aldalen",
        "Plassering": "Sjø",
+       "Kapasitet": "1 560 tonn",
        "Produksjonsområde": "Karmøy til Sotra (Rød)",
-       "Produksjonssykluslengde": "10 mnd"
+       "Aktive tillatelser": "H-R-0003 , H-FS-0006 , H-O-0012 , H-FS-0001 , H-FS-0017 , H-FS-0037 , H-FS-0004 , H-O-0013 , H-FS-0010 , H-FS-0014",
+       "Planlagt produksjon per produksjonssyklus": "1 560 tonn",
+       "Produksjonssykluslengde": "10 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "1 650 tonn",
+       "Maksimal månedlig fôring": "220 tonn",
+       "Innsendt": "23.11.2023",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 28,
@@ -28815,7 +28815,7 @@
          "last_title": "Akvakultursøknad SP-2023-000649 - AS Bolaks 930391328 - Tilleggsinformasjon fra søker"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Aldalen%22%20Bolaks"
       }
      },
@@ -31909,32 +31909,32 @@
       "lon": 5.26848,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2023-000310",
       "details": {
-       "case_handler": "Vestland fylkeskommune",
+       "mtb_tonn": 6720,
+       "planned_production_tonn": 7000,
        "cycle_months": 21,
        "feed_per_cycle_tonn": 8400,
        "max_monthly_feed_tonn": 230,
-       "mtb_tonn": 6720,
-       "planned_production_tonn": 7000,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Vestland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Aktive tillatelser": "H-L-0024 , H-L-0025 , H-K-0063 , H-L-0003 , H-L-0027 , H-L-0026",
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Vestland",
-       "Innsendt": "17.07.2023",
-       "Kapasitet": "3 120 tonn",
        "Kommune": "Alver",
-       "Lokalitet": "Ospeneset",
+       "Fylke": "Vestland",
        "Lokalitetsnummer": "19655",
-       "Maksimal månedlig fôring": "230 tonn",
-       "Maksimal tillatt biomasse (MTB)": "6 720 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "8 400 tonn",
-       "Planlagt produksjon per produksjonssyklus": "7 000 tonn",
+       "Lokalitet": "Ospeneset",
        "Plassering": "Sjø",
+       "Kapasitet": "3 120 tonn",
        "Produksjonsområde": "Nordhordland til Stadt (Gul)",
-       "Produksjonssykluslengde": "21 mnd"
+       "Aktive tillatelser": "H-L-0024 , H-L-0025 , H-K-0063 , H-L-0003 , H-L-0027 , H-L-0026",
+       "Maksimal tillatt biomasse (MTB)": "6 720 tonn",
+       "Planlagt produksjon per produksjonssyklus": "7 000 tonn",
+       "Produksjonssykluslengde": "21 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "8 400 tonn",
+       "Maksimal månedlig fôring": "230 tonn",
+       "Innsendt": "17.07.2023",
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 45,
@@ -31969,7 +31969,7 @@
          "last_title": "Eide Fjordbruk AS - Avslag på søknad om kapasitetsauke i løyve til oppdrett av matfisk av laks og aure i PO 4"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ospeneset%22%20Eide"
       }
      },
@@ -35534,16 +35534,16 @@
       "lon": 5.81667,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002804",
       "details": {
-       "case_handler": "Rogaland fylkeskommune",
        "species": "Hummer",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Rogaland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Rogaland fylkeskommune",
        "Art": "Hummer",
+       "Kommune": "Stavanger",
        "Fylke": "Rogaland",
        "Innsendt": "22.10.2026",
-       "Kommune": "Stavanger"
+       "Ansvarlig saksbehandler": "Rogaland fylkeskommune"
       },
       "einnsyn": {
        "count": 6,
@@ -37432,16 +37432,16 @@
       "lon": 4.87375,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002107",
       "details": {
-       "case_handler": "Rogaland fylkeskommune",
        "species": "Laks",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Rogaland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Rogaland fylkeskommune",
        "Art": "Laks",
+       "Kommune": "Utsira",
        "Fylke": "Rogaland",
        "Innsendt": "08.10.2025",
-       "Kommune": "Utsira"
+       "Ansvarlig saksbehandler": "Rogaland fylkeskommune"
       },
       "einnsyn": {
        "count": 19,
@@ -37483,7 +37483,7 @@
          "last_title": "Norwegian Mountain Salmon AS – Mattilsynet omgjør vedtak etter klage og gir klarering til nytt landanlegg - Kvalvikvågen"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Utsira%20Kvalvikv%C3%A5gen%22%20Norwegian"
       }
      },
@@ -37506,16 +37506,16 @@
       "lon": 10.91194,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002076",
       "details": {
-       "case_handler": "Trøndelag fylkeskommune",
        "species": "Laks",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Trøndelag fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune",
        "Art": "Laks",
+       "Kommune": "Flatanger",
        "Fylke": "Trøndelag",
        "Innsendt": "09.09.2025",
-       "Kommune": "Flatanger"
+       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -37557,7 +37557,7 @@
          "last_title": "Vedrørende SP-2025-002076 Flatanger settefisk AS vår ref 2026-10949"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Lauvsnes%22%20Flatanger"
       }
      },
@@ -37580,22 +37580,22 @@
       "lon": 15.84143,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002072",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
        "species": "Laks",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks",
+       "Kommune": "Sørfold",
        "Fylke": "Nordland",
        "Innsendt": "04.09.2025",
-       "Kommune": "Sørfold"
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Utkast%204101%22%20Nordlaks"
       }
      },
@@ -37618,16 +37618,16 @@
       "lon": 11.62717,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002070",
       "details": {
-       "case_handler": "Trøndelag fylkeskommune",
        "species": "Laks",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Trøndelag fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune",
        "Art": "Laks",
+       "Kommune": "Namsos",
        "Fylke": "Trøndelag",
        "Innsendt": "01.09.2025",
-       "Kommune": "Namsos"
+       "Ansvarlig saksbehandler": "Trøndelag fylkeskommune"
       },
       "einnsyn": {
        "count": 54,
@@ -37683,7 +37683,7 @@
          "last_title": "NT-N-6 Neptun Salmo AS, org. nr. 958 438 370 - Tildeling av midlertidig utvidet akvakulturtillatelse for settefisk av laks, ørret og regnbueørret på lokaliteten 10412 Røyklibotn i Namsos kommune. SP-2026-002478"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22R%C3%B8yklibotn%22%20Neptun"
       }
      },
@@ -37706,16 +37706,16 @@
       "lon": 6.46208,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002043",
       "details": {
-       "case_handler": "Møre og Romsdal fylkeskommune",
        "species": "Laks",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Møre og Romsdal fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
        "Art": "Laks",
+       "Kommune": "Ålesund",
        "Fylke": "Møre og Romsdal",
        "Innsendt": "31.07.2025",
-       "Kommune": "Ålesund"
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
       },
       "einnsyn": {
        "count": 23,
@@ -37743,7 +37743,7 @@
          "last_title": "Tiltak krever ikke tillatelse etter havne- og farvannsloven - Akvakultursøknad SP-2025-002042 - landbasert anlegg Myklebust - Ålesund kommune - Møre og Romsdal fylke"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Myklebust%22%20Ocean"
       }
      },
@@ -37766,16 +37766,16 @@
       "lon": 6.46208,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002042",
       "details": {
-       "case_handler": "Møre og Romsdal fylkeskommune",
        "species": "Laks",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "case_handler": "Møre og Romsdal fylkeskommune",
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
        "Art": "Laks",
+       "Kommune": "Ålesund",
        "Fylke": "Møre og Romsdal",
        "Innsendt": "31.07.2025",
-       "Kommune": "Ålesund"
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
       },
       "einnsyn": {
        "count": 23,
@@ -37803,7 +37803,7 @@
          "last_title": "Tiltak krever ikke tillatelse etter havne- og farvannsloven - Akvakultursøknad SP-2025-002042 - landbasert anlegg Myklebust - Ålesund kommune - Møre og Romsdal fylke"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Myklebust%22%20Ocean"
       }
      },
@@ -37887,13 +37887,13 @@
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001988",
       "details": {
        "case_handler": "Møre og Romsdal fylkeskommune",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
+       "Kommune": "Surnadal",
        "Fylke": "Møre og Romsdal",
        "Innsendt": "24.06.2025",
-       "Kommune": "Surnadal"
+       "Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune"
       },
       "einnsyn": {
        "count": 26,
@@ -37921,7 +37921,7 @@
          "last_title": "Kopi - M-SU-0019 Nofima AS - Tillatelse til å dyrke makroalger på land - lokalitet 12917 Sjølseng i Sunndal kommune - Møre og Romsdal fylke - SP-2026-002476"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sj%C3%B8lseng%22%20Nofima"
       }
      },
@@ -38123,13 +38123,13 @@
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001881",
       "details": {
        "case_handler": "Nordland fylkeskommune",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
+       "Kommune": "Steigen",
        "Fylke": "Nordland",
        "Innsendt": "10.04.2025",
-       "Kommune": "Steigen"
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 15,
@@ -38164,7 +38164,7 @@
          "last_title": "Fiskeridirektoratets uttalelse til søknad om akvakultur - SP-2025-001881- 10503 Bogen i Steigen kommune - Aquagen AS"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Bogen%22%20Aquagen"
       }
      },
@@ -38226,13 +38226,13 @@
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001864",
       "details": {
        "case_handler": "Agder fylkeskommune",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Agder fylkeskommune",
+       "Kommune": "Alver",
        "Fylke": "Vestland",
        "Innsendt": "01.04.2025",
-       "Kommune": "Alver"
+       "Ansvarlig saksbehandler": "Agder fylkeskommune"
       },
       "einnsyn": {
        "count": 23,
@@ -38260,7 +38260,7 @@
          "last_title": "Kopi av tillatelse til utvidelse av antall arter ved eksisterende tillatelser AG-F-1, VA-F-20 og VA-F-211 ved lokalitet 31937 Abelsnes, Norsk Oppdrettsservice AS"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Abelsnes%22%20Norsk"
       }
      },
@@ -38420,13 +38420,13 @@
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001830",
       "details": {
        "case_handler": "Vestland fylkeskommune",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Vestland fylkeskommune",
+       "Kommune": "Gloppen",
        "Fylke": "Vestland",
        "Innsendt": "19.02.2025",
-       "Kommune": "Gloppen"
+       "Ansvarlig saksbehandler": "Vestland fylkeskommune"
       },
       "einnsyn": {
        "count": 54,
@@ -38468,7 +38468,7 @@
          "last_title": "Tillegg til uttale - utvida produksjon ved Hyen Fisk - lokalitet Åreneset - Gloppen kommune"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22%C3%85reneset%22%20Hyen"
       }
      },
@@ -38554,13 +38554,13 @@
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001825",
       "details": {
        "case_handler": "Buskerud fylkeskommune",
-       "fetched_at": "2026-12-10T04:15:07Z"
+       "fetched_at": "2026-12-13T08:40:49Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Buskerud fylkeskommune",
+       "Kommune": "Ål",
        "Fylke": "Buskerud",
        "Innsendt": "12.02.2025",
-       "Kommune": "Ål"
+       "Ansvarlig saksbehandler": "Buskerud fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -38616,7 +38616,7 @@
          "last_title": "Kopi - Ål kommune - Reguleringsplan - Gbnr 125/3 og 125/8 - 126/1 og 126/10 - 128/1 - Upstream - Kleivi - Detaljregulering - Ett-trinns løyve for nytt anlegg - Omlegging av eksisterende bekker i kombinasjon med etablering av flom og overvannsgrøft"
         }
        },
-       "fetched_at": "2026-12-12T04:17:22Z",
+       "fetched_at": "2026-12-13T08:41:53Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Kleivi%22%20Upstream"
       }
      },
@@ -39340,16 +39340,16 @@
   "details_summary": {
    "cached": 513,
    "pending": 0,
-   "fetched_now": 0
+   "fetched_now": 65
   },
   "einnsyn_summary": {
    "cached": 513,
    "pending": 0,
-   "fetched_now": 100
+   "fetched_now": 57
   }
  },
  "changes": {
-  "updated_at": "2026-12-12T19:54:29Z",
+  "updated_at": "2026-12-13T08:43:06Z",
   "baselines": {
    "new_site": "2026-09-21T12:31:20Z",
    "change_site": "2026-09-21T12:31:20Z",
@@ -39841,7 +39841,7 @@
  },
  "biomass": {
   "v": 2,
-  "fetched_at": "2026-12-12T19:54:29Z",
+  "fetched_at": "2026-12-13T08:43:06Z",
   "source_updated": "20.11.2026",
   "source_url": "https://register.fiskeridir.no/biomassestatistikk/BIOSTAT-LAKS-OMR/biostat-total-omr.json",
   "page_url": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-akvakultur/biomassestatistikk-etter-produksjonsomrade",
@@ -39867,7 +39867,7 @@
   "note": "UTSETT_SMOLT_STK og UTSETT_SMOLT_STK_MINDRE_ENN_500G er Fiskeridirektoratets to utsettsmål; det siste (alle fisk satt ut under 500 g) ligger nærmest tallene Havforskningsinstituttet bruker i risikorapporten."
  },
  "auctions": {
-  "updated_at": "2026-12-12T19:54:31Z",
+  "updated_at": "2026-12-13T08:43:07Z",
   "index_url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet",
   "rounds": [
    {
@@ -39934,7 +39934,7 @@
     "page": {
      "title": "Se resultater for auksjon av nye tillatelser til laks, ørret og regnbueørret 2026",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-av-nye-tillatelser-til-laks-orret-og-regnbueorret-2026",
-     "fetched_at": "2026-12-12T19:54:31Z",
+     "fetched_at": "2026-12-13T08:43:07Z",
      "files": []
     },
     "companies": [
@@ -40102,7 +40102,7 @@
     "page": {
      "title": "Auksjon av tillatelser 2024",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-av-nye-tillatelser-til-laks-orret-og-regnbueorret-2024",
-     "fetched_at": "2026-12-12T19:54:31Z",
+     "fetched_at": "2026-12-13T08:43:07Z",
      "files": [
       {
        "title": "Vunnet kapasitet fordelt på klokke og exitbud (xlsx, 16.4 kB) (åpnes i ny fane)",
@@ -40142,7 +40142,7 @@
     "page": {
      "title": "Restauksjon tillatelser 2023",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/restauksjon-tillatelser-2023",
-     "fetched_at": "2026-12-12T19:54:31Z",
+     "fetched_at": "2026-12-13T08:43:07Z",
      "files": []
     },
     "companies": [
@@ -40467,7 +40467,7 @@
     "page": {
      "title": "Auksjon av tillatelser 2022",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-2022",
-     "fetched_at": "2026-12-12T19:54:31Z",
+     "fetched_at": "2026-12-13T08:43:07Z",
      "files": [
       {
        "title": "Detaljert auksjonsregelverk (pdf, 151.7 kB)",
@@ -40771,7 +40771,7 @@
     "page": {
      "title": "Auksjon august 2020",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-august-2020",
-     "fetched_at": "2026-12-12T19:54:31Z",
+     "fetched_at": "2026-12-13T08:43:07Z",
      "files": [
       {
        "title": "Flere detaljer (pdf, 92.1 kB)",
@@ -40815,7 +40815,7 @@
     "page": {
      "title": "Auksjon, lukket budrunde 2018",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-Lukket-budrunde-september-2018",
-     "fetched_at": "2026-12-12T19:54:31Z",
+     "fetched_at": "2026-12-13T08:43:07Z",
      "files": [
       {
        "title": "Forskrift om tildeling av nye tillatelser til akvakultur med matfisk i sjø av laks, ørret og regnbueørret i 2018 – auksj",
@@ -40907,7 +40907,7 @@
     "page": {
      "title": "Auksjon juni 2018",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-juni-2018",
-     "fetched_at": "2026-12-12T19:54:31Z",
+     "fetched_at": "2026-12-13T08:43:07Z",
      "files": [
       {
        "title": "Fastsettelse av tillatelseskapasitet til auksjonstildeling (brev fra NFD 11.06.2018) (pdf, 803.8 kB)",
