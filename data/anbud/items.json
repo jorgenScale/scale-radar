@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-14T01:05:18Z",
+"updated_at": "2026-12-14T15:48:59Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
@@ -27,8 +27,8 @@
 "relevant": 5,
 "active": 0,
 "candidates": 15,
-"fetched_this_run": 92,
-"api_calls": 2
+"fetched_this_run": 160,
+"api_calls": 3
 },
 "items": [
 {
@@ -42,8 +42,8 @@
 "kind": "competition",
 "type_label": "Konkurranse",
 "all_types": [
-"ANNOUNCEMENT_OF_COMPETITION",
-"COMPETITION"
+"COMPETITION",
+"ANNOUNCEMENT_OF_COMPETITION"
 ],
 "status": "ACTIVE",
 "issue_date": "2026-12-10",
