@@ -1,10 +1,10 @@
 {
-"updated_at": "2026-12-14T15:48:59Z",
+"updated_at": "2026-12-15T12:49:42Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
 "from": "2026-06-25",
-"to": "2026-12-14",
+"to": "2026-12-15",
 "backfill_complete": true
 },
 "warning": null,
@@ -27,10 +27,63 @@
 "relevant": 5,
 "active": 0,
 "candidates": 15,
-"fetched_this_run": 160,
+"fetched_this_run": 155,
 "api_calls": 3
 },
 "items": [
+{
+"id": "2026-119329",
+"url": "https://www.doffin.no/notices/2026-119329",
+"heading": "Pressure reactor",
+"buyers": [
+"Nord Universitet"
+],
+"type": "ANNOUNCEMENT_OF_COMPETITION",
+"kind": "competition",
+"type_label": "Konkurranse",
+"all_types": [
+"COMPETITION",
+"ANNOUNCEMENT_OF_COMPETITION"
+],
+"status": "ACTIVE",
+"issue_date": "2026-12-14",
+"publication_date": "2026-12-15",
+"deadline": "2027-01-20T11:00:58Z",
+"value": null,
+"currency": null,
+"cpv": [
+"38000000"
+],
+"location": [
+"NO060"
+],
+"received_tenders": null,
+"winners": [],
+"lots": [
+{
+"heading": "Pressure reactor",
+"description": "Nord University plans to purchase an acid-resistant, moderate-pressure glass reactor to strengthen research and teaching activities at the Faculty of Biosciences and Aquaculture (FBA)."
+}
+],
+"description": "Nord University plans to purchase an acid-resistant, moderate-pressure glass reactor to strengthen research and teaching activities at the Faculty of Biosciences and Aquaculture (FBA).",
+"first_seen": "2026-12-15T12:49:42Z",
+"score": 45,
+"areas": [],
+"reasons": [
+{
+"kind": "core",
+"term": "aquaculture",
+"where": "beskrivelse",
+"pts": 20
+},
+{
+"kind": "buyer",
+"term": "Nord universitet",
+"where": "oppdragsgiver",
+"pts": 25
+}
+]
+},
 {
 "id": "2026-119194",
 "url": "https://www.doffin.no/notices/2026-119194",
@@ -1465,61 +1518,6 @@
 "term": "03310000 Fisk, krepsdyr og akvatiske produkter",
 "where": "CPV",
 "pts": 15
-}
-]
-},
-{
-"id": "2026-112175",
-"url": "https://www.doffin.no/notices/2026-112175",
-"heading": "Potensialstudie for energieffektivisering i norsk fastlandsindustri",
-"buyers": [
-"Enova SF"
-],
-"type": "ANNOUNCEMENT_OF_COMPETITION",
-"kind": "competition",
-"type_label": "Konkurranse",
-"all_types": [
-"ANNOUNCEMENT_OF_COMPETITION",
-"COMPETITION"
-],
-"status": "EXPIRED",
-"issue_date": "2026-07-09",
-"publication_date": "2026-07-10",
-"deadline": "2026-09-15T11:00:00Z",
-"value": null,
-"currency": null,
-"cpv": [
-"79310000",
-"79000000",
-"79300000"
-],
-"location": [
-"anyw"
-],
-"received_tenders": null,
-"winners": [],
-"lots": [
-{
-"heading": "Potensialstudie for energieffektivisering i norsk fastlandsindustri",
-"description": "Tilgang på kraft og sikring av et velfungerende energisystem i stort er en forutsetning for grønn omstilling og for å nå klimamålene. Norsk fastlandsindustri bruker årlig om lag 76 TWh energi, hvor elektrisitet utgjør rundt 45 TWh, tilsvarende om lag 40 prosent av Norges kraftforbruk. I tillegg til dette står bergverks- og oppdrettsnæringen for et betydelig energiforbruk. Effektiv bruk av energi e"
-}
-],
-"description": "Tilgang på kraft og sikring av et velfungerende energisystem i stort er en forutsetning for grønn omstilling og for å nå klimamålene. Norsk fastlandsindustri bruker årlig om lag 76 TWh energi, hvor elektrisitet utgjør rundt 45 TWh, tilsvarende om lag 40 prosent av Norges kraftforbruk. I tillegg til dette står bergverks- og oppdrettsnæringen for et betydelig energiforbruk. Effektiv bruk av energi er sentralt for en kostnadseffektiv utvikling av energisystemet. Flere studier og utredninger knyttet til energieffektivisering og utnyttelse av overskuddsenergi har blitt gjennomført de siste 20 årene. Likevel har ikke en komplett kartlegging av energieffektiviseringspotensialet i norsk fastlandsindustri blitt gjennomført siden 2009. Målet med denne anskaffelsen er å kartlegge hvor stort potensial som finnes for energieffektivisering av fastlandsindustriprosesser i Norge, samt å kartlegge barrierer og kostnader knyttet til disse tiltakene.  Oppdraget omfatter en oppdatert kartlegging av energibruk og energieffektiviserings-potensialet i norsk fastlandsindustri, med formål å etablere et robust og oppdatert kunnskapsgrunnlag for videre virkemiddelutvikling og prioritering av tiltak. Kartleggingen skal omfatte virksomheter innen NACE kodene 03.2, 05, 07-33 og være representativ for norsk fastlandsindustri samlet sett. Leverandøren skal gjennomføre en omfattende datainnsamling basert på intervjuer og spørreundersøkelser rettet mot et tilstrekkelig stort utvalg virksomheter innen relevant…",
-"first_seen": "2026-10-23T12:11:41Z",
-"score": 40,
-"areas": [],
-"reasons": [
-{
-"kind": "core",
-"term": "oppdrett",
-"where": "beskrivelse",
-"pts": 20
-},
-{
-"kind": "core",
-"term": "oppdrettsnæring",
-"where": "beskrivelse",
-"pts": 20
 }
 ]
 }

@@ -6,6 +6,21 @@
 },
 "events": [
 {
+"at": "2026-12-15T12:49:16Z",
+"kind": "ny",
+"text": "Ny søknad – Under behandling",
+"id": "SP-2026-002967",
+"type_key": "land_based",
+"type": "Landbasert akvakultur",
+"applicant": "Nekton Settefisk AS",
+"title": "Sagosen",
+"municipality": null,
+"county": null,
+"status": "Under behandling",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002967"
+},
+{
 "at": "2026-12-11T10:25:00Z",
 "kind": "status",
 "text": "Status: Returnert → Under behandling",
@@ -2136,5 +2151,5 @@
 "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002780"
 }
 ],
-"updated_at": "2026-12-14T15:48:44Z"
+"updated_at": "2026-12-15T12:49:16Z"
 }
