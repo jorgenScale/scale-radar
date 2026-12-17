@@ -6,6 +6,51 @@
 },
 "events": [
 {
+"at": "2026-12-17T06:02:12Z",
+"kind": "ny",
+"text": "Ny søknad – Under behandling",
+"id": "SP-2026-002970",
+"type_key": "new_site",
+"type": "Ny lokalitet",
+"applicant": "Salmar Oppdrett AS",
+"title": "Vorterøy",
+"municipality": "Skjervøy",
+"county": "Troms",
+"status": "Under behandling",
+"mtb_tonn": 3600,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002970"
+},
+{
+"at": "2026-12-17T06:02:12Z",
+"kind": "status",
+"text": "Status: Under behandling → Returnert",
+"id": "SP-2026-002899",
+"type_key": "new_site",
+"type": "Ny lokalitet",
+"applicant": "Seløy Sjøfarm AS",
+"title": "Gjesvær",
+"municipality": "Herøy",
+"county": "Nordland",
+"status": "Returnert",
+"mtb_tonn": 2765,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002899"
+},
+{
+"at": "2026-12-17T06:02:12Z",
+"kind": "status",
+"text": "Status: Under behandling → Ferdigbehandlet",
+"id": "SP-2025-001973",
+"type_key": "new_site",
+"type": "Andre fiskearter",
+"applicant": "Codfarm AS",
+"title": "Ramnbergvika",
+"municipality": "Brønnøy",
+"county": "Nordland",
+"status": "Avslått",
+"mtb_tonn": 2340,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001973"
+},
+{
 "at": "2026-12-16T18:05:33Z",
 "kind": "utfall",
 "text": "Utfall: Avslått",
@@ -2166,5 +2211,5 @@
 "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002780"
 }
 ],
-"updated_at": "2026-12-17T00:13:17Z"
+"updated_at": "2026-12-17T06:02:12Z"
 }
