@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:11:08Z",
+ "generated_at": "2026-12-19T00:35:46Z",
  "mode": "live",
  "news": [
   {
@@ -387,7 +387,7 @@
  ],
  "stocks": {
   "status": "partial",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-17",
   "note": "14 av 15 kurser hentet. Manglende tickere er merket med strek – sjekk Yahoo-symbolet i content/config.json.",
   "groups": [
    {
@@ -397,43 +397,43 @@
       "name": "Mowi",
       "ticker": "MOWI",
       "currency": "NOK",
-      "price": 219.8,
-      "change_pct": 0.27
+      "price": 219.2,
+      "change_pct": 0.92
      },
      {
       "name": "SalMar",
       "ticker": "SALM",
       "currency": "NOK",
-      "price": 543.0,
-      "change_pct": -0.46
+      "price": 545.5,
+      "change_pct": 2.44
      },
      {
       "name": "Lerøy Seafood Group",
       "ticker": "LSG",
       "currency": "NOK",
-      "price": 43.02,
-      "change_pct": 0.33
+      "price": 42.88,
+      "change_pct": 0.85
      },
      {
       "name": "Grieg Seafood",
       "ticker": "GSF",
       "currency": "NOK",
-      "price": 20.5,
+      "price": 20.46,
       "change_pct": 0.2
      },
      {
       "name": "Austevoll Seafood",
       "ticker": "AUSS",
       "currency": "NOK",
-      "price": 87.7,
-      "change_pct": 0.46
+      "price": 87.3,
+      "change_pct": 1.39
      },
      {
       "name": "Måsøval",
       "ticker": "MAS",
       "currency": "NOK",
       "price": 38.7,
-      "change_pct": 0.0
+      "change_pct": -0.26
      }
     ]
    },
@@ -452,22 +452,22 @@
       "name": "Salmon Evolution",
       "ticker": "SALME",
       "currency": "NOK",
-      "price": 2.27,
-      "change_pct": 1.34
+      "price": 2.24,
+      "change_pct": 0.0
      },
      {
       "name": "Andfjord Salmon",
       "ticker": "ANDF",
       "currency": "NOK",
-      "price": 29.1,
-      "change_pct": 0.34
+      "price": 29.0,
+      "change_pct": 1.05
      },
      {
       "name": "Proximar Seafood",
       "ticker": "PROXI",
       "currency": "NOK",
       "price": 0.03,
-      "change_pct": -3.85
+      "change_pct": -5.11
      },
      {
       "name": "Nordic Aqua Partners",
@@ -492,22 +492,22 @@
       "name": "Bakkafrost (Færøyene)",
       "ticker": "BAKKA",
       "currency": "NOK",
-      "price": 399.6,
-      "change_pct": 0.6
+      "price": 397.2,
+      "change_pct": 0.91
      },
      {
       "name": "Arctic Fish (Island)",
       "ticker": "AFISH",
       "currency": "NOK",
-      "price": 18.5,
-      "change_pct": -8.42
+      "price": 20.2,
+      "change_pct": 0.0
      },
      {
       "name": "Salmones Camanchaca (Chile)",
       "ticker": "SALMOCAM",
       "currency": "CLP",
       "price": 4826.5,
-      "change_pct": -1.41
+      "change_pct": 0.0
      },
      {
       "name": "Multi X (Chile)",
@@ -539,7 +539,7 @@
  "salmon_price": {
   "status": "ok",
   "unit": "kr/kg",
-  "published": "2026-12-18",
+  "published": "2026-12-19",
   "source": "SSB tabell 03024",
   "source_url": "https://www.ssb.no/statbank/table/03024",
   "note": "Ukentlig gjennomsnittlig eksportpris for fersk laks (alle vektklasser, inkl. kontrakt). Publiseres av SSB onsdag for foregående uke.",
@@ -634,7 +634,7 @@
  "applications": {
   "status": "ok",
   "source_url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader",
-  "fetched_at": "2026-12-18T21:11:19Z",
+  "fetched_at": "2026-12-19T00:35:54Z",
   "types": {
    "new_site": {
     "apptype": "NEW_SITE",
@@ -643,8 +643,56 @@
      "OTHER_FISH_SPECIES"
     ],
     "label": "Nye lokaliteter – sjø",
-    "count": 139,
+    "count": 140,
     "items": [
+     {
+      "id": "SP-2026-002975",
+      "type": "Ny lokalitet",
+      "status": "Under behandling",
+      "title": "Ytre Hamnebukt",
+      "applicant": "Mowi Seawater Norway AS",
+      "orgnr": "921668236",
+      "submitted": "2026-12-18",
+      "withdrawn": null,
+      "county": "Troms",
+      "municipality": "Kvænangen",
+      "po": null,
+      "site_no": null,
+      "site": "Ytre Hamnebukt",
+      "species": "Laks, Ørret, Regnbueørret",
+      "lat": 70.04856,
+      "lon": 21.80535,
+      "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002975",
+      "details": {
+       "mtb_tonn": 3600,
+       "planned_production_tonn": 4300,
+       "cycle_months": 16,
+       "feed_per_cycle_tonn": 4700,
+       "max_monthly_feed_tonn": 500,
+       "species": "Laks, Ørret, Regnbueørret",
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-19T00:35:55Z"
+      },
+      "fields": {
+       "Art": "Laks, Ørret, Regnbueørret",
+       "Kommune": "Kvænangen",
+       "Fylke": "Troms",
+       "Maksimal tillatt biomasse (MTB)": "3 600 tonn",
+       "Planlagt produksjon per produksjonssyklus": "4 300 tonn",
+       "Produksjonssykluslengde": "16 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "4 700 tonn",
+       "Maksimal månedlig fôring": "500 tonn",
+       "Innsendt": "18.12.2026",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
+      },
+      "einnsyn": {
+       "count": 0,
+       "last": null,
+       "steps": {},
+       "fetched_at": "2026-12-19T00:35:59Z",
+       "search_url": "https://einnsyn.no/sok?searchTerm=%22Ytre%20Hamnebukt%22%20Mowi"
+      }
+     },
      {
       "id": "SP-2026-002970",
       "type": "Ny lokalitet",
@@ -3211,7 +3259,7 @@
      {
       "id": "SP-2026-002458",
       "type": "Ny lokalitet",
-      "status": "Under behandling",
+      "status": "Ferdigbehandlet",
       "title": "Rossvika",
       "applicant": "Akvafuture AS",
       "orgnr": "996482537",
@@ -3227,26 +3275,30 @@
       "lon": 12.03215,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002458",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 2184,
+       "planned_production_tonn": 2400,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 2700,
        "max_monthly_feed_tonn": 460,
-       "mtb_tonn": 2184,
-       "planned_production_tonn": 2400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-17T18:31:09Z"
+       "decided": "2026-12-18",
+       "result": "Avslått",
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-19T00:35:55Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "27.02.2026",
        "Kommune": "Sømna",
-       "Maksimal månedlig fôring": "460 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "2 184 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
        "Planlagt produksjon per produksjonssyklus": "2 400 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
+       "Maksimal månedlig fôring": "460 tonn",
+       "Innsendt": "27.02.2026",
+       "Ferdigbehandlet": "18.12.2026",
+       "Resultat": "Avslått",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 60,
@@ -3302,7 +3354,7 @@
      {
       "id": "SP-2026-002451",
       "type": "Ny lokalitet",
-      "status": "Under behandling",
+      "status": "Ferdigbehandlet",
       "title": "Kalvøya",
       "applicant": "Akvafuture AS",
       "orgnr": "996482537",
@@ -3318,26 +3370,30 @@
       "lon": 12.19131,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002451",
       "details": {
-       "case_handler": "Nordland fylkeskommune",
+       "mtb_tonn": 2184,
+       "planned_production_tonn": 2400,
        "cycle_months": 18,
        "feed_per_cycle_tonn": 2700,
        "max_monthly_feed_tonn": 460,
-       "mtb_tonn": 2184,
-       "planned_production_tonn": 2400,
        "species": "Laks, Ørret, Regnbueørret",
-       "fetched_at": "2026-12-17T18:31:09Z"
+       "decided": "2026-12-18",
+       "result": "Avslått",
+       "case_handler": "Nordland fylkeskommune",
+       "fetched_at": "2026-12-19T00:35:55Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Nordland fylkeskommune",
        "Art": "Laks, Ørret, Regnbueørret",
-       "Fylke": "Nordland",
-       "Innsendt": "19.02.2026",
        "Kommune": "Alstahaug",
-       "Maksimal månedlig fôring": "460 tonn",
+       "Fylke": "Nordland",
        "Maksimal tillatt biomasse (MTB)": "2 184 tonn",
-       "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
        "Planlagt produksjon per produksjonssyklus": "2 400 tonn",
-       "Produksjonssykluslengde": "18 mnd"
+       "Produksjonssykluslengde": "18 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
+       "Maksimal månedlig fôring": "460 tonn",
+       "Innsendt": "19.02.2026",
+       "Ferdigbehandlet": "18.12.2026",
+       "Resultat": "Avslått",
+       "Ansvarlig saksbehandler": "Nordland fylkeskommune"
       },
       "einnsyn": {
        "count": 41,
@@ -11317,8 +11373,60 @@
      "CHANGE_SITE"
     ],
     "label": "Endring av lokalitet",
-    "count": 308,
+    "count": 309,
     "items": [
+     {
+      "id": "SP-2026-002974",
+      "type": "Endring av lokalitet",
+      "status": "Under behandling",
+      "title": "Lavika",
+      "applicant": "Holmøy Havbruk AS",
+      "orgnr": "929535081",
+      "submitted": "2026-12-18",
+      "withdrawn": null,
+      "county": "Troms",
+      "municipality": "Senja",
+      "po": "Andøya til Senja",
+      "site_no": "11350",
+      "site": "LAVIKA",
+      "species": "Laks, Ørret, Regnbueørret",
+      "lat": 69.25752,
+      "lon": 17.08634,
+      "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002974",
+      "details": {
+       "planned_production_tonn": 6000,
+       "cycle_months": 20,
+       "feed_per_cycle_tonn": 7500,
+       "max_monthly_feed_tonn": 600,
+       "species": "Laks, Ørret, Regnbueørret",
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-19T00:35:55Z"
+      },
+      "fields": {
+       "Art": "Laks, Ørret, Regnbueørret",
+       "Kommune": "Senja",
+       "Fylke": "Troms",
+       "Lokalitetsnummer": "11350",
+       "Lokalitet": "Lavika",
+       "Plassering": "Sjø",
+       "Kapasitet": "4 680 tonn",
+       "Produksjonsområde": "Andøya til Senja (Gul)",
+       "Aktive tillatelser": "T-N-0004 , T-N-0013 , T-TK-0023",
+       "Planlagt produksjon per produksjonssyklus": "6 000 tonn",
+       "Produksjonssykluslengde": "20 mnd",
+       "Planlagt fôrforbruk per produksjonssyklus": "7 500 tonn",
+       "Maksimal månedlig fôring": "600 tonn",
+       "Innsendt": "18.12.2026",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
+      },
+      "einnsyn": {
+       "count": 0,
+       "last": null,
+       "steps": {},
+       "fetched_at": "2026-12-19T00:35:59Z",
+       "search_url": "https://einnsyn.no/sok?searchTerm=%22Lavika%22%20Holm%C3%B8y"
+      }
+     },
      {
       "id": "SP-2026-002863",
       "type": "Endring av lokalitet",
@@ -35434,8 +35542,46 @@
      "LAND_BASED_AQUACULTURE"
     ],
     "label": "Landbasert akvakultur",
-    "count": 68,
+    "count": 69,
     "items": [
+     {
+      "id": "SP-2026-002976",
+      "type": "Landbasert akvakultur",
+      "status": "Under behandling",
+      "title": "Sandøra",
+      "applicant": "Mowi ASA",
+      "orgnr": "964118191",
+      "submitted": "2026-12-18",
+      "withdrawn": null,
+      "county": "Troms",
+      "municipality": "Skjervøy",
+      "po": null,
+      "site_no": null,
+      "site": "SANDØRA",
+      "species": "Laks",
+      "lat": 70.00505,
+      "lon": 20.93345,
+      "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002976",
+      "details": {
+       "species": "Laks",
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-19T00:35:55Z"
+      },
+      "fields": {
+       "Art": "Laks",
+       "Kommune": "Skjervøy",
+       "Fylke": "Troms",
+       "Innsendt": "18.12.2026",
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
+      },
+      "einnsyn": {
+       "count": 0,
+       "last": null,
+       "steps": {},
+       "fetched_at": "2026-12-19T00:35:59Z",
+       "search_url": "https://einnsyn.no/sok?searchTerm=%22Sand%C3%B8ra%22%20Mowi"
+      }
+     },
      {
       "id": "SP-2026-002967",
       "type": "Landbasert akvakultur",
@@ -35612,7 +35758,7 @@
      {
       "id": "SP-2026-002816",
       "type": "Landbasert akvakultur",
-      "status": "Under behandling",
+      "status": "Returnert",
       "title": "Tovikskjæret",
       "applicant": "Denvo Property AS",
       "orgnr": "929339649",
@@ -35628,16 +35774,16 @@
       "lon": 16.8399,
       "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002816",
       "details": {
-       "case_handler": "Troms fylkeskommune",
        "species": "Flekksteinbit",
-       "fetched_at": "2026-12-17T06:01:59Z"
+       "case_handler": "Troms fylkeskommune",
+       "fetched_at": "2026-12-19T00:35:55Z"
       },
       "fields": {
-       "Ansvarlig saksbehandler": "Troms fylkeskommune",
        "Art": "Flekksteinbit",
+       "Kommune": "Dielddanuorri",
        "Fylke": "Troms",
        "Innsendt": "02.11.2026",
-       "Kommune": "Dielddanuorri"
+       "Ansvarlig saksbehandler": "Troms fylkeskommune"
       },
       "einnsyn": {
        "count": 0,
@@ -39477,18 +39623,18 @@
    }
   },
   "details_summary": {
-   "cached": 515,
+   "cached": 518,
    "pending": 0,
-   "fetched_now": 0
+   "fetched_now": 6
   },
   "einnsyn_summary": {
-   "cached": 515,
+   "cached": 518,
    "pending": 0,
-   "fetched_now": 99
+   "fetched_now": 3
   }
  },
  "changes": {
-  "updated_at": "2026-12-18T21:13:31Z",
+  "updated_at": "2026-12-19T00:36:05Z",
   "baselines": {
    "new_site": "2026-09-21T12:31:20Z",
    "change_site": "2026-09-21T12:31:20Z",
@@ -39662,6 +39808,126 @@
    }
   },
   "events": [
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "ny",
+    "text": "Ny søknad – Under behandling",
+    "id": "SP-2026-002975",
+    "type_key": "new_site",
+    "type": "Ny lokalitet",
+    "applicant": "Mowi Seawater Norway AS",
+    "title": "Ytre Hamnebukt",
+    "municipality": "Kvænangen",
+    "county": "Troms",
+    "status": "Under behandling",
+    "mtb_tonn": 3600,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002975"
+   },
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "status",
+    "text": "Status: Under behandling → Ferdigbehandlet",
+    "id": "SP-2026-002458",
+    "type_key": "new_site",
+    "type": "Ny lokalitet",
+    "applicant": "Akvafuture AS",
+    "title": "Rossvika",
+    "municipality": "Sømna",
+    "county": "Nordland",
+    "status": "Avslått",
+    "mtb_tonn": 2184,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002458"
+   },
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "utfall",
+    "text": "Utfall: Avslått",
+    "id": "SP-2026-002458",
+    "type_key": "new_site",
+    "type": "Ny lokalitet",
+    "applicant": "Akvafuture AS",
+    "title": "Rossvika",
+    "municipality": "Sømna",
+    "county": "Nordland",
+    "status": "Avslått",
+    "mtb_tonn": 2184,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002458"
+   },
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "status",
+    "text": "Status: Under behandling → Ferdigbehandlet",
+    "id": "SP-2026-002451",
+    "type_key": "new_site",
+    "type": "Ny lokalitet",
+    "applicant": "Akvafuture AS",
+    "title": "Kalvøya",
+    "municipality": "Alstahaug",
+    "county": "Nordland",
+    "status": "Avslått",
+    "mtb_tonn": 2184,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002451"
+   },
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "utfall",
+    "text": "Utfall: Avslått",
+    "id": "SP-2026-002451",
+    "type_key": "new_site",
+    "type": "Ny lokalitet",
+    "applicant": "Akvafuture AS",
+    "title": "Kalvøya",
+    "municipality": "Alstahaug",
+    "county": "Nordland",
+    "status": "Avslått",
+    "mtb_tonn": 2184,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002451"
+   },
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "ny",
+    "text": "Ny søknad – Under behandling",
+    "id": "SP-2026-002974",
+    "type_key": "change_site",
+    "type": "Endring av lokalitet",
+    "applicant": "Holmøy Havbruk AS",
+    "title": "Lavika",
+    "municipality": "Senja",
+    "county": "Troms",
+    "status": "Under behandling",
+    "mtb_tonn": null,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002974"
+   },
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "ny",
+    "text": "Ny søknad – Under behandling",
+    "id": "SP-2026-002976",
+    "type_key": "land_based",
+    "type": "Landbasert akvakultur",
+    "applicant": "Mowi ASA",
+    "title": "Sandøra",
+    "municipality": "Skjervøy",
+    "county": "Troms",
+    "status": "Under behandling",
+    "mtb_tonn": null,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002976"
+   },
+   {
+    "at": "2026-12-19T00:36:05Z",
+    "kind": "status",
+    "text": "Status: Under behandling → Returnert",
+    "id": "SP-2026-002816",
+    "type_key": "land_based",
+    "type": "Landbasert akvakultur",
+    "applicant": "Denvo Property AS",
+    "title": "Tovikskjæret",
+    "municipality": "Dielddanuorri",
+    "county": "Troms",
+    "status": "Returnert",
+    "mtb_tonn": null,
+    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002816"
+   },
    {
     "at": "2026-12-17T06:02:12Z",
     "kind": "ny",
@@ -72231,7 +72497,7 @@
   "note": "UTSETT_SMOLT_STK og UTSETT_SMOLT_STK_MINDRE_ENN_500G er Fiskeridirektoratets to utsettsmål; det siste (alle fisk satt ut under 500 g) ligger nærmest tallene Havforskningsinstituttet bruker i risikorapporten."
  },
  "auctions": {
-  "updated_at": "2026-12-18T21:13:31Z",
+  "updated_at": "2026-12-19T00:36:05Z",
   "index_url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet",
   "rounds": [
    {
@@ -72298,7 +72564,7 @@
     "page": {
      "title": "Se resultater for auksjon av nye tillatelser til laks, ørret og regnbueørret 2026",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-av-nye-tillatelser-til-laks-orret-og-regnbueorret-2026",
-     "fetched_at": "2026-12-18T16:20:28Z",
+     "fetched_at": "2026-12-19T00:36:05Z",
      "files": []
     },
     "companies": [
@@ -72466,7 +72732,7 @@
     "page": {
      "title": "Auksjon av tillatelser 2024",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-av-nye-tillatelser-til-laks-orret-og-regnbueorret-2024",
-     "fetched_at": "2026-12-18T16:20:28Z",
+     "fetched_at": "2026-12-19T00:36:05Z",
      "files": [
       {
        "title": "Vunnet kapasitet fordelt på klokke og exitbud (xlsx, 16.4 kB) (åpnes i ny fane)",
@@ -72506,7 +72772,7 @@
     "page": {
      "title": "Restauksjon tillatelser 2023",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/restauksjon-tillatelser-2023",
-     "fetched_at": "2026-12-18T16:20:28Z",
+     "fetched_at": "2026-12-19T00:36:05Z",
      "files": []
     },
     "companies": [
@@ -72831,7 +73097,7 @@
     "page": {
      "title": "Auksjon av tillatelser 2022",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/auksjon-2022",
-     "fetched_at": "2026-12-18T16:20:28Z",
+     "fetched_at": "2026-12-19T00:36:05Z",
      "files": [
       {
        "title": "Detaljert auksjonsregelverk (pdf, 151.7 kB)",
@@ -73135,7 +73401,7 @@
     "page": {
      "title": "Auksjon august 2020",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-august-2020",
-     "fetched_at": "2026-12-18T16:20:28Z",
+     "fetched_at": "2026-12-19T00:36:05Z",
      "files": [
       {
        "title": "Flere detaljer (pdf, 92.1 kB)",
@@ -73179,7 +73445,7 @@
     "page": {
      "title": "Auksjon, lukket budrunde 2018",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-Lukket-budrunde-september-2018",
-     "fetched_at": "2026-12-18T16:20:28Z",
+     "fetched_at": "2026-12-19T00:36:05Z",
      "files": [
       {
        "title": "Forskrift om tildeling av nye tillatelser til akvakultur med matfisk i sjø av laks, ørret og regnbueørret i 2018 – auksj",
@@ -73271,7 +73537,7 @@
     "page": {
      "title": "Auksjon juni 2018",
      "url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet/Auksjon-juni-2018",
-     "fetched_at": "2026-12-18T16:20:28Z",
+     "fetched_at": "2026-12-19T00:36:05Z",
      "files": [
       {
        "title": "Fastsettelse av tillatelseskapasitet til auksjonstildeling (brev fra NFD 11.06.2018) (pdf, 803.8 kB)",

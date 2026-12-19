@@ -11475,10 +11475,11 @@
 "title": "Brudevika"
 },
 "SP-2026-002451": {
-"fetched_at": "2026-12-17T18:31:09Z",
+"fetched_at": "2026-12-19T00:35:55Z",
 "fields": {
 "Ansvarlig saksbehandler": "Nordland fylkeskommune",
 "Art": "Laks, Ørret, Regnbueørret",
+"Ferdigbehandlet": "18.12.2026",
 "Fylke": "Nordland",
 "Innsendt": "19.02.2026",
 "Kommune": "Alstahaug",
@@ -11486,18 +11487,21 @@
 "Maksimal tillatt biomasse (MTB)": "2 184 tonn",
 "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
 "Planlagt produksjon per produksjonssyklus": "2 400 tonn",
-"Produksjonssykluslengde": "18 mnd"
+"Produksjonssykluslengde": "18 mnd",
+"Resultat": "Avslått"
 },
 "norm": {
 "case_handler": "Nordland fylkeskommune",
 "cycle_months": 18,
+"decided": "2026-12-18",
 "feed_per_cycle_tonn": 2700,
 "max_monthly_feed_tonn": 460,
 "mtb_tonn": 2184,
 "planned_production_tonn": 2400,
+"result": "Avslått",
 "species": "Laks, Ørret, Regnbueørret"
 },
-"status": "Under behandling",
+"status": "Ferdigbehandlet",
 "title": "Kalvøya"
 },
 "SP-2026-002453": {
@@ -11583,10 +11587,11 @@
 "title": "Svartnes"
 },
 "SP-2026-002458": {
-"fetched_at": "2026-12-17T18:31:09Z",
+"fetched_at": "2026-12-19T00:35:55Z",
 "fields": {
 "Ansvarlig saksbehandler": "Nordland fylkeskommune",
 "Art": "Laks, Ørret, Regnbueørret",
+"Ferdigbehandlet": "18.12.2026",
 "Fylke": "Nordland",
 "Innsendt": "27.02.2026",
 "Kommune": "Sømna",
@@ -11594,18 +11599,21 @@
 "Maksimal tillatt biomasse (MTB)": "2 184 tonn",
 "Planlagt fôrforbruk per produksjonssyklus": "2 700 tonn",
 "Planlagt produksjon per produksjonssyklus": "2 400 tonn",
-"Produksjonssykluslengde": "18 mnd"
+"Produksjonssykluslengde": "18 mnd",
+"Resultat": "Avslått"
 },
 "norm": {
 "case_handler": "Nordland fylkeskommune",
 "cycle_months": 18,
+"decided": "2026-12-18",
 "feed_per_cycle_tonn": 2700,
 "max_monthly_feed_tonn": 460,
 "mtb_tonn": 2184,
 "planned_production_tonn": 2400,
+"result": "Avslått",
 "species": "Laks, Ørret, Regnbueørret"
 },
-"status": "Under behandling",
+"status": "Ferdigbehandlet",
 "title": "Rossvika"
 },
 "SP-2026-002459": {
@@ -14010,7 +14018,7 @@
 "title": "Skarvflåget"
 },
 "SP-2026-002816": {
-"fetched_at": "2026-12-17T06:01:59Z",
+"fetched_at": "2026-12-19T00:35:55Z",
 "fields": {
 "Ansvarlig saksbehandler": "Troms fylkeskommune",
 "Art": "Flekksteinbit",
@@ -14022,7 +14030,7 @@
 "case_handler": "Troms fylkeskommune",
 "species": "Flekksteinbit"
 },
-"status": "Under behandling",
+"status": "Returnert",
 "title": "Tovikskjæret"
 },
 "SP-2026-002819": {
@@ -14340,5 +14348,77 @@
 },
 "status": "Under behandling",
 "title": "Vorterøy"
+},
+"SP-2026-002974": {
+"fetched_at": "2026-12-19T00:35:55Z",
+"fields": {
+"Aktive tillatelser": "T-N-0004 , T-N-0013 , T-TK-0023",
+"Ansvarlig saksbehandler": "Troms fylkeskommune",
+"Art": "Laks, Ørret, Regnbueørret",
+"Fylke": "Troms",
+"Innsendt": "18.12.2026",
+"Kapasitet": "4 680 tonn",
+"Kommune": "Senja",
+"Lokalitet": "Lavika",
+"Lokalitetsnummer": "11350",
+"Maksimal månedlig fôring": "600 tonn",
+"Planlagt fôrforbruk per produksjonssyklus": "7 500 tonn",
+"Planlagt produksjon per produksjonssyklus": "6 000 tonn",
+"Plassering": "Sjø",
+"Produksjonsområde": "Andøya til Senja (Gul)",
+"Produksjonssykluslengde": "20 mnd"
+},
+"norm": {
+"case_handler": "Troms fylkeskommune",
+"cycle_months": 20,
+"feed_per_cycle_tonn": 7500,
+"max_monthly_feed_tonn": 600,
+"planned_production_tonn": 6000,
+"species": "Laks, Ørret, Regnbueørret"
+},
+"status": "Under behandling",
+"title": "Lavika"
+},
+"SP-2026-002975": {
+"fetched_at": "2026-12-19T00:35:55Z",
+"fields": {
+"Ansvarlig saksbehandler": "Troms fylkeskommune",
+"Art": "Laks, Ørret, Regnbueørret",
+"Fylke": "Troms",
+"Innsendt": "18.12.2026",
+"Kommune": "Kvænangen",
+"Maksimal månedlig fôring": "500 tonn",
+"Maksimal tillatt biomasse (MTB)": "3 600 tonn",
+"Planlagt fôrforbruk per produksjonssyklus": "4 700 tonn",
+"Planlagt produksjon per produksjonssyklus": "4 300 tonn",
+"Produksjonssykluslengde": "16 mnd"
+},
+"norm": {
+"case_handler": "Troms fylkeskommune",
+"cycle_months": 16,
+"feed_per_cycle_tonn": 4700,
+"max_monthly_feed_tonn": 500,
+"mtb_tonn": 3600,
+"planned_production_tonn": 4300,
+"species": "Laks, Ørret, Regnbueørret"
+},
+"status": "Under behandling",
+"title": "Ytre Hamnebukt"
+},
+"SP-2026-002976": {
+"fetched_at": "2026-12-19T00:35:55Z",
+"fields": {
+"Ansvarlig saksbehandler": "Troms fylkeskommune",
+"Art": "Laks",
+"Fylke": "Troms",
+"Innsendt": "18.12.2026",
+"Kommune": "Skjervøy"
+},
+"norm": {
+"case_handler": "Troms fylkeskommune",
+"species": "Laks"
+},
+"status": "Under behandling",
+"title": "Sandøra"
 }
 }
