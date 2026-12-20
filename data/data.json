@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:14:00Z",
+ "generated_at": "2026-12-20T01:05:14Z",
  "mode": "live",
  "news": [
   {
@@ -539,7 +539,7 @@
  "salmon_price": {
   "status": "ok",
   "unit": "kr/kg",
-  "published": "2026-12-19",
+  "published": "2026-12-20",
   "source": "SSB tabell 03024",
   "source_url": "https://www.ssb.no/statbank/table/03024",
   "note": "Ukentlig gjennomsnittlig eksportpris for fersk laks (alle vektklasser, inkl. kontrakt). Publiseres av SSB onsdag for foregående uke.",
@@ -634,7 +634,7 @@
  "applications": {
   "status": "ok",
   "source_url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader",
-  "fetched_at": "2026-12-19T22:14:13Z",
+  "fetched_at": "2026-12-20T01:05:25Z",
   "types": {
    "new_site": {
     "apptype": "NEW_SITE",
@@ -689,7 +689,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-19T00:35:59Z",
+       "fetched_at": "2026-12-20T01:05:27Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Ytre%20Hamnebukt%22%20Mowi"
       }
      },
@@ -11423,7 +11423,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-19T00:35:59Z",
+       "fetched_at": "2026-12-20T01:05:27Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Lavika%22%20Holm%C3%B8y"
       }
      },
@@ -35578,7 +35578,7 @@
        "count": 0,
        "last": null,
        "steps": {},
-       "fetched_at": "2026-12-19T00:35:59Z",
+       "fetched_at": "2026-12-20T01:05:27Z",
        "search_url": "https://einnsyn.no/sok?searchTerm=%22Sand%C3%B8ra%22%20Mowi"
       }
      },
@@ -39630,11 +39630,11 @@
   "einnsyn_summary": {
    "cached": 518,
    "pending": 0,
-   "fetched_now": 96
+   "fetched_now": 3
   }
  },
  "changes": {
-  "updated_at": "2026-12-19T22:16:37Z",
+  "updated_at": "2026-12-20T01:05:32Z",
   "baselines": {
    "new_site": "2026-09-21T12:31:20Z",
    "change_site": "2026-09-21T12:31:20Z",
@@ -40242,36 +40242,6 @@
     "status": "Under behandling",
     "mtb_tonn": null,
     "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002816"
-   },
-   {
-    "at": "2026-11-20T03:27:23Z",
-    "kind": "status",
-    "text": "Status: Under behandling → Ferdigbehandlet",
-    "id": "SP-2024-001687",
-    "type_key": "change_site",
-    "type": "Endring av lokalitet",
-    "applicant": "Arnøy Laks AS",
-    "title": "Skjervøy V",
-    "municipality": "Skjervøy",
-    "county": "Troms",
-    "status": "Godkjent",
-    "mtb_tonn": 5400,
-    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001687"
-   },
-   {
-    "at": "2026-11-20T03:27:23Z",
-    "kind": "utfall",
-    "text": "Utfall: Innvilget",
-    "id": "SP-2024-001687",
-    "type_key": "change_site",
-    "type": "Endring av lokalitet",
-    "applicant": "Arnøy Laks AS",
-    "title": "Skjervøy V",
-    "municipality": "Skjervøy",
-    "county": "Troms",
-    "status": "Godkjent",
-    "mtb_tonn": 5400,
-    "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2024-001687"
    }
   ]
  },
@@ -72497,7 +72467,7 @@
   "note": "UTSETT_SMOLT_STK og UTSETT_SMOLT_STK_MINDRE_ENN_500G er Fiskeridirektoratets to utsettsmål; det siste (alle fisk satt ut under 500 g) ligger nærmest tallene Havforskningsinstituttet bruker i risikorapporten."
  },
  "auctions": {
-  "updated_at": "2026-12-19T22:16:37Z",
+  "updated_at": "2026-12-20T01:05:32Z",
   "index_url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet",
   "rounds": [
    {
