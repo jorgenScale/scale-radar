@@ -11571,19 +11571,23 @@
 "title": "Ørnes"
 },
 "SP-2026-002456": {
-"fetched_at": "2026-12-20T22:29:31Z",
+"fetched_at": "2026-12-22T01:31:26Z",
 "fields": {
 "Ansvarlig saksbehandler": "Finnmark fylkeskommune",
 "Art": "Kongekrabbe",
+"Ferdigbehandlet": "21.12.2026",
 "Fylke": "Finnmark",
 "Innsendt": "25.02.2026",
-"Kommune": "Vardø"
+"Kommune": "Vardø",
+"Resultat": "Innvilget"
 },
 "norm": {
 "case_handler": "Finnmark fylkeskommune",
+"decided": "2026-12-21",
+"result": "Innvilget",
 "species": "Kongekrabbe"
 },
-"status": "Under behandling",
+"status": "Ferdigbehandlet",
 "title": "Svartnes"
 },
 "SP-2026-002458": {
@@ -13353,11 +13357,12 @@
 "title": "Laupsneset"
 },
 "SP-2026-002731": {
-"fetched_at": "2026-12-20T22:29:31Z",
+"fetched_at": "2026-12-22T01:31:26Z",
 "fields": {
 "Aktive tillatelser": "H-T-0003 , H-E-0001 , H-K-0035 , H-T-0006 , H-T-0016 , H-B-0029 , H-K-0013 , H-B-0006 , H-T-0020",
 "Ansvarlig saksbehandler": "Rogaland fylkeskommune",
 "Art": "Laks, Ørret, Regnbueørret",
+"Ferdigbehandlet": "21.12.2026",
 "Fylke": "Rogaland",
 "Innsendt": "26.08.2026",
 "Kapasitet": "2 340 tonn",
@@ -13369,17 +13374,20 @@
 "Planlagt produksjon per produksjonssyklus": "3 000 tonn",
 "Plassering": "Sjø",
 "Produksjonsområde": "Karmøy til Sotra (Rød)",
-"Produksjonssykluslengde": "15 mnd"
+"Produksjonssykluslengde": "15 mnd",
+"Resultat": "Innvilget"
 },
 "norm": {
 "case_handler": "Rogaland fylkeskommune",
 "cycle_months": 15,
+"decided": "2026-12-21",
 "feed_per_cycle_tonn": 3600,
 "max_monthly_feed_tonn": 450,
 "planned_production_tonn": 3000,
+"result": "Innvilget",
 "species": "Laks, Ørret, Regnbueørret"
 },
-"status": "Under behandling",
+"status": "Ferdigbehandlet",
 "title": "Ihlholmen"
 },
 "SP-2026-002733": {
@@ -14350,7 +14358,7 @@
 "title": "Vorterøy"
 },
 "SP-2026-002974": {
-"fetched_at": "2026-12-19T00:35:55Z",
+"fetched_at": "2026-12-22T01:31:26Z",
 "fields": {
 "Aktive tillatelser": "T-N-0004 , T-N-0013 , T-TK-0023",
 "Ansvarlig saksbehandler": "Troms fylkeskommune",
@@ -14380,7 +14388,7 @@
 "title": "Lavika"
 },
 "SP-2026-002975": {
-"fetched_at": "2026-12-19T00:35:55Z",
+"fetched_at": "2026-12-22T01:31:26Z",
 "fields": {
 "Ansvarlig saksbehandler": "Troms fylkeskommune",
 "Art": "Laks, Ørret, Regnbueørret",
@@ -14406,7 +14414,7 @@
 "title": "Ytre Hamnebukt"
 },
 "SP-2026-002976": {
-"fetched_at": "2026-12-19T00:35:55Z",
+"fetched_at": "2026-12-22T01:31:26Z",
 "fields": {
 "Ansvarlig saksbehandler": "Troms fylkeskommune",
 "Art": "Laks",
@@ -14420,5 +14428,51 @@
 },
 "status": "Under behandling",
 "title": "Sandøra"
+},
+"SP-2026-002978": {
+"fetched_at": "2026-12-22T01:31:26Z",
+"fields": {
+"Ansvarlig saksbehandler": "Nordland fylkeskommune",
+"Art": "Laks",
+"Fylke": "Nordland",
+"Innsendt": "18.12.2026",
+"Kommune": "Dønna"
+},
+"norm": {
+"case_handler": "Nordland fylkeskommune",
+"species": "Laks"
+},
+"status": "Under behandling",
+"title": "Bjørnsøya"
+},
+"SP-2026-002979": {
+"fetched_at": "2026-12-22T01:31:26Z",
+"fields": {
+"Aktive tillatelser": "M-SM-0013 , M-SM-0009 , M-AV-0006 , M-SM-0010 , M-SM-0017 , M-AV-0004 , M-SM-0002 , M-SM-0006",
+"Ansvarlig saksbehandler": "Møre og Romsdal fylkeskommune",
+"Art": "Laks, Ørret, Regnbueørret",
+"Fylke": "Møre og Romsdal",
+"Innsendt": "21.12.2026",
+"Kapasitet": "5 460 tonn",
+"Kommune": "Smøla",
+"Lokalitet": "Brettingen",
+"Lokalitetsnummer": "12466",
+"Maksimal månedlig fôring": "844 tonn",
+"Planlagt fôrforbruk per produksjonssyklus": "8 900 tonn",
+"Planlagt produksjon per produksjonssyklus": "8 000 tonn",
+"Plassering": "Sjø",
+"Produksjonsområde": "Nordmøre og Sør-Trøndelag (Gul)",
+"Produksjonssykluslengde": "18 mnd"
+},
+"norm": {
+"case_handler": "Møre og Romsdal fylkeskommune",
+"cycle_months": 18,
+"feed_per_cycle_tonn": 8900,
+"max_monthly_feed_tonn": 844,
+"planned_production_tonn": 8000,
+"species": "Laks, Ørret, Regnbueørret"
+},
+"status": "Under behandling",
+"title": "Brettingen"
 }
 }
