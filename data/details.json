@@ -14260,7 +14260,7 @@
 "title": "Litlevika"
 },
 "SP-2026-002899": {
-"fetched_at": "2026-12-17T06:01:59Z",
+"fetched_at": "2026-12-23T02:29:16Z",
 "fields": {
 "Ansvarlig saksbehandler": "Nordland fylkeskommune",
 "Art": "Laks, Ørret, Regnbueørret",
@@ -14282,7 +14282,7 @@
 "planned_production_tonn": 4500,
 "species": "Laks, Ørret, Regnbueørret"
 },
-"status": "Returnert",
+"status": "Under behandling",
 "title": "Gjesvær"
 },
 "SP-2026-002900": {
@@ -14356,6 +14356,36 @@
 },
 "status": "Under behandling",
 "title": "Vorterøy"
+},
+"SP-2026-002973": {
+"fetched_at": "2026-12-23T02:29:16Z",
+"fields": {
+"Aktive tillatelser": "T-SL-0003 , T-LV-0001 , T-B-0020 , T-SL-0004 , T-K-0003 , T-TK-0021",
+"Ansvarlig saksbehandler": "Troms fylkeskommune",
+"Art": "Laks, Ørret, Regnbueørret",
+"Fylke": "Troms",
+"Innsendt": "17.12.2026",
+"Kapasitet": "5 980 tonn",
+"Kommune": "Dyrøy",
+"Lokalitet": "Mohamn",
+"Lokalitetsnummer": "34057",
+"Maksimal månedlig fôring": "1 500 tonn",
+"Planlagt fôrforbruk per produksjonssyklus": "5 500 tonn",
+"Planlagt produksjon per produksjonssyklus": "5 500 tonn",
+"Plassering": "Sjø",
+"Produksjonsområde": "Andøya til Senja (Gul)",
+"Produksjonssykluslengde": "18 mnd"
+},
+"norm": {
+"case_handler": "Troms fylkeskommune",
+"cycle_months": 18,
+"feed_per_cycle_tonn": 5500,
+"max_monthly_feed_tonn": 1500,
+"planned_production_tonn": 5500,
+"species": "Laks, Ørret, Regnbueørret"
+},
+"status": "Under behandling",
+"title": "Mohamn"
 },
 "SP-2026-002974": {
 "fetched_at": "2026-12-22T01:31:26Z",
@@ -14474,5 +14504,35 @@
 },
 "status": "Under behandling",
 "title": "Brettingen"
+},
+"SP-2026-002982": {
+"fetched_at": "2026-12-23T02:29:16Z",
+"fields": {
+"Aktive tillatelser": "T-I-0018 , T-BG-0006 , T-I-0022 , T-I-0019 , T-I-0005",
+"Ansvarlig saksbehandler": "Troms fylkeskommune",
+"Art": "Laks, Ørret, Regnbueørret",
+"Fylke": "Troms",
+"Innsendt": "22.12.2026",
+"Kapasitet": "3 600 tonn",
+"Kommune": "Ibestad",
+"Lokalitet": "Jekteberget",
+"Lokalitetsnummer": "36137",
+"Maksimal månedlig fôring": "810 tonn",
+"Planlagt fôrforbruk per produksjonssyklus": "5 400 tonn",
+"Planlagt produksjon per produksjonssyklus": "4 500 tonn",
+"Plassering": "Sjø",
+"Produksjonsområde": "Andøya til Senja (Gul)",
+"Produksjonssykluslengde": "18 mnd"
+},
+"norm": {
+"case_handler": "Troms fylkeskommune",
+"cycle_months": 18,
+"feed_per_cycle_tonn": 5400,
+"max_monthly_feed_tonn": 810,
+"planned_production_tonn": 4500,
+"species": "Laks, Ørret, Regnbueørret"
+},
+"status": "Under behandling",
+"title": "Jekteberget"
 }
 }

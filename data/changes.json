@@ -6,6 +6,51 @@
 },
 "events": [
 {
+"at": "2026-12-23T02:32:32Z",
+"kind": "status",
+"text": "Status: Returnert → Under behandling",
+"id": "SP-2026-002899",
+"type_key": "new_site",
+"type": "Ny lokalitet",
+"applicant": "Seløy Sjøfarm AS",
+"title": "Gjesvær",
+"municipality": "Herøy",
+"county": "Nordland",
+"status": "Under behandling",
+"mtb_tonn": 2765,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002899"
+},
+{
+"at": "2026-12-23T02:32:32Z",
+"kind": "ny",
+"text": "Ny søknad – Under behandling",
+"id": "SP-2026-002982",
+"type_key": "change_site",
+"type": "Endring av lokalitet",
+"applicant": "Kleiva Fiskefarm AS",
+"title": "Jekteberget",
+"municipality": "Ibestad",
+"county": "Troms",
+"status": "Under behandling",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002982"
+},
+{
+"at": "2026-12-23T02:32:32Z",
+"kind": "ny",
+"text": "Ny søknad – Under behandling",
+"id": "SP-2026-002973",
+"type_key": "change_site",
+"type": "Endring av lokalitet",
+"applicant": "Salaks Produksjon AS",
+"title": "Mohamn",
+"municipality": "Dyrøy",
+"county": "Troms",
+"status": "Under behandling",
+"mtb_tonn": null,
+"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2026-002973"
+},
+{
 "at": "2026-12-22T01:33:58Z",
 "kind": "ny",
 "text": "Ny søknad – Under behandling",
@@ -2344,52 +2389,7 @@
 "status": "Godkjent",
 "mtb_tonn": null,
 "url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001829"
-},
-{
-"at": "2026-09-24T10:08:13Z",
-"kind": "utfall",
-"text": "Utfall: Innvilget",
-"id": "SP-2025-002291",
-"type_key": "new_site",
-"type": "Andre fiskearter",
-"applicant": "Codfarm AS",
-"title": "Lamholmen",
-"municipality": "Brønnøy",
-"county": "Nordland",
-"status": "Under behandling",
-"mtb_tonn": 100,
-"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-002291"
-},
-{
-"at": "2026-09-24T10:08:13Z",
-"kind": "utfall",
-"text": "Utfall: Avslått",
-"id": "SP-2025-001924",
-"type_key": "new_site",
-"type": "Andre fiskearter",
-"applicant": "Kime Akva AS",
-"title": "Segelnes",
-"municipality": "Hammerfest",
-"county": "Finnmark",
-"status": "Under behandling",
-"mtb_tonn": 3600,
-"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001924"
-},
-{
-"at": "2026-09-24T10:08:13Z",
-"kind": "utfall",
-"text": "Utfall: Innvilget",
-"id": "SP-2025-001829",
-"type_key": "land_based",
-"type": "Landbasert akvakultur",
-"applicant": "Lofotyngel AS",
-"title": "10492 Meøypollen",
-"municipality": "Vestvågøy",
-"county": "Nordland",
-"status": "Under behandling",
-"mtb_tonn": null,
-"url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader/sp-2025-001829"
 }
 ],
-"updated_at": "2026-12-22T22:07:17Z"
+"updated_at": "2026-12-23T02:32:32Z"
 }

@@ -1,10 +1,10 @@
 {
-"updated_at": "2026-12-22T22:07:27Z",
+"updated_at": "2026-12-23T02:32:46Z",
 "source": "Doffin – Database for offentlige anskaffelser (DFØ), Public API v2",
 "source_url": "https://www.doffin.no/",
 "window": {
 "from": "2026-06-25",
-"to": "2026-12-22",
+"to": "2026-12-23",
 "backfill_complete": true
 },
 "warning": null,
@@ -23,11 +23,11 @@
 "area_base": "https://jorgenscale.github.io/scale-radar/data/feeds/anbud/"
 },
 "counts": {
-"stored": 20,
+"stored": 19,
 "relevant": 5,
 "active": 0,
-"candidates": 15,
-"fetched_this_run": 190,
+"candidates": 14,
+"fetched_this_run": 159,
 "api_calls": 3
 },
 "items": [
@@ -1284,74 +1284,6 @@
 {
 "kind": "buyer",
 "term": "Vestland fylkeskommune",
-"where": "oppdragsgiver",
-"pts": 25
-}
-]
-},
-{
-"id": "2026-113423",
-"url": "https://www.doffin.no/notices/2026-113423",
-"heading": "Kvalifikasjonsfasen - Anskaffelse av satellittbasert og optisk SAR (ny konkurranse)",
-"buyers": [
-"KYSTVERKET"
-],
-"type": "ANNOUNCEMENT_OF_COMPETITION",
-"kind": "competition",
-"type_label": "Konkurranse",
-"all_types": [
-"ANNOUNCEMENT_OF_COMPETITION",
-"COMPETITION"
-],
-"status": "EXPIRED",
-"issue_date": "2026-08-24",
-"publication_date": "2026-08-26",
-"deadline": "2026-09-23T10:00:00Z",
-"value": 15000000.0,
-"currency": "NOK",
-"cpv": [
-"48900000",
-"63700000",
-"35000000",
-"63712000",
-"63710000",
-"35120000",
-"48000000",
-"63712710",
-"63000000",
-"63712700",
-"48951000",
-"35100000",
-"48950000"
-],
-"location": [
-"anyw"
-],
-"received_tenders": null,
-"winners": [],
-"lots": [
-{
-"heading": "Kvalifikasjonsfasen - Anskaffelse av satellittbasert og optisk SAR (ny konkurranse)",
-"description": "Denne konkurransen erstatter tidligere kunngjort konkurranse 2026/2237 som ble avlyst 14.08.2026.Formålet med anskaffelsen er å supplere eksisterende overvåkingskapasitet med satellittbaserte, ikke-kooperative sensordata. Løsningen skal bidra til å styrke situasjonsforståelsen i norske havområder gjennom bruk av bildedannende sensorer (optiske og SAR – Synthetic Aperture Radar). Dette skal muliggj"
-}
-],
-"description": "Denne konkurransen erstatter tidligere kunngjort konkurranse 2026/2237 som ble avlyst 14.08.2026.Formålet med anskaffelsen er å supplere eksisterende overvåkingskapasitet med satellittbaserte, ikke-kooperative sensordata. Løsningen skal bidra til å styrke situasjonsforståelsen i norske havområder gjennom bruk av bildedannende sensorer (optiske og SAR – Synthetic Aperture Radar). Dette skal muliggjøre:verifikasjon av AIS-datadeteksjon av fartøy som ikke sender AIS (såkalte «dark vessels»)forbedret situasjonsforståelse og beslutningsstøtte i operative sammenhengerKystverket har prøvet ut bruk av ikke-kooperative sensordata fra satellitter sommeren og høsten 2025 gjennom selskapet Vake AS sitt presentasjon- oganalysesystem (vake.ai.). Utprøvingen av data i Vake baserte seg på optiske og SAR sensordata fra Sentinel-1 og 2 satellittene i EUs Copernicus-program og på AIS-data fra Kystverket.Kystverket ønsker å inngå avtale om tilgang til en allerede etablert og operativ løsning for satellittbasert deteksjon og analyse. Det er ikke aktuelt med utviklingsløp i denne anskaffelsen.Leverandøren skal dokumentere at den tilbudte løsningen var etablert og operativ ved tilbudsfristens utløp.Dokumentasjonen skal minimum bestå av:En teknisk beskrivelse av den tilbudte løsningen, herunder hovedfunksjonalitet, benyttede datakilder og sentrale analysefunksjoner.Skjermbilder som viser sentrale funksjoner i løsningen, herunder visualisering av satellittdata, objektdeteksjon og analysefunksjonalite…",
-"first_seen": "2026-10-23T12:11:41Z",
-"score": 37,
-"areas": [
-"sensor"
-],
-"reasons": [
-{
-"kind": "area",
-"area": "sensor",
-"term": "sensor",
-"where": "beskrivelse",
-"pts": 12
-},
-{
-"kind": "buyer",
-"term": "Kystverket",
 "where": "oppdragsgiver",
 "pts": 25
 }
