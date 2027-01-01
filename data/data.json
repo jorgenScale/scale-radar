@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:53:33Z",
+ "generated_at": "2027-01-01T02:47:18Z",
  "mode": "live",
  "news": [
   {
@@ -539,7 +539,7 @@
  "salmon_price": {
   "status": "ok",
   "unit": "kr/kg",
-  "published": "2026-12-31",
+  "published": "2027-01-01",
   "source": "SSB tabell 03024",
   "source_url": "https://www.ssb.no/statbank/table/03024",
   "note": "Ukentlig gjennomsnittlig eksportpris for fersk laks (alle vektklasser, inkl. kontrakt). Publiseres av SSB onsdag for foregående uke.",
@@ -634,7 +634,7 @@
  "applications": {
   "status": "ok",
   "source_url": "https://www.fiskeridir.no/akvakultur/akvakultursoknader",
-  "fetched_at": "2026-12-31T21:53:43Z",
+  "fetched_at": "2027-01-01T02:47:53Z",
   "types": {
    "new_site": {
     "apptype": "NEW_SITE",
@@ -39912,11 +39912,11 @@
   "einnsyn_summary": {
    "cached": 524,
    "pending": 0,
-   "fetched_now": 1
+   "fetched_now": 0
   }
  },
  "changes": {
-  "updated_at": "2026-12-31T21:53:45Z",
+  "updated_at": "2027-01-01T02:47:54Z",
   "baselines": {
    "new_site": "2026-09-21T12:31:20Z",
    "change_site": "2026-09-21T12:31:20Z",
@@ -73083,7 +73083,7 @@
   "note": "UTSETT_SMOLT_STK og UTSETT_SMOLT_STK_MINDRE_ENN_500G er Fiskeridirektoratets to utsettsmål; det siste (alle fisk satt ut under 500 g) ligger nærmest tallene Havforskningsinstituttet bruker i risikorapporten."
  },
  "auctions": {
-  "updated_at": "2026-12-31T21:53:45Z",
+  "updated_at": "2027-01-01T02:47:54Z",
   "index_url": "https://www.fiskeridir.no/akvakultur/auksjon-av-produksjonskapasitet",
   "rounds": [
    {
